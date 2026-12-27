@@ -1,0 +1,14 @@
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Large regenerable intermediate datasets & pickle models
+*.parquet
+*.joblib
+*.csv
+ml_block10/block10_bytes.mqh
+
+# OS / Editor
+.DS_Store
+*.swp
