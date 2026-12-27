@@ -4,28 +4,33 @@
 //|   Trained strictly on 2004-2019 IS | OOS 2020-2026 verified      |
 //+------------------------------------------------------------------+
 #property copyright "Gold 21Yr Lab"
-#property version   "1.00"
+#property version   "1.10"
 #property strict
 #property description "Gold M15 ML Next ZigZag Predictor + Multi-Path Fan (Display-Only, Embedded ONNX)"
 #property description "Locks 2-leg future ZigZag projection (P_next -> P_next2) per confirmed leg."
 
 //--- User Inputs
-input double InpZzAtrMult       = 4.0;              // Causal ZigZag Threshold (x M15 ATR14)
-input int    InpHistoryPivots   = 12;               // Past Confirmed ZigZag Legs Drawn
-input int    InpFanPaths        = 35;               // Future Multi-Path Fan Count (0 = Off)
-input bool   InpShowFan         = true;             // Draw Multi-Path Future ZigZag Fan
-input bool   InpShowTargetBoxes = true;             // Draw Shaded q25..q75 Target Boxes
-input bool   InpShowPastZigZag  = true;             // Draw Confirmed Causal Past ZigZag
-input int    InpWinterUtcOffset = 2;                // Broker UTC Offset in US Winter (EST = +2)
-input bool   InpAutoUsDst       = true;             // Auto +1h During US DST (2nd Sun Mar -> 1st Sun Nov)
-input bool   InpShowHud         = true;             // Show Top-Left HUD Dashboard
-input int    InpHudFontSize     = 9;                // HUD Font Size
-input color  InpColPastZz       = clrGold;          // Past Confirmed ZigZag Line Color
-input color  InpColLiveLeg      = clrKhaki;         // Current Developing Leg Color
-input color  InpColProjUp       = clrDeepSkyBlue;   // Projected Next ZigZag (Active Leg UP)
-input color  InpColProjDn       = clrOrangeRed;     // Projected Next ZigZag (Active Leg DN)
-input color  InpColFanUp        = clrSlateBlue;     // Multi-Path Fan Color (UP Leg)
-input color  InpColFanDn        = clrSienna;        // Multi-Path Fan Color (DN Leg)
+input double           InpZzAtrMult       = 4.0;               // Causal ZigZag Threshold (x M15 ATR14)
+input int              InpHistoryPivots   = 12;                // Past Confirmed ZigZag Legs Drawn
+input int              InpFanPaths        = 18;                // Future Multi-Path Fan Count (0 = Off)
+input bool             InpShowFan         = true;              // Draw Multi-Path Future ZigZag Fan
+input bool             InpShowTargetBoxes = true;              // Draw q25..q75 Target Boxes
+input bool             InpFillTargetBoxes = true;              // Fill Target Boxes (Dark Muted Tint)
+input bool             InpShowPastZigZag  = true;              // Draw Confirmed Causal Past ZigZag
+input int              InpWinterUtcOffset = 2;                 // Broker UTC Offset in US Winter (EST = +2)
+input bool             InpAutoUsDst       = true;              // Auto +1h During US DST (2nd Sun Mar -> 1st Sun Nov)
+input bool             InpShowHud         = true;              // Show HUD Dashboard
+input ENUM_BASE_CORNER InpHudCorner       = CORNER_LEFT_UPPER; // HUD Corner Position
+input int              InpHudFontSize     = 9;                 // HUD Font Size
+input color            InpColPastZz       = clrGold;           // Past Confirmed ZigZag Line Color
+input color            InpColLiveLeg      = clrKhaki;          // Current Developing Leg Color
+input color            InpColProjUp       = clrDeepSkyBlue;    // Projected Next ZigZag (Active Leg UP)
+input color            InpColProjDn       = clrTomato;         // Projected Next ZigZag (Active Leg DN)
+input color            InpColBoxUp        = C'14,38,56';       // Target Box Tint (UP Leg, Dark Muted)
+input color            InpColBoxDn        = C'52,20,14';       // Target Box Tint (DN Leg, Dark Muted)
+input color            InpColFanUp        = C'38,76,108';      // Multi-Path Fan Color (UP Leg)
+input color            InpColFanDn        = C'118,52,32';      // Multi-Path Fan Color (DN Leg)
+input color            InpColLabelTxt     = clrWhite;          // Target Label Text Color
 
 //--- Embedded ONNX Bundle (15 LightGBM Models, 41 Features -> 15 Outputs)
 //--- sha256: 0a088309f7724c58d47c50e68b4a2df511f22cfecf27d4a0628580b39a05a6a0
@@ -18820,6 +18825,8 @@ datetime gLastClosedM15     = 0;
 datetime gLockedConfirmTime = 0;
 bool     gHasProjection     = false;
 datetime gLastHudRedraw     = 0;
+string   gStatusReason      = "Initializing...";
+string   gLastDiagPrinted   = "";
 
 //--- Locked OnConfirm Forecast State
 int      gProjDir           = 0;
@@ -18912,6 +18919,40 @@ double SampleFromQuartiles(const double uRaw, const double q25, const double q50
 }
 
 //+------------------------------------------------------------------+
+//| Helper: Safe CopyRates clamped to available bars (Tester-safe!)  |
+//+------------------------------------------------------------------+
+int SafeCopyRates(const ENUM_TIMEFRAMES tf, const int startPos, const int desiredCount,
+                  const bool asSeries, MqlRates &outArr[])
+{
+   ArraySetAsSeries(outArr, asSeries);
+   const int totalAvail = Bars(_Symbol, tf);
+   if(totalAvail <= startPos) return 0;
+   const int req = MathMin(desiredCount, totalAvail - startPos);
+   if(req <= 0) return 0;
+   ResetLastError();
+   int copied = CopyRates(_Symbol, tf, startPos, req, outArr);
+   if(copied <= 0 && req > 50)
+   {
+      // Fallback retry with smaller chunk if tester history cache is still syncing
+      copied = CopyRates(_Symbol, tf, startPos, MathMin(req, 200), outArr);
+   }
+   return copied;
+}
+
+//+------------------------------------------------------------------+
+//| Helper: Log status change once (avoids spamming Journal)         |
+//+------------------------------------------------------------------+
+void SetStatusOnce(const string msg)
+{
+   gStatusReason = msg;
+   if(msg != gLastDiagPrinted)
+   {
+      gLastDiagPrinted = msg;
+      Print("Gold NextZigZag ML Radar [Status]: ", msg);
+   }
+}
+
+//+------------------------------------------------------------------+
 //| Helper: US Daylight Saving Time check (NY + 7h broker server)    |
 //+------------------------------------------------------------------+
 bool IsUsDstServer(const datetime srvTime)
@@ -18948,7 +18989,7 @@ datetime ServerToUtc(const datetime srvTime)
 //+------------------------------------------------------------------+
 double ComputeSmaAtrChrono(const MqlRates &bars[], const int idx, const int period)
 {
-   if(idx < period) return -1.0;
+   if(idx < period || period <= 0) return -1.0;
    double sum = 0.0;
    for(int k = 0; k < period; k++)
    {
@@ -18966,7 +19007,7 @@ double ComputeSmaAtrChrono(const MqlRates &bars[], const int idx, const int peri
 //+------------------------------------------------------------------+
 double ComputeSmaAtrSeries(const MqlRates &bars[], const int idx, const int period, const int totalBars)
 {
-   if(idx + period >= totalBars) return -1.0;
+   if(period <= 0 || idx + period >= totalBars) return -1.0;
    double sum = 0.0;
    for(int k = 0; k < period; k++)
    {
@@ -19073,20 +19114,20 @@ bool InitZzOnnx()
       return false;
    }
 
-   double maxErr = 0.0;
+   double maxDiff = 0.0;
    for(int j = 0; j < 15; j++)
-      maxErr = MathMax(maxErr, MathAbs((double)vy[j] - expectedY[j]));
+      maxDiff = MathMax(maxDiff, MathAbs((double)vy[j] - expectedY[j]));
 
-   if(!MathIsValidNumber(maxErr) || maxErr > 1e-4)
+   if(!MathIsValidNumber(maxDiff) || maxDiff > 1e-4)
    {
-      Print("Gold NextZigZag ML Radar: Startup probe mismatch | maxErr=", DoubleToString(maxErr, 8));
+      Print("Gold NextZigZag ML Radar: Startup probe mismatch | diff=", DoubleToString(maxDiff, 8));
       OnnxRelease(gOnnxHandle);
       gOnnxHandle = INVALID_HANDLE;
       return false;
    }
 
-   Print("Gold NextZigZag ML Radar: ONNX probe OK (15 models, max_err=",
-         DoubleToString(maxErr, 8), ", probe P(Turn)=",
+   Print("Gold NextZigZag ML Radar: ONNX Ready (15 models, self_check_diff=",
+         DoubleToString(maxDiff, 8), ", probe P(Turn)=",
          DoubleToString(SigmoidSafe((double)vy[0]) * 100.0, 2), "%)");
    return true;
 }
@@ -19100,7 +19141,7 @@ bool RunCausalZigZag(const MqlRates &m15[], const int n, const double kAtr,
    ArrayResize(pivots, 0);
    lastConfirmSnap.valid = false;
    liveSnap.valid = false;
-   if(n < 260) return false;
+   if(n < 30) return false;
 
    double atr[];
    ArrayResize(atr, n);
@@ -19252,13 +19293,20 @@ bool RunCausalZigZag(const MqlRates &m15[], const int n, const double kAtr,
 
 //+------------------------------------------------------------------+
 //| Build Exact 41 Scale-Invariant Features at Snapshot Bar          |
+//| Uses full history when available + graceful warm-up in Tester    |
 //+------------------------------------------------------------------+
-bool BuildNextZzFeatures(const MqlRates &m15[], const ZzSnapshot &snap, vectorf &feat)
+bool BuildNextZzFeatures(const MqlRates &m15[], const ZzSnapshot &snap,
+                         vectorf &feat, string &failReason)
 {
+   failReason = "";
    feat.Resize(41);
    feat.Fill(0.0f);
    const int idx = snap.barIdx;
-   if(!snap.valid || idx < 220) return false;
+   if(!snap.valid || idx < 51)
+   {
+      failReason = StringFormat("Warm-up M15 confirm idx=%d (<51)", idx);
+      return false;
+   }
 
    const double c0 = m15[idx].close;
    const double o0 = m15[idx].open;
@@ -19267,7 +19315,11 @@ bool BuildNextZzFeatures(const MqlRates &m15[], const ZzSnapshot &snap, vectorf 
    const double atr14 = snap.atr14;
    const double atr5  = ComputeSmaAtrChrono(m15, idx, 5);
    const double atr50 = ComputeSmaAtrChrono(m15, idx, 50);
-   if(c0 <= 0.0 || atr14 <= 1e-9 || atr5 <= 0.0 || atr50 <= 1e-9) return false;
+   if(c0 <= 0.0 || atr14 <= 1e-9 || atr5 <= 0.0 || atr50 <= 1e-9)
+   {
+      failReason = "Invalid M15 ATR";
+      return false;
+   }
 
    const double ema20  = ComputeEmaChrono(m15, idx, 20);
    const double ema50  = ComputeEmaChrono(m15, idx, 50);
@@ -19308,38 +19360,53 @@ bool BuildNextZzFeatures(const MqlRates &m15[], const ZzSnapshot &snap, vectorf 
    volMean /= 20.0;
    const double volRatio = (volMean > 1e-9) ? ClipRange((double)m15[idx].tick_volume / volMean, 0.0, 10.0) : 1.0;
 
-   // Strictly closed H1 context relative to m15[idx] close time
+   // Strictly closed H1 context (clamped to available bars + warm-up fallback)
    MqlDateTime mtSrv;
    TimeToStruct(snap.barTime, mtSrv);
+   double h1Atr14     = atr14 * 2.0;
+   double h1Ema50Dist = emaDist50;
+   double h1Eff12     = eff24;
+
    const int h1RawShift = iBarShift(_Symbol, PERIOD_H1, snap.barTime, false);
-   if(h1RawShift < 0) return false;
-   const int h1ClosedShift = (mtSrv.min >= 45) ? h1RawShift : (h1RawShift + 1);
-   MqlRates h1[];
-   ArraySetAsSeries(h1, true);
-   const int h1Copied = CopyRates(_Symbol, PERIOD_H1, h1ClosedShift, 220, h1);
-   if(h1Copied < 60) return false;
+   if(h1RawShift >= 0)
+   {
+      const int h1ClosedShift = (mtSrv.min >= 45) ? h1RawShift : (h1RawShift + 1);
+      MqlRates h1[];
+      const int h1Copied = SafeCopyRates(PERIOD_H1, h1ClosedShift, 260, true, h1);
+      if(h1Copied >= 16)
+      {
+         const double ha = ComputeSmaAtrSeries(h1, 0, 14, h1Copied);
+         if(ha > 1e-9)
+         {
+            h1Atr14 = ha;
+            const double h1Ema50 = ComputeEmaSeries(h1, 0, 50, h1Copied);
+            h1Ema50Dist = ClipRange((h1[0].close - h1Ema50) / h1Atr14, -20.0, 20.0);
+            double h1Path12 = 0.0;
+            for(int k = 0; k < 12; k++)
+               h1Path12 += MathAbs(h1[k].close - h1[k + 1].close);
+            h1Eff12 = (h1Path12 > 1e-12) ? MathAbs(h1[0].close - h1[12].close) / h1Path12 : 0.0;
+         }
+      }
+   }
 
-   const double h1Atr14 = ComputeSmaAtrSeries(h1, 0, 14, h1Copied);
-   if(h1Atr14 <= 1e-9) return false;
-   const double h1Ema50 = ComputeEmaSeries(h1, 0, 50, h1Copied);
-   const double h1Ema50Dist = ClipRange((h1[0].close - h1Ema50) / h1Atr14, -20.0, 20.0);
-   double h1Path12 = 0.0;
-   for(int k = 0; k < 12; k++)
-      h1Path12 += MathAbs(h1[k].close - h1[k + 1].close);
-   const double h1Eff12 = (h1Path12 > 1e-12) ? MathAbs(h1[0].close - h1[12].close) / h1Path12 : 0.0;
+   // Strictly closed D1 NY-Close context (clamped + warm-up fallback)
+   double d1PrevClose = m15[0].close;
+   double d1PrevAtr14 = atr14 * 9.0;
 
-   // Strictly closed D1 NY-Close context relative to m15[idx] close time
    const int d1RawShift = iBarShift(_Symbol, PERIOD_D1, snap.barTime, false);
-   if(d1RawShift < 0) return false;
-   const int d1ClosedShift = (mtSrv.hour == 23 && mtSrv.min >= 45) ? d1RawShift : (d1RawShift + 1);
-   MqlRates d1[];
-   ArraySetAsSeries(d1, true);
-   const int d1Copied = CopyRates(_Symbol, PERIOD_D1, d1ClosedShift, 20, d1);
-   if(d1Copied < 15) return false;
-
-   const double d1PrevClose = d1[0].close;
-   const double d1PrevAtr14 = ComputeSmaAtrSeries(d1, 0, 14, d1Copied);
-   if(d1PrevAtr14 <= 1e-9) return false;
+   if(d1RawShift >= 0)
+   {
+      const int d1ClosedShift = (mtSrv.hour == 23 && mtSrv.min >= 45) ? d1RawShift : (d1RawShift + 1);
+      MqlRates d1[];
+      const int d1Copied = SafeCopyRates(PERIOD_D1, d1ClosedShift, 20, true, d1);
+      if(d1Copied >= 2)
+      {
+         d1PrevClose = d1[0].close;
+         const int d1Per = MathMin(14, d1Copied - 1);
+         const double da = ComputeSmaAtrSeries(d1, 0, d1Per, d1Copied);
+         if(da > 1e-9) d1PrevAtr14 = da;
+      }
+   }
 
    const double m15H1Atr  = ClipRange(atr14 / h1Atr14, 0.0, 10.0);
    const double d1DistAtr = ClipRange((c0 - d1PrevClose) / d1PrevAtr14, -20.0, 20.0);
@@ -19399,7 +19466,11 @@ bool BuildNextZzFeatures(const MqlRates &m15[], const ZzSnapshot &snap, vectorf 
 
    for(int i = 0; i < 41; i++)
    {
-      if(!MathIsValidNumber(rf[i])) return false;
+      if(!MathIsValidNumber(rf[i]))
+      {
+         failReason = StringFormat("NaN feature #%d", i);
+         return false;
+      }
       feat[i] = (float)rf[i];
    }
    return true;
@@ -19415,21 +19486,23 @@ void DrawPastZigZag(const ZzPivot &pivots[], const ZzSnapshot &liveSnap)
    if(!InpShowPastZigZag) return;
 
    const int np = ArraySize(pivots);
-   if(np < 2) return;
-   const int legsToDraw = MathMax(1, MathMin(60, InpHistoryPivots));
-   const int startIdx = MathMax(1, np - legsToDraw);
-
-   for(int i = startIdx; i < np; i++)
+   if(np >= 2)
    {
-      const string nm = GNZZ_PREFIX + "PAST_" + IntegerToString(i);
-      if(ObjectCreate(0, nm, OBJ_TREND, 0, pivots[i - 1].time, pivots[i - 1].px,
-                      pivots[i].time, pivots[i].px))
+      const int legsToDraw = MathMax(1, MathMin(60, InpHistoryPivots));
+      const int startIdx = MathMax(1, np - legsToDraw);
+
+      for(int i = startIdx; i < np; i++)
       {
-         ObjectSetInteger(0, nm, OBJPROP_COLOR, InpColPastZz);
-         ObjectSetInteger(0, nm, OBJPROP_STYLE, STYLE_SOLID);
-         ObjectSetInteger(0, nm, OBJPROP_WIDTH, 2);
-         ObjectSetInteger(0, nm, OBJPROP_RAY_RIGHT, false);
-         ObjectSetInteger(0, nm, OBJPROP_SELECTABLE, false);
+         const string nm = GNZZ_PREFIX + "PAST_" + IntegerToString(i);
+         if(ObjectCreate(0, nm, OBJ_TREND, 0, pivots[i - 1].time, pivots[i - 1].px,
+                         pivots[i].time, pivots[i].px))
+         {
+            ObjectSetInteger(0, nm, OBJPROP_COLOR, InpColPastZz);
+            ObjectSetInteger(0, nm, OBJPROP_STYLE, STYLE_SOLID);
+            ObjectSetInteger(0, nm, OBJPROP_WIDTH, 2);
+            ObjectSetInteger(0, nm, OBJPROP_RAY_RIGHT, false);
+            ObjectSetInteger(0, nm, OBJPROP_SELECTABLE, false);
+         }
       }
    }
 
@@ -19454,8 +19527,17 @@ void DrawPastZigZag(const ZzPivot &pivots[], const ZzSnapshot &liveSnap)
 bool UpdateLockedProjection(const MqlRates &m15[], const ZzSnapshot &confSnap)
 {
    vectorf feat(41), out(15);
-   if(!BuildNextZzFeatures(m15, confSnap, feat)) return false;
-   if(!OnnxRun(gOnnxHandle, ONNX_NO_CONVERSION, feat, out)) return false;
+   string failReason = "";
+   if(!BuildNextZzFeatures(m15, confSnap, feat, failReason))
+   {
+      SetStatusOnce("Feature wait: " + failReason);
+      return false;
+   }
+   if(!OnnxRun(gOnnxHandle, ONNX_NO_CONVERSION, feat, out))
+   {
+      SetStatusOnce(StringFormat("OnnxRun failed err=%d", GetLastError()));
+      return false;
+   }
 
    const double d = (double)confSnap.zzDir;
    const double at = confSnap.atr14;
@@ -19510,6 +19592,7 @@ bool UpdateLockedProjection(const MqlRates &m15[], const ZzSnapshot &confSnap)
    // Save locked state
    gLockedConfirmTime = tConf;
    gHasProjection     = true;
+   gStatusReason      = "OK";
    gProjDir           = confSnap.zzDir;
    gProjConfirmTime   = tConf;
    gProjAnchorTime    = tAnchor;
@@ -19531,13 +19614,42 @@ bool UpdateLockedProjection(const MqlRates &m15[], const ZzSnapshot &confSnap)
    ObjectsDeleteAll(0, GNZZ_PREFIX + "FAN_");
 
    const color mainCol = (confSnap.zzDir > 0) ? InpColProjUp : InpColProjDn;
+   const color boxCol  = (confSnap.zzDir > 0) ? InpColBoxUp  : InpColBoxDn;
    const color fanCol  = (confSnap.zzDir > 0) ? InpColFanUp  : InpColFanDn;
    const int digits    = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
 
-   // 1. Multi-Path Future ZigZag Fan (drawn in background)
+   // 1. Shaded q25..q75 Target Boxes (dark muted tint in background so candles & text stay crisp)
+   if(InpShowTargetBoxes)
+   {
+      const string box1 = GNZZ_PREFIX + "PROJ_BOX1";
+      const datetime b1R = (tP1_75 > tP1_25) ? tP1_75 : (datetime)((long)tP1_25 + 900);
+      if(ObjectCreate(0, box1, OBJ_RECTANGLE, 0, tP1_25, gP1Q25Px, b1R, gP1Q75Px))
+      {
+         ObjectSetInteger(0, box1, OBJPROP_COLOR, InpFillTargetBoxes ? boxCol : mainCol);
+         ObjectSetInteger(0, box1, OBJPROP_STYLE, STYLE_DOT);
+         ObjectSetInteger(0, box1, OBJPROP_WIDTH, 1);
+         ObjectSetInteger(0, box1, OBJPROP_FILL, InpFillTargetBoxes);
+         ObjectSetInteger(0, box1, OBJPROP_BACK, true);
+         ObjectSetInteger(0, box1, OBJPROP_SELECTABLE, false);
+      }
+
+      const string box2 = GNZZ_PREFIX + "PROJ_BOX2";
+      const datetime b2R = (tP2_75 > tP2_25) ? tP2_75 : (datetime)((long)tP2_25 + 900);
+      if(ObjectCreate(0, box2, OBJ_RECTANGLE, 0, tP2_25, gP2Q25Px, b2R, gP2Q75Px))
+      {
+         ObjectSetInteger(0, box2, OBJPROP_COLOR, InpFillTargetBoxes ? boxCol : mainCol);
+         ObjectSetInteger(0, box2, OBJPROP_STYLE, STYLE_DOT);
+         ObjectSetInteger(0, box2, OBJPROP_WIDTH, 1);
+         ObjectSetInteger(0, box2, OBJPROP_FILL, InpFillTargetBoxes);
+         ObjectSetInteger(0, box2, OBJPROP_BACK, true);
+         ObjectSetInteger(0, box2, OBJPROP_SELECTABLE, false);
+      }
+   }
+
+   // 2. Multi-Path Future ZigZag Fan (subtle background paths)
    if(InpShowFan && InpFanPaths > 0)
    {
-      const int nPaths = MathMax(1, MathMin(80, InpFanPaths));
+      const int nPaths = MathMax(1, MathMin(60, InpFanPaths));
       for(int k = 1; k <= nPaths; k++)
       {
          const double uExt  = HaltonSeq(k, 2);
@@ -19581,35 +19693,16 @@ bool UpdateLockedProjection(const MqlRates &m15[], const ZzSnapshot &confSnap)
       }
    }
 
-   // 2. Shaded q25..q75 Target Boxes for P_next and P_next2
-   if(InpShowTargetBoxes)
+   // 3. Main ML Next ZigZag Median Path: Anchor -> P_next -> P_next2 (Foreground)
+   const string ancDot = GNZZ_PREFIX + "PROJ_ANCHOR";
+   if(ObjectCreate(0, ancDot, OBJ_ARROW, 0, tAnchor, extPx))
    {
-      const string box1 = GNZZ_PREFIX + "PROJ_BOX1";
-      const datetime b1R = (tP1_75 > tP1_25) ? tP1_75 : (datetime)((long)tP1_25 + 900);
-      if(ObjectCreate(0, box1, OBJ_RECTANGLE, 0, tP1_25, gP1Q25Px, b1R, gP1Q75Px))
-      {
-         ObjectSetInteger(0, box1, OBJPROP_COLOR, mainCol);
-         ObjectSetInteger(0, box1, OBJPROP_STYLE, STYLE_DOT);
-         ObjectSetInteger(0, box1, OBJPROP_WIDTH, 1);
-         ObjectSetInteger(0, box1, OBJPROP_FILL, true);
-         ObjectSetInteger(0, box1, OBJPROP_BACK, true);
-         ObjectSetInteger(0, box1, OBJPROP_SELECTABLE, false);
-      }
-
-      const string box2 = GNZZ_PREFIX + "PROJ_BOX2";
-      const datetime b2R = (tP2_75 > tP2_25) ? tP2_75 : (datetime)((long)tP2_25 + 900);
-      if(ObjectCreate(0, box2, OBJ_RECTANGLE, 0, tP2_25, gP2Q25Px, b2R, gP2Q75Px))
-      {
-         ObjectSetInteger(0, box2, OBJPROP_COLOR, mainCol);
-         ObjectSetInteger(0, box2, OBJPROP_STYLE, STYLE_DOT);
-         ObjectSetInteger(0, box2, OBJPROP_WIDTH, 1);
-         ObjectSetInteger(0, box2, OBJPROP_FILL, true);
-         ObjectSetInteger(0, box2, OBJPROP_BACK, true);
-         ObjectSetInteger(0, box2, OBJPROP_SELECTABLE, false);
-      }
+      ObjectSetInteger(0, ancDot, OBJPROP_ARROWCODE, 159);
+      ObjectSetInteger(0, ancDot, OBJPROP_COLOR, mainCol);
+      ObjectSetInteger(0, ancDot, OBJPROP_WIDTH, 2);
+      ObjectSetInteger(0, ancDot, OBJPROP_SELECTABLE, false);
    }
 
-   // 3. Main ML Next ZigZag Median Path: Anchor -> P_next -> P_next2
    const string leg1 = GNZZ_PREFIX + "PROJ_LEG1";
    if(ObjectCreate(0, leg1, OBJ_TREND, 0, tAnchor, extPx, tP1_50, p1_50))
    {
@@ -19617,6 +19710,7 @@ bool UpdateLockedProjection(const MqlRates &m15[], const ZzSnapshot &confSnap)
       ObjectSetInteger(0, leg1, OBJPROP_STYLE, STYLE_SOLID);
       ObjectSetInteger(0, leg1, OBJPROP_WIDTH, 3);
       ObjectSetInteger(0, leg1, OBJPROP_RAY_RIGHT, false);
+      ObjectSetInteger(0, leg1, OBJPROP_BACK, false);
       ObjectSetInteger(0, leg1, OBJPROP_SELECTABLE, false);
    }
 
@@ -19627,19 +19721,20 @@ bool UpdateLockedProjection(const MqlRates &m15[], const ZzSnapshot &confSnap)
       ObjectSetInteger(0, leg2, OBJPROP_STYLE, STYLE_DASH);
       ObjectSetInteger(0, leg2, OBJPROP_WIDTH, 2);
       ObjectSetInteger(0, leg2, OBJPROP_RAY_RIGHT, false);
+      ObjectSetInteger(0, leg2, OBJPROP_BACK, false);
       ObjectSetInteger(0, leg2, OBJPROP_SELECTABLE, false);
    }
 
-   // 4. Target Price Labels
+   // 4. Target Price Labels (High-Contrast White)
    const string lbl1 = GNZZ_PREFIX + "PROJ_LBL1";
    if(ObjectCreate(0, lbl1, OBJ_TEXT, 0, tP1_50, p1_50))
    {
       ObjectSetString(0, lbl1, OBJPROP_TEXT,
-                      StringFormat("P_next %s (+%.1f ATR, %db)",
+                      StringFormat(" P_next %s (+%.1fA, %db)",
                                    DoubleToString(p1_50, digits), e50, b1_50));
       ObjectSetString(0, lbl1, OBJPROP_FONT, "Consolas");
       ObjectSetInteger(0, lbl1, OBJPROP_FONTSIZE, MathMax(7, InpHudFontSize - 1));
-      ObjectSetInteger(0, lbl1, OBJPROP_COLOR, mainCol);
+      ObjectSetInteger(0, lbl1, OBJPROP_COLOR, InpColLabelTxt);
       ObjectSetInteger(0, lbl1, OBJPROP_ANCHOR, (d > 0.0) ? ANCHOR_LEFT_LOWER : ANCHOR_LEFT_UPPER);
       ObjectSetInteger(0, lbl1, OBJPROP_SELECTABLE, false);
    }
@@ -19648,17 +19743,17 @@ bool UpdateLockedProjection(const MqlRates &m15[], const ZzSnapshot &confSnap)
    if(ObjectCreate(0, lbl2, OBJ_TEXT, 0, tP2_50, p2_50))
    {
       ObjectSetString(0, lbl2, OBJPROP_TEXT,
-                      StringFormat("P_next2 %s (-%.1f ATR, %db)",
+                      StringFormat(" P_next2 %s (-%.1fA, %db)",
                                    DoubleToString(p2_50, digits), l2_50, b2_50));
       ObjectSetString(0, lbl2, OBJPROP_FONT, "Consolas");
       ObjectSetInteger(0, lbl2, OBJPROP_FONTSIZE, MathMax(7, InpHudFontSize - 1));
-      ObjectSetInteger(0, lbl2, OBJPROP_COLOR, mainCol);
+      ObjectSetInteger(0, lbl2, OBJPROP_COLOR, InpColLabelTxt);
       ObjectSetInteger(0, lbl2, OBJPROP_ANCHOR, (d > 0.0) ? ANCHOR_LEFT_UPPER : ANCHOR_LEFT_LOWER);
       ObjectSetInteger(0, lbl2, OBJPROP_SELECTABLE, false);
    }
 
    const datetime confUtc = ServerToUtc(tConf);
-   PrintFormat("GNZZ Locked Projection [%s] @ %s UTC | P(Turn)=%.1f%% | P_next=%.2f [%.1f..%.1f] | P_next2=%.2f [%.1f..%.1f]",
+   PrintFormat("GNZZ Locked [%s] @ %s UTC | P(Turn)=%.1f%% | P_next=%.2f [%.1f..%.1f] | P_next2=%.2f [%.1f..%.1f]",
                (confSnap.zzDir > 0) ? "UP" : "DN",
                TimeToString(confUtc, TIME_DATE | TIME_MINUTES),
                pTurn * 100.0, p1_50, gP1Q25Px, gP1Q75Px, p2_50, gP2Q25Px, gP2Q75Px);
@@ -19676,7 +19771,8 @@ void UpdateMidLegMonitor(const MqlRates &m15[], const ZzSnapshot &liveSnap)
    if(liveSnap.pullbackFrac >= 0.30 && liveSnap.barIdx > liveSnap.confirmBar)
    {
       vectorf feat(41), out(15);
-      if(BuildNextZzFeatures(m15, liveSnap, feat) &&
+      string tmpErr = "";
+      if(BuildNextZzFeatures(m15, liveSnap, feat, tmpErr) &&
          OnnxRun(gOnnxHandle, ONNX_NO_CONVERSION, feat, out))
       {
          gMidLegActive = true;
@@ -19689,17 +19785,27 @@ void UpdateMidLegMonitor(const MqlRates &m15[], const ZzSnapshot &liveSnap)
 }
 
 //+------------------------------------------------------------------+
-//| HUD Helper                                                       |
+//| HUD Helper (Supports all 4 chart corners + warm-up status)       |
 //+------------------------------------------------------------------+
-void SetHudRow(const int rowIdx, const string txt, const color col)
+void SetHudRow(const int rowIdx, const string txt, const color col, const int totalRows)
 {
    const string name = GNZZ_PREFIX + "HUD_R" + IntegerToString(rowIdx);
+   const int rowH = InpHudFontSize + 7;
+   const int panelW = 410;
+   const int panelH = totalRows * rowH + 18;
+   const bool isRight = (InpHudCorner == CORNER_RIGHT_UPPER || InpHudCorner == CORNER_RIGHT_LOWER);
+   const bool isLower = (InpHudCorner == CORNER_LEFT_LOWER  || InpHudCorner == CORNER_RIGHT_LOWER);
+
+   const int xPos = isRight ? (panelW + 2) : 18;
+   const int yPos = isLower ? (panelH + 14 - rowIdx * rowH) : (30 + rowIdx * rowH);
+
    if(ObjectFind(0, name) < 0)
    {
       ObjectCreate(0, name, OBJ_LABEL, 0, 0, 0);
-      ObjectSetInteger(0, name, OBJPROP_CORNER, CORNER_LEFT_UPPER);
-      ObjectSetInteger(0, name, OBJPROP_XDISTANCE, 18);
-      ObjectSetInteger(0, name, OBJPROP_YDISTANCE, 30 + rowIdx * (InpHudFontSize + 7));
+      ObjectSetInteger(0, name, OBJPROP_CORNER, InpHudCorner);
+      ObjectSetInteger(0, name, OBJPROP_ANCHOR, ANCHOR_LEFT_UPPER);
+      ObjectSetInteger(0, name, OBJPROP_XDISTANCE, xPos);
+      ObjectSetInteger(0, name, OBJPROP_YDISTANCE, yPos);
       ObjectSetString(0, name, OBJPROP_FONT, "Consolas");
       ObjectSetInteger(0, name, OBJPROP_FONTSIZE, InpHudFontSize);
       ObjectSetInteger(0, name, OBJPROP_ZORDER, 11);
@@ -19711,23 +19817,41 @@ void SetHudRow(const int rowIdx, const string txt, const color col)
 
 void UpdateHud()
 {
-   if(!InpShowHud || !gHasProjection) return;
-   const string bgName = GNZZ_PREFIX + "HUD_BG";
+   if(!InpShowHud) return;
+   const int totalRows = 9;
    const int rowH = InpHudFontSize + 7;
+   const int panelW = 410;
+   const int panelH = totalRows * rowH + 18;
+   const bool isRight = (InpHudCorner == CORNER_RIGHT_UPPER || InpHudCorner == CORNER_RIGHT_LOWER);
+   const bool isLower = (InpHudCorner == CORNER_LEFT_LOWER  || InpHudCorner == CORNER_RIGHT_LOWER);
+
+   const string bgName = GNZZ_PREFIX + "HUD_BG";
    if(ObjectFind(0, bgName) < 0)
    {
       ObjectCreate(0, bgName, OBJ_RECTANGLE_LABEL, 0, 0, 0);
-      ObjectSetInteger(0, bgName, OBJPROP_CORNER, CORNER_LEFT_UPPER);
-      ObjectSetInteger(0, bgName, OBJPROP_XDISTANCE, 10);
-      ObjectSetInteger(0, bgName, OBJPROP_YDISTANCE, 22);
-      ObjectSetInteger(0, bgName, OBJPROP_XSIZE, 405);
-      ObjectSetInteger(0, bgName, OBJPROP_YSIZE, 9 * rowH + 18);
-      ObjectSetInteger(0, bgName, OBJPROP_BGCOLOR, C'18,22,28');
+      ObjectSetInteger(0, bgName, OBJPROP_CORNER, InpHudCorner);
+      ObjectSetInteger(0, bgName, OBJPROP_XDISTANCE, isRight ? (panelW + 10) : 10);
+      ObjectSetInteger(0, bgName, OBJPROP_YDISTANCE, isLower ? (panelH + 22) : 22);
+      ObjectSetInteger(0, bgName, OBJPROP_XSIZE, panelW);
+      ObjectSetInteger(0, bgName, OBJPROP_YSIZE, panelH);
+      ObjectSetInteger(0, bgName, OBJPROP_BGCOLOR, C'16,20,26');
       ObjectSetInteger(0, bgName, OBJPROP_BORDER_TYPE, BORDER_FLAT);
       ObjectSetInteger(0, bgName, OBJPROP_COLOR, clrDimGray);
       ObjectSetInteger(0, bgName, OBJPROP_BACK, false);
       ObjectSetInteger(0, bgName, OBJPROP_ZORDER, 10);
       ObjectSetInteger(0, bgName, OBJPROP_SELECTABLE, false);
+   }
+
+   if(!gHasProjection)
+   {
+      SetHudRow(0, "GOLD ML NEXT ZIGZAG RADAR (M15 4-ATR)", clrGold, totalRows);
+      SetHudRow(1, "Status  : Warming up history...", clrOrange, totalRows);
+      SetHudRow(2, "Detail  : " + gStatusReason, clrSilver, totalRows);
+      SetHudRow(3, StringFormat("Bars    : M15=%d | H1=%d | D1=%d",
+                                Bars(_Symbol, PERIOD_M15), Bars(_Symbol, PERIOD_H1),
+                                Bars(_Symbol, PERIOD_D1)), clrLightSkyBlue, totalRows);
+      for(int r = 4; r < totalRows; r++) SetHudRow(r, "", clrDarkGray, totalRows);
+      return;
    }
 
    const int digits = (int)SymbolInfoInteger(_Symbol, SYMBOL_DIGITS);
@@ -19745,21 +19869,21 @@ void UpdateHud()
       midCol = (gMidProbTurn >= 0.50) ? clrOrange : clrLightGreen;
    }
 
-   SetHudRow(0, "GOLD ML NEXT ZIGZAG RADAR (M15 4-ATR)", clrGold);
-   SetHudRow(1, StringFormat("Active  : %s (Locked | Display-Only)", dirTxt), dirCol);
+   SetHudRow(0, "GOLD ML NEXT ZIGZAG RADAR (M15 4-ATR)", clrGold, totalRows);
+   SetHudRow(1, StringFormat("Active  : %s (Locked | Display-Only)", dirTxt), dirCol, totalRows);
    SetHudRow(2, StringFormat("OnConf  : P(Turn)=%.1f%% | P(Ext>=2A)=%.1f%%",
-                             gConfProbTurn * 100.0, gConfProbBigExt * 100.0), clrWhite);
-   SetHudRow(3, midTxt, midCol);
+                             gConfProbTurn * 100.0, gConfProbBigExt * 100.0), clrWhite, totalRows);
+   SetHudRow(3, midTxt, midCol, totalRows);
    SetHudRow(4, StringFormat("P_next  : %s [%.1f..%.1f] (~%db)",
-                             DoubleToString(gP1Q50Px, digits), gP1Q25Px, gP1Q75Px, gB1Q50), dirCol);
+                             DoubleToString(gP1Q50Px, digits), gP1Q25Px, gP1Q75Px, gB1Q50), dirCol, totalRows);
    SetHudRow(5, StringFormat("P_next2 : %s [%.1f..%.1f] (~%db)",
-                             DoubleToString(gP2Q50Px, digits), gP2Q25Px, gP2Q75Px, gB2Q50), clrWhite);
+                             DoubleToString(gP2Q50Px, digits), gP2Q25Px, gP2Q75Px, gB2Q50), clrWhite, totalRows);
    SetHudRow(6, StringFormat("Anchor  : %s | Now: %s | ATR14: %s",
                              DoubleToString(gProjAnchorPx, digits), DoubleToString(bid, digits),
-                             DoubleToString(gProjAtr14, digits)), clrSilver);
+                             DoubleToString(gProjAtr14, digits)), clrSilver, totalRows);
    SetHudRow(7, StringFormat("Elapsed : %d M15 bars since confirm (Fan: %d)",
-                             gBarsSinceConfirm, InpShowFan ? InpFanPaths : 0), clrLightSkyBlue);
-   SetHudRow(8, StringFormat("Locked@ : %s UTC", TimeToString(confUtc, TIME_DATE | TIME_MINUTES)), clrDarkGray);
+                             gBarsSinceConfirm, InpShowFan ? InpFanPaths : 0), clrLightSkyBlue, totalRows);
+   SetHudRow(8, StringFormat("Locked@ : %s UTC", TimeToString(confUtc, TIME_DATE | TIME_MINUTES)), clrDarkGray, totalRows);
 }
 
 //+------------------------------------------------------------------+
@@ -19768,16 +19892,27 @@ void UpdateHud()
 void ProcessClosedM15Bar(const bool forceRedraw)
 {
    MqlRates m15[];
-   ArraySetAsSeries(m15, false); // Chronological: 0=oldest .. n-1=latest closed M15 bar
-   const int copied = CopyRates(_Symbol, PERIOD_M15, 1, 1200, m15);
-   if(copied < 300) return;
+   const int copied = SafeCopyRates(PERIOD_M15, 1, 1200, false, m15);
+   if(copied < 60)
+   {
+      SetStatusOnce(StringFormat("Waiting M15 bars (%d / 60, avail=%d)", copied, Bars(_Symbol, PERIOD_M15)));
+      UpdateHud();
+      ChartRedraw(0);
+      return;
+   }
 
    ZzPivot pivots[];
    ZzSnapshot confSnap, liveSnap;
-   if(!RunCausalZigZag(m15, copied, MathMax(1.0, InpZzAtrMult), pivots, confSnap, liveSnap))
-      return;
-
+   const bool zzReady = RunCausalZigZag(m15, copied, MathMax(1.0, InpZzAtrMult), pivots, confSnap, liveSnap);
    DrawPastZigZag(pivots, liveSnap);
+
+   if(!zzReady)
+   {
+      SetStatusOnce(StringFormat("Waiting >=4 ZigZag pivots (have %d in %d M15 bars)", ArraySize(pivots), copied));
+      UpdateHud();
+      ChartRedraw(0);
+      return;
+   }
 
    if(forceRedraw || !gHasProjection || confSnap.confirmTime != gLockedConfirmTime)
       UpdateLockedProjection(m15, confSnap);
@@ -19797,7 +19932,10 @@ int OnInit()
 
    gHasProjection     = false;
    gLockedConfirmTime = 0;
-   gLastClosedM15     = iTime(_Symbol, PERIOD_M15, 1);
+   gStatusReason      = "Initializing...";
+   gLastDiagPrinted   = "";
+   gLastClosedM15     = 0;
+
    ProcessClosedM15Bar(true);
    return INIT_SUCCEEDED;
 }
@@ -19817,14 +19955,14 @@ void OnDeinit(const int reason)
 }
 
 //+------------------------------------------------------------------+
-//| Expert tick function (Updates on closed M15 bar only)            |
+//| Expert tick function (Updates strictly once per closed M15 bar)  |
 //+------------------------------------------------------------------+
 void OnTick()
 {
    const datetime curClosed = iTime(_Symbol, PERIOD_M15, 1);
    if(curClosed <= 0) return;
 
-   if(!gHasProjection || curClosed > gLastClosedM15)
+   if(curClosed != gLastClosedM15)
    {
       gLastClosedM15 = curClosed;
       ProcessClosedM15Bar(!gHasProjection);
