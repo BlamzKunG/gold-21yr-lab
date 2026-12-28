@@ -1,0 +1,74 @@
+==================================================================================
+ML NEXT ZIGZAG v2 (64 FEATURES + HURDLE + BIMODAL CORRELATED FAN) vs v1 (41F)
+==================================================================================
+Has XGBoost: True | Purge=20 legs
+OnConfirm: IS=13,366 (2004-2019) | OOS=4,822 (2020-2026)
+MidLeg   : IS=12,706 | OOS=4,639
+
+--- PART 1: CLASSIFIERS HEAD-TO-HEAD (OOS 2020-2026 | Zero OOS Tuning) ---
+
+[conf_turn] OOS BaseRate=16.3% (Brier=0.1367)
+  v1 LGBM (41f)           : Acc=85.94% | AUC=0.7800 | Brier=0.1093
+  v2 LGBM (64f) raw       : Acc=86.02% | AUC=0.7788 (-0.0012) | Brier=0.1092
+  v2 LGBM (64f) Platt     : Acc=85.94% | AUC=0.7788 | Brier=0.1089 (-0.0003)
+  v2 Logistic (64f)       : Acc=86.23% | AUC=0.7714 | Brier=0.1094
+  v2 Blend 70LGB+30LR     : Acc=86.00% | AUC=0.7794 (-0.0006) | Brier=0.1087
+  v2 XGBoost (64f)        : Acc=86.02% | AUC=0.7806 (+0.0006) | Brier=0.1088
+  v2 Blend 55LGB+45XGB    : Acc=85.94% | AUC=0.7800 (-0.0000) | Brier=0.1087
+
+[conf_bigext] OOS BaseRate=49.2% (Brier=0.2499)
+  v1 LGBM (41f)           : Acc=59.17% | AUC=0.6270 | Brier=0.2362
+  v2 LGBM (64f) raw       : Acc=59.56% | AUC=0.6314 (+0.0044) | Brier=0.2356
+  v2 LGBM (64f) Platt     : Acc=59.56% | AUC=0.6314 | Brier=0.2350 (-0.0012)
+  v2 Logistic (64f)       : Acc=59.50% | AUC=0.6286 | Brier=0.2359
+  v2 Blend 70LGB+30LR     : Acc=59.87% | AUC=0.6322 (+0.0051) | Brier=0.2346
+  v2 XGBoost (64f)        : Acc=59.48% | AUC=0.6287 (+0.0017) | Brier=0.2362
+  v2 Blend 55LGB+45XGB    : Acc=59.52% | AUC=0.6305 (+0.0035) | Brier=0.2352
+
+[mid_turn] OOS BaseRate=43.7% (Brier=0.2460)
+  v1 LGBM (41f)           : Acc=60.57% | AUC=0.6310 | Brier=0.2328
+  v2 LGBM (64f) raw       : Acc=61.16% | AUC=0.6304 (-0.0006) | Brier=0.2328
+  v2 LGBM (64f) Platt     : Acc=60.83% | AUC=0.6304 | Brier=0.2326 (-0.0002)
+  v2 Logistic (64f)       : Acc=60.36% | AUC=0.6265 | Brier=0.2339
+  v2 Blend 70LGB+30LR     : Acc=60.88% | AUC=0.6309 (-0.0001) | Brier=0.2324
+  v2 XGBoost (64f)        : Acc=60.57% | AUC=0.6303 (-0.0007) | Brier=0.2329
+  v2 Blend 55LGB+45XGB    : Acc=60.68% | AUC=0.6308 (-0.0002) | Brier=0.2326
+
+--- PART 2: QUANTILE REGRESSORS (v1 41f vs v2 64f + Hurdle Conditional) ---
+
+  [y_ext_atr (ALL)]
+    v1 (41f) IS-WF: MAE=2.910 vs Base=3.084 (Skill=+5.64%) | OOS: MAE=2.948 vs Base=3.060 (Skill=+3.67%) | in50=47.4%
+    v2 (64f) IS-WF: MAE=2.911 vs Base=3.084 (Skill=+5.63%) | OOS: MAE=2.952 vs Base=3.060 (Skill=+3.53%) | in50=46.8% | dSkill=-0.14%
+
+  [y_ext_atr (EXT-ONLY y_turned=0)]
+    v1 (41f) IS-WF: MAE=3.177 vs Base=3.281 (Skill=+3.18%) | OOS: MAE=3.163 vs Base=3.216 (Skill=+1.64%) | in50=48.1%
+    v2 (64f) IS-WF: MAE=3.178 vs Base=3.281 (Skill=+3.16%) | OOS: MAE=3.164 vs Base=3.216 (Skill=+1.61%) | in50=47.9% | dSkill=-0.03%
+
+  [log_bars_p1 (ALL)]
+    v1 (41f) IS-WF: MAE=12.729 vs Base=13.254 (Skill=+3.96%) | OOS: MAE=14.271 vs Base=14.794 (Skill=+3.54%) | in50=46.6%
+    v2 (64f) IS-WF: MAE=12.712 vs Base=13.254 (Skill=+4.09%) | OOS: MAE=14.257 vs Base=14.794 (Skill=+3.63%) | in50=46.1% | dSkill=+0.09%
+
+  [log_bars_p1 (EXT-ONLY y_turned=0)]
+    v1 (41f) IS-WF: MAE=13.799 vs Base=14.090 (Skill=+2.07%) | OOS: MAE=15.220 vs Base=15.468 (Skill=+1.60%) | in50=44.7%
+    v2 (64f) IS-WF: MAE=13.805 vs Base=14.090 (Skill=+2.02%) | OOS: MAE=15.201 vs Base=15.468 (Skill=+1.72%) | in50=44.8% | dSkill=+0.12%
+
+  [y_leg2_atr (ALL)]
+    v1 (41f) IS-WF: MAE=3.725 vs Base=4.300 (Skill=+13.37%) | OOS: MAE=3.686 vs Base=4.172 (Skill=+11.65%) | in50=50.0%
+    v2 (64f) IS-WF: MAE=3.718 vs Base=4.300 (Skill=+13.52%) | OOS: MAE=3.683 vs Base=4.172 (Skill=+11.72%) | in50=50.2% | dSkill=+0.07%
+
+  [log_bars_p2 (ALL)]
+    v1 (41f) IS-WF: MAE=15.483 vs Base=15.588 (Skill=+0.68%) | OOS: MAE=16.862 vs Base=17.013 (Skill=+0.89%) | in50=46.6%
+    v2 (64f) IS-WF: MAE=15.491 vs Base=15.588 (Skill=+0.62%) | OOS: MAE=16.862 vs Base=17.013 (Skill=+0.89%) | in50=46.7% | dSkill=-0.00%
+
+--- PART 3: BIMODAL TWO-BRANCH CORRELATED FAN vs UNIMODAL FAN (OOS 2020-2026) ---
+  Leg1 Ext MAE : Unimodal=3.094 (in80=65.2%) vs Bimodal-v2=2.947 (in80=79.9%) | Base=3.059
+  P_next2 Net  : Unimodal=4.784 (in80=66.1%) vs Bimodal-v2=4.714 (in80=61.4%) | Base=4.960
+
+--- PART 4: TOP 12 v2 FEATURE IMPORTANCES (Gain %) ---
+  OnConf P(Turned)  : pullback_atr(58.5%), pullback_frac(8.6%), dir_close_pos(3.0%), bb_width20(2.1%), vol_accel_2h_6h(1.5%), vol_ratio(1.0%), h1_eff12(1.0%), dir_body_atr(0.9%), dir_ema20(0.9%), hr_sin(0.9%)
+  MidLeg P(Turned)  : pullback_atr(17.5%), vol_accel_2h_6h(12.0%), m15_d1_atr(5.9%), bb_width20(4.4%), pullback_frac(4.3%), atr_pct(3.4%), hr_sin(2.6%), rng_atr(2.1%), dir_ema20(1.8%), prev_leg3_atr(1.8%)
+  Ext-Only q50      : vol_accel_2h_6h(19.2%), hr_sin(9.7%), m15_d1_atr(6.5%), dir_d1_dist(3.2%), vol_ratio(3.2%), atr_pct(3.1%), bb_width20(2.2%), dir_ema200(2.1%), dir_h1_ema200(2.0%), h1_eff12(1.9%)
+  Leg2 q50          : m15_d1_atr(40.1%), hr_sin(12.0%), atr_pct(7.4%), vol_accel_2h_6h(5.8%), m15_h1_atr(2.7%), rng_atr(2.2%), pullback_atr(1.8%), bb_width20(1.8%), dir_h1_ema200(1.5%), dir_body_atr(1.1%)
+  Bars P2 q50       : m15_d1_atr(6.1%), pullback_atr(5.1%), ahead_h24_lvl(3.2%), dir_body_atr(3.0%), speed_2(2.9%), dir_h1_ema200(2.6%), hr_sin(2.6%), h1_eff12(2.5%), speed_1(2.4%), h1_pullback_frac(2.3%)
+
+Completed in 232.1s | Saved zz_v2_models.joblib & sample_next_zigzag_v2_2026.png

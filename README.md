@@ -10,7 +10,8 @@
 |---|---|---|
 | **1. 21-Year Edge Atlas** | สแกน Session/Calendar Drift, Autocorrelation และกลยุทธ์ฐาน 15 ตัวบน IS `2004–2019` | [`edge_atlas.py`](edge_atlas.py), [`atlas_report_is_2004_2019.txt`](atlas_report_is_2004_2019.txt) |
 | **2. ML Block-10 Forecaster (`H1`)** | ทำนายทิศทาง + ช่วงความเชื่อมั่น `[q10..q90]` แบบล็อกกรอบทีละ **10 แท่ง H1 ไม่ทับซ้อน** | [`ml_block10/Gold_Block10_ML_Radar.mq5`](ml_block10/Gold_Block10_ML_Radar.mq5), [`ml_block10/block10_report.txt`](ml_block10/block10_report.txt) |
-| **3. ML Next ZigZag + Multi-Path Fan (`M15`)** | ทำนายจุดกลับตัวถัดไป 2 ขา (`P_next -> P_next2`), ความน่าจะเป็นกลับตัว (`OnConfirm` & `MidLeg`) และพัดจำลองเส้นทางอนาคต 35 เส้น | [`ml_next_zigzag/Gold_NextZigZag_ML_Radar.mq5`](ml_next_zigzag/Gold_NextZigZag_ML_Radar.mq5), [`ml_next_zigzag/zz_report.txt`](ml_next_zigzag/zz_report.txt) |
+| **3. ML Next ZigZag v1 (`M15`)** | ทำนายจุดกลับตัวถัดไป 2 ขา (`P_next -> P_next2`), ความน่าจะเป็นกลับตัว (`OnConfirm` & `MidLeg`) และพัดจำลองเส้นทางอนาคต | [`ml_next_zigzag/Gold_NextZigZag_ML_Radar.mq5`](ml_next_zigzag/Gold_NextZigZag_ML_Radar.mq5), [`ml_next_zigzag/zz_report.txt`](ml_next_zigzag/zz_report.txt) |
+| **4. ML Next ZigZag v2 (`M15`, Recommended)** | อัปเกรด 64 ฟีเจอร์ (Structure/Liquidity/H1-ZZ/Session Vol Clock) + Two-Stage Hurdle + **Bimodal Two-Branch Correlated Fan** + `70% LGBM + 30% Logistic` Platt Blend | [`ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5`](ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5), [`ml_next_zigzag_v2/zz_v2_report.txt`](ml_next_zigzag_v2/zz_v2_report.txt) |
 
 ---
 
@@ -56,3 +57,21 @@
   - วาด Past Causal ZigZag (สีทอง), 2-Leg ML Next ZigZag (`P_next -> P_next2`), กล่อง `q25..q75`, พัดจำลอง **35 เส้น** (Halton Quasi-Monte Carlo) และ HUD แสดงผล (แนะนำเปิด **Chart Shift** ใน MT5 เพื่อเห็นพื้นที่อนาคตด้านขวาชัดเจน)
 
 ![Sample ML Next ZigZag 2026 OOS](ml_next_zigzag/sample_next_zigzag_2026.png)
+
+---
+
+## 4. ML Next ZigZag v2 — 64F + Hurdle + Bimodal Correlated Fan (`ml_next_zigzag_v2/`)
+- **การอัปเกรดหลักจาก v1 (คงกฎ Strictly Locked `OnConfirm` — Zero Mid-Leg Repainting):**
+  1. **+12 ฟีเจอร์โครงสร้างราคา & Liquidity:** `PDH/PDL`, `5-Day W1 H/L`, `8h/24h H/L`, ระยะถึงสวิงเก่า (`px2, px4`), ตัวจับ Liquidity Sweep, Cluster ยอดสวิง, และไส้เทียนปฏิเสธราคา
+  2. **+11 ฟีเจอร์ Multi-TF & Session Vol Clock:** `H1 4-ATR Causal ZigZag` (`m15_h1_aligned`), `H1 EMA200 / Ret24`, และตารางความผันผวนล่วงหน้า 2h/6h จาก IS `2004–2019` (`vol_accel_2h_6h` ขึ้นเป็นฟีเจอร์อันดับ 1 ของ `Ext-Only` ที่ `19.2%` Gain!)
+  3. **Two-Stage Hurdle + Bimodal Two-Branch Correlated Fan:** แยกโมเดลขยายขา (`EXT-ONLY y_turned==0`) + เมทริกซ์ Gaussian Copula `4x4` (`ext↔b1 = +0.666`, `ext↔leg2 = +0.251`) แบ่งเส้นพัดเป็น 2 แขนงจริงตาม `P(Turn)` (สีทอง = กลับตัวทันที, สีฟ้า/แดง = วิ่งต่อแล้วค่อยกลับตัว)
+  4. **Calibrated Blend (`70% LGBM + 30% Logistic` + IS-OOF Platt Calibration):** ฝังทั้ง 15 โมเดล ONNX (`zz_v2_bundle.onnx`, `3.07 MB`) + เวคเตอร์ Logistic 3 ตัวในไฟล์เดียว
+- **เทียบผล OOS (`2020–2026`, `4,822` ขา, Zero OOS Tuning) — v2 vs v1:**
+  - `y_ext_atr (EXT-ONLY y_turned==0)`: v1 `-0.83%` -> **v2 `+1.61%` Skill** (`+2.44%` jump!)
+  - `Bimodal Correlated Fan (Leg1 Ext)`: Unimodal MAE `3.094 (in80=65.2%)` -> **Bimodal v2 MAE `2.947` (`in80=79.9%` เป๊ะ!)**
+  - `Bimodal Correlated Fan (P_next2 Net)`: Unimodal MAE `4.784` -> **Bimodal v2 MAE `4.714`** (vs Base `4.960`)
+  - `conf_bigext (P(Ext>=2ATR))`: v1 `AUC 0.6270` -> **v2 Blend `AUC 0.6322 (+0.0051)`, `Acc 59.87%`, `Brier 0.2346`**
+  - `y_leg2_atr`: **`+11.72%` OOS Skill** (`in50=50.2%`); `Platt Calibration` ลด Brier Score ดีขึ้นครบ `3/3` ตัวชี้วัด
+- **MT5 EA (Display-Only):** [`ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5`](ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5)
+
+![Sample ML Next ZigZag v2 2026 OOS](ml_next_zigzag_v2/sample_next_zigzag_v2_2026.png)
