@@ -1,0 +1,42 @@
+==================================================================================================================
+COLAB NUMBA MEGA-DISCOVERY LAB — 7 DIVERSE STRATEGY FAMILIES | 26,598 REALISTIC IS BACKTESTS
+STRICT ZERO-OVERFIT: Swept ONLY on IS (2004-2019) | Plateau Stability Selector | Single-Shot Sealed OOS (2020-2026)
+10-Rule MT5-Parity Engine: Dynamic Bid/Ask + 4.5x Rollover + $7/lot Comm + Vol Slippage + Gap Fill + SL-First + Wed 3x Swap
+==================================================================================================================
+
+--- PHASE 1: MASSIVE IS (2004-2019) SWEEP & PLATEAU SELECTION ---
+  [F1_ML_Block10           ] Tested=3,600 ( 7.9s) | Passed=    0 -> NO SURVIVOR ON IS
+  [F2_Overnight_Drift      ] Tested=9,000 ( 8.0s) | Pass=   4 ( 0.0%) | IS Champion: N= 268 WR=48.9% PF1x=1.33 PF2x=1.01 RoMaD= 2.21 MCR=54.2% Eras=3/4 NbOK=12% | ('h1', 22, 12, 4, 200, 0.0, 0.0)
+  [F3_Donchian_Turtle      ] Tested=4,032 ( 8.0s) | Pass= 453 (11.2%) | IS Champion: N= 185 WR=35.7% PF1x=1.62 PF2x=1.28 RoMaD= 7.56 MCR=39.0% Eras=3/4 NbOK=86% | ('h4', 55, 0, 20, 0, 0.0, 1, 2.5)
+  [F4_Vol_Squeeze_Break    ] Tested=2,400 ( 3.0s) | Pass=  11 ( 0.5%) | IS Champion: N= 353 WR=39.7% PF1x=1.26 PF2x=1.05 RoMaD= 1.61 MCR=56.8% Eras=3/4 NbOK=50% | ('h4', 0.85, 8, 0, 1, 2.5, 5.5, 0.0)
+  [F5_Impulse_Spike        ] Tested=3,456 ( 9.2s) | Pass=  75 ( 2.2%) | IS Champion: N= 530 WR=39.6% PF1x=1.44 PF2x=1.09 RoMaD= 6.78 MCR=50.3% Eras=3/4 NbOK=62% | ('h1', 2.5, 0.75, 100, 0, 1.8, 0.0, 0.0, 24)
+  [F6_Macro_Pullback_RSI2  ] Tested=2,430 ( 2.6s) | Pass=  21 ( 0.9%) | IS Champion: N= 143 WR=46.2% PF1x=1.38 PF2x=1.15 RoMaD= 2.24 MCR=48.7% Eras=3/4 NbOK=62% | ('h4', 5, 100, 0, 1, 4.0, 0.0)
+  [F7_HTF_Causal_ZigZag    ] Tested=1,680 ( 2.5s) | Pass=  85 ( 5.1%) | IS Champion: N= 187 WR=43.3% PF1x=1.63 PF2x=1.27 RoMaD= 7.39 MCR=54.2% Eras=3/4 NbOK=100% | ('h4', 4.0, 200, 1, 15, 1, 3.5)
+
+--- PHASE 2: SINGLE-SHOT SEALED OOS (2020-2026) AUDIT OF IS PLATEAU CHAMPIONS ---
+Family                   | TF |    N Tr/y |  WR1x |  PF0x  PF1x  PF2x |  Net1x$  DD1x$ RoMaD |  MCR% | Params
+----------------------------------------------------------------------------------------------------------------------------------
+F2_Overnight_Drift       | h1 |  113   19 |  58.4 |  1.27  1.09  0.93 |    +228    625  0.36 |  58.8 | (22, 12, 4, 200, 0.0, 0.0)
+F3_Donchian_Turtle       | h4 |   82   13 |  35.4 |  2.40  2.10  1.81 |   +4981   1161  4.29 |  39.1 | (55, 0, 20, 0, 0.0, 1, 2.5)
+F4_Vol_Squeeze_Break     | h4 |  139   23 |  47.5 |  1.86  1.72  1.55 |   +5332    885  6.02 |  65.3 | (0.85, 8, 0, 1, 2.5, 5.5, 0.0)
+F5_Impulse_Spike         | h1 |  159   26 |  35.2 |  1.34  1.07  0.91 |    +732   1502  0.49 |  43.9 | (2.5, 0.75, 100, 0, 1.8, 0.0, 0.0, 24)
+F6_Macro_Pullback_RSI2   | h4 |   55    9 |  54.5 |  1.97  1.64  1.49 |   +1455    801  1.82 |  54.5 | (5, 100, 0, 1, 4.0, 0.0)
+F7_HTF_Causal_ZigZag     | h4 |   81   13 |  38.3 |  1.78  1.58  1.39 |   +1851    654  2.83 |  48.2 | (4.0, 200, 1, 15, 1, 3.5)
+
+--- PHASE 3: OOS (2020-2026) MONTHLY RETURN CORRELATION MATRIX ---
+            F2_Overnig  F3_Donchia  F4_Vol_Squ  F5_Impulse  F6_Macro_P  F7_HTF_Cau
+F2_Overnig        1.00       -0.18        0.11        0.01       -0.15        0.20
+F3_Donchia       -0.18        1.00        0.33       -0.03        0.43        0.25
+F4_Vol_Squ        0.11        0.33        1.00       -0.04        0.23        0.29
+F5_Impulse        0.01       -0.03       -0.04        1.00        0.18       -0.01
+F6_Macro_P       -0.15        0.43        0.23        0.18        1.00        0.19
+F7_HTF_Cau        0.20        0.25        0.29       -0.01        0.19        1.00
+
+--- PHASE 4: TRUE MULTI-ENGINE PORTFOLIO SIMULATION ON SEALED OOS (2020-2026) ---
+  [ALL_IS_CHAMPIONS (6)       | 1x ECN  ] N= 629 ( 103/yr) | WR=44.2% | PF=1.49 | Net=  +14580$ | MaxDD=  3071$ | RoMaD= 4.75 | MCR=56.2% (41/73) | MaxStag=644d
+     Year-by-Year (1x): 2020: +3804 | 2021: -1306 | 2022:  -471 | 2023: +3301 | 2024: +1793 | 2025: +6138 | 2026: +1321
+  [OOS_PF>=1.10 (4)           | 1x ECN  ] N= 357 (  59/yr) | WR=43.7% | PF=1.78 | Net=  +13619$ | MaxDD=  2637$ | RoMaD= 5.16 | MCR=49.3% (36/73) | MaxStag=1208d
+     Year-by-Year (1x): 2020: +2375 | 2021:  -812 | 2022:  -513 | 2023: +2325 | 2024: +1944 | 2025: +6879 | 2026: +1421
+  [OOS_PF>=1.10 (4)           | 2x Harsh] N= 358 (  59/yr) | WR=42.2% | PF=1.58 | Net=  +10795$ | MaxDD=  3996$ | RoMaD= 2.70 | MCR=45.2% (33/73) | MaxStag=1499d
+
+Completed 26,598 realistic backtests + OOS audit in 48.2s

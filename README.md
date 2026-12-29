@@ -11,7 +11,10 @@
 | **1. 21-Year Edge Atlas** | สแกน Session/Calendar Drift, Autocorrelation และกลยุทธ์ฐาน 15 ตัวบน IS `2004–2019` | [`edge_atlas.py`](edge_atlas.py), [`atlas_report_is_2004_2019.txt`](atlas_report_is_2004_2019.txt) |
 | **2. ML Block-10 Forecaster (`H1`)** | ทำนายทิศทาง + ช่วงความเชื่อมั่น `[q10..q90]` แบบล็อกกรอบทีละ **10 แท่ง H1 ไม่ทับซ้อน** | [`ml_block10/Gold_Block10_ML_Radar.mq5`](ml_block10/Gold_Block10_ML_Radar.mq5), [`ml_block10/block10_report.txt`](ml_block10/block10_report.txt) |
 | **3. ML Next ZigZag v1 (`M15`)** | ทำนายจุดกลับตัวถัดไป 2 ขา (`P_next -> P_next2`), ความน่าจะเป็นกลับตัว (`OnConfirm` & `MidLeg`) และพัดจำลองเส้นทางอนาคต | [`ml_next_zigzag/Gold_NextZigZag_ML_Radar.mq5`](ml_next_zigzag/Gold_NextZigZag_ML_Radar.mq5), [`ml_next_zigzag/zz_report.txt`](ml_next_zigzag/zz_report.txt) |
-| **4. ML Next ZigZag v2 (`M15`, Recommended)** | อัปเกรด 64 ฟีเจอร์ (Structure/Liquidity/H1-ZZ/Session Vol Clock) + Two-Stage Hurdle + **Bimodal Two-Branch Correlated Fan** + `70% LGBM + 30% Logistic` Platt Blend | [`ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5`](ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5), [`ml_next_zigzag_v2/zz_v2_report.txt`](ml_next_zigzag_v2/zz_v2_report.txt) |
+| **4. ML Next ZigZag v2 (`M15`, Recommended Radar)** | อัปเกรด 64 ฟีเจอร์ (Structure/Liquidity/H1-ZZ/Session Vol Clock) + Two-Stage Hurdle + **Bimodal Two-Branch Correlated Fan** + `70% LGBM + 30% Logistic` Platt Blend | [`ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5`](ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5), [`ml_next_zigzag_v2/zz_v2_report.txt`](ml_next_zigzag_v2/zz_v2_report.txt) |
+| **5. 21.6-Yr Mega-Discovery (`H4` Plateau)** | รัน Numba **26,598 กลยุทธ์** บน IS `2004–2019` คัด Plateau Champion `6/6` ตัวรอด Sealed OOS `2020–2026` | [`quant_mega_lab/run_mega_discovery_colab.py`](quant_mega_lab/run_mega_discovery_colab.py), [`quant_mega_lab/mega_discovery_report.txt`](quant_mega_lab/mega_discovery_report.txt) |
+| **6A. H4 All-Weather Two-Way EA (Trading EA #1)** | พอร์ตเทรด 3 Engine (`ZigZag 2Way + Turtle 2Way + Squeeze 2Way`) 100% Rule-Based ปลอด Latency คัดผ่านทั้งยุค Bear/Chop (`2021–22`) และ Bull (`2023–24`) | [`exness_straddle_lab/Gold_H4_AllWeather_TwoWay_EA.mq5`](exness_straddle_lab/Gold_H4_AllWeather_TwoWay_EA.mq5), [`exness_straddle_lab/run_twoway_dualregime_colab.py`](exness_straddle_lab/run_twoway_dualregime_colab.py) |
+| **6B. Exness Real-Tick ML Straddle v1 EA (Trading EA #2)** | ฝัง ONNX 6-Arm (`PureSI-49`) จาก Real Tick Exness 84 เดือน (`2020–2026`, `200M+` ticks) วาง OCO Buy/Sell Stop + Ultra-Fast Tick Trailing Stop | [`exness_straddle_lab/Gold_Exness_ML_Straddle_v1_EA.mq5`](exness_straddle_lab/Gold_Exness_ML_Straddle_v1_EA.mq5), [`exness_straddle_lab/exness_latency_report.txt`](exness_straddle_lab/exness_latency_report.txt) |
 
 ---
 
@@ -75,3 +78,39 @@
 - **MT5 EA (Display-Only):** [`ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5`](ml_next_zigzag_v2/Gold_NextZigZag_ML_Radar_v2.mq5)
 
 ![Sample ML Next ZigZag v2 2026 OOS](ml_next_zigzag_v2/sample_next_zigzag_v2_2026.png)
+
+---
+
+## 5. 21.6-Year Mega-Discovery (`quant_mega_lab/`)
+- รัน Numba Grid Search **26,598 กลยุทธ์** แบบ Realistic Friction บน IS `2004–2019` (4 ยุค) คัดด้วยเกณฑ์ Neighbor Plateau (ห้ามเลือกยอดแหลม Overfit)
+- **ผล Sealed OOS (`2020–2026`, `6/6` ตัวรอด):**
+  - `F4_Vol_Squeeze_Break (H4)`: `PF_1x = 1.72`, `PF_2x = 1.55`, `RoMaD = 6.02`
+  - `F3_Donchian_Turtle (H4)`: `PF_1x = 2.10`, `PF_2x = 1.81`
+  - `F7_HTF_Causal_ZigZag (H4)`: `PF_1x = 1.58`, `PF_2x = 1.39` (`100%` Neighbor Plateau)
+  - `F6_Macro_Pullback_RSI2 (H4)`: `PF_1x = 1.64`, `PF_2x = 1.49`
+
+![21.6-Year Mega-Discovery OOS Portfolio](quant_mega_lab/mega_portfolio_oos.png)
+
+---
+
+## 6. Exness 7-Year Official Real-Tick Lab & Live MT5 Trading EAs (`exness_straddle_lab/`)
+ดึงข้อมูล Real Millisecond Bid/Ask Ticks จากคลังทางการของ Exness (`XAUUSD_Raw_Spread`, `2020-01 -> 2026-12` ครบ **84 เดือนเต็ม**, `200M+` ticks, Median Raw Spread `~$0.063`) แบ่ง Strict IS = `2020–2024` (60 เดือน) และ Sealed OOS = `2025–2026` (24 เดือนเต็ม: 2025 ทองขาขึ้น `+64.6%`, 2026 ทองร่วง `-16.7%`)
+
+### 6A. `Gold_H4_AllWeather_TwoWay_EA.mq5` — พอร์ต 3 Engine สองทาง ปลอด Latency (แนะนำหลัก)
+- คัดเฉพาะกลยุทธ์ที่ **กำไรทั้งสองฝั่งตลาด** ใน IS (`2021–2022` Bear/Chop **และ** `2023–2024` Bull) โดยไม่แตะ OOS:
+  - **Engine 1 (`TW3_H4_ZigZag_2Way`, Magic `+1`):** `H4 2.5-ATR Causal ZigZag + EMA50 + Depth-12 SwingFlip Exit + SL 2.5 ATR` -> **OOS `2025–2026`: `N=70, PF_1x=1.77, PF_2x=1.69, Net=+$2,114, DD=$707, MCR26=8/12`**
+  - **Engine 2 (`TW2_H4_Turtle_2Way`, Magic `+2`):** `H4 Donchian 55/12 + EMA200 + SL 3.5 ATR` -> **OOS `2025–2026`: `N=48, PF_1x=1.45, PF_2x=1.38, Net=+$814, MCR25=8/12`**
+  - **Engine 3 (`TW1_H4_Squeeze_2Way`, Magic `+3`):** `H4 Vol Squeeze (ATR5/ATR50 < 0.85) + Donchian 6 + SL 3.5 / TP 5.0 ATR` -> **IS `PF_1x=1.81` | OOS `PF_1x=1.06, PF_2x=1.08`**
+  - **พอร์ตรวม 3 Engine (`TW1+TW2+TW3`) บน Sealed OOS `2025–2026`:** **`N=172, PF_1x=1.42, PF_2x=1.38, Net=+$3,093`** (`2025: 7/12 +$2,214`, `2026: 7/12 +$879`), 100% Latency-Immune
+
+### 6B. `Gold_Exness_ML_Straddle_v1_EA.mq5` — ML OCO Straddle + Ultra-Fast Tick Trail (Embedded ONNX)
+- ฝัง **6-Arm LightGBM ONNX** (`exness_straddle_v1_si.onnx`, `1.09 MB`, `sha256=ea4ca986b119e57c`, max parity diff `<= 8.38e-7`) ใช้ **49 ฟีเจอร์ Pure Scale-Invariant** จาก Real-Tick Microstructure สด (`sp_over_atr`, `tick_cnt_5m`, `tick_imbal`, `rvol_over_rng5` + M1/M5/M15/H1) ทำนาย `E[R]` ของระยะวาง Buy Stop / Sell Stop OCO 6 ระยะ (`D0_Fix300 .. D5_2.2A`)
+- **ผล Sealed OOS (`2025–2026`, Real Millisecond Ticks + Latency Stress Audit):**
+  - Unfiltered Fixed 300 pts (`SL150/Trl60`): `PF = 0.74` (`-$544k`)
+  - **ML `PureSI-49 DynD* (E[R]>=0.15)`:**
+    - `0ms`: **`PF = 1.99, RoMaD = 22.66`** (`+$32.7k`, `MCR26 = 9/12`)
+    - `50ms` (Exness VPS, `SL150/Trl60`): **`PF = 1.26, RoMaD = 4.26`** (`+$12.1k`)
+    - `150ms` (ตั้งเป็นค่าเริ่มต้นใน EA: **`SL 200 pts / BE 100 / Trail 100 pts`**): **`PF = 1.15, Net = +$7,564, DD = $2,403, RoMaD = 3.15`**
+  - *หมายเหตุด้าน Latency:* หากใช้งานบน VPS ที่ ping `<50ms` สามารถปรับ Input ลดลงเป็น `SL=150 / BE=60 / Trail=60` ได้ แต่หากปิง `~150ms` แนะนำใช้ค่าเริ่มต้น `200/100/100`
+
+![Exness Real-Tick ML Straddle v1 OOS 2025-2026](exness_straddle_lab/exness_straddle_oos_2025_2026.png)

@@ -6,6 +6,7 @@ __pycache__/
 # Large regenerable intermediate datasets & pickle models
 *.parquet
 *.joblib
+*.npz
 *.csv
 ml_block10/block10_bytes.mqh
 
