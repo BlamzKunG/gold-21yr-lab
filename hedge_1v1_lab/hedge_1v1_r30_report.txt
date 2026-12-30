@@ -1,0 +1,58 @@
+========================================================================================================================================
+ROUND 30 (COLAB GRAND VERIFICATION): 312,019,963 OFFICIAL EXNESS REAL TICKS (2020-2026, 84 MO) + ZERO-RETUNE XAGUSD SILVER!
+========================================================================================================================================
+
+[1/4] Downloading 84 Official Exness XAUUSD (2020-2026) + 24 XAGUSD Silver (2025-2026) Tick ZIPs...
+  Downloaded XAUUSD: 84/84 months | XAGUSD: 36/24 months in 39.9s
+  Parsed 312,019,963 XAUUSD Real Ticks (H1=40816, H4=11043, D1=2147) & 53,501,180 XAGUSD Real Ticks in 342.1s
+
+[2/4] Streaming ALL 84 Months (312,019,963 Official Real Ticks) across 23 Sovereign Scenarios...
+
+[R30_A] GRAND 7-YEAR (2020-2026 = ALL 84 MONTHS, 312,019,963 OFFICIAL EXNESS REAL TICKS!) RESULTS:
+  OLD_4P_SMART_BE2   [1xSwFr]  | 7Y:$   +18322 TickDD:17.5% RoM= 6.16 PF=2.67 MCR=63.1% (6/7Y) Tr= 887 MinFM=$  9765 | OOS(25-26):$  +7195 PF=4.79 25= 9/12 26= 7/12
+  OLD_4P_SMART_BE2   [1xSwap]  | 7Y:$   +17118 TickDD:18.3% RoM= 5.66 PF=2.49 MCR=59.5% (6/7Y) Tr= 887 MinFM=$  9754 | OOS(25-26):$  +6920 PF=4.51 25= 8/12 26= 7/12
+  TRIO_H1_D1         [1xSwFr]  | 7Y:$   +18669 TickDD:19.7% RoM= 4.76 PF=2.15 MCR=60.7% (7/7Y) Tr=1759 MinFM=$  9596 | OOS(25-26):$  +8001 PF=3.53 25= 9/12 26= 7/12
+  TRIO_H1_D1         [1xSwap]  | 7Y:$   +17428 TickDD:20.9% RoM= 4.30 PF=2.04 MCR=60.7% (7/7Y) Tr=1759 MinFM=$  9596 | OOS(25-26):$  +7704 PF=3.37 25= 9/12 26= 7/12
+  TRIO_H1_D1         [2x+300]  | 7Y:$   +14156 TickDD:24.9% RoM= 3.16 PF=1.78 MCR=59.5% (7/7Y) Tr=1761 MinFM=$  9586 | OOS(25-26):$  +7025 PF=2.98 25= 9/12 26= 6/12
+  TRIO_H1_D1         [TORTUR]  | 7Y:$    +1782 TickDD:73.1% RoM= 0.16 PF=1.07 MCR=48.8% (3/7Y) Tr=1765 MinFM=$  3239 | OOS(25-26):$  +5647 PF=2.37 25= 8/12 26= 6/12
+  TRIO_H1_D1 COMP0.7%[1xSwap]  | 7Y:$   +19954 TickDD:24.9% RoM= 4.41 PF=1.91 MCR=59.5% (7/7Y) Tr=1759 MinFM=$  9719 | OOS(25-26):$ +11896 PF=2.73 25= 9/12 26= 6/12
+  QUAD_A_RW          [1xSwFr]  | 7Y:$   +21827 TickDD:20.9% RoM= 5.06 PF=2.14 MCR=61.9% (6/7Y) Tr=2369 MinFM=$  9581 | OOS(25-26):$  +9819 PF=3.86 25= 9/12 26= 8/12
+  QUAD_A_RW          [1xSwap]  | 7Y:$   +20426 TickDD:22.1% RoM= 4.60 PF=2.04 MCR=61.9% (6/7Y) Tr=2369 MinFM=$  9579 | OOS(25-26):$  +9482 PF=3.70 25= 9/12 26= 8/12
+  QUAD_A_RW          [2x+300]  | 7Y:$   +16599 TickDD:29.0% RoM= 3.05 PF=1.77 MCR=61.9% (6/7Y) Tr=2372 MinFM=$  9564 | OOS(25-26):$  +8715 PF=3.29 25= 9/12 26= 8/12
+  QUAD_A_RW          [TORTUR]  | 7Y:$     +641 TickDD:88.5% RoM= 0.05 PF=1.02 MCR=51.2% (3/7Y) Tr=2380 MinFM=$   805 | OOS(25-26):$  +6963 PF=2.55 25= 9/12 26= 7/12
+  QUAD_A_RW COMP     [1xSwap]  | 7Y:$   +20015 TickDD:24.4% RoM= 4.53 PF=1.94 MCR=61.9% (6/7Y) Tr=2369 MinFM=$  9749 | OOS(25-26):$ +12510 PF=2.97 25= 9/12 26= 8/12
+  QUAD_B_RW          [1xSwFr]  | 7Y:$   +24489 TickDD:20.2% RoM= 5.39 PF=2.16 MCR=61.9% (7/7Y) Tr=2876 MinFM=$  9485 | OOS(25-26):$  +9832 PF=3.25 25= 9/12 26= 7/12
+  QUAD_B_RW          [1xSwap]  | 7Y:$   +22945 TickDD:21.4% RoM= 4.90 PF=2.06 MCR=61.9% (7/7Y) Tr=2876 MinFM=$  9485 | OOS(25-26):$  +9470 PF=3.12 25= 9/12 26= 7/12
+  QUAD_B_RW          [2x+300]  | 7Y:$   +18686 TickDD:25.5% RoM= 3.72 PF=1.79 MCR=59.5% (6/7Y) Tr=2878 MinFM=$  9471 | OOS(25-26):$  +8613 PF=2.78 25= 9/12 26= 7/12
+  QUAD_B_RW          [TORTUR]  | 7Y:$    +2656 TickDD:81.3% RoM= 0.20 PF=1.08 MCR=52.4% (3/7Y) Tr=2885 MinFM=$  1920 | OOS(25-26):$  +6825 PF=2.23 25= 9/12 26= 7/12
+  QUAD_B_RW COMP     [1xSwap]  | 7Y:$   +25214 TickDD:25.2% RoM= 4.23 PF=1.91 MCR=60.7% (7/7Y) Tr=2876 MinFM=$  9687 | OOS(25-26):$ +14732 PF=2.48 25= 9/12 26= 7/12
+  FUSED_1v1_VolSq    [1xSwFr]  | 7Y:$   +14358 TickDD:16.6% RoM= 4.81 PF=2.04 MCR=60.7% (6/7Y) Tr=1073 MinFM=$  9765 | OOS(25-26):$  +5483 PF=3.07 25= 8/12 26= 8/12
+  FUSED_1v1_VolSq    [1xSwap]  | 7Y:$   +13154 TickDD:17.7% RoM= 4.24 PF=1.92 MCR=60.7% (6/7Y) Tr=1073 MinFM=$  9754 | OOS(25-26):$  +5225 PF=2.92 25= 8/12 26= 8/12
+  FUSED_1v1_VolSq    [2x+300]  | 7Y:$   +10817 TickDD:23.7% RoM= 2.70 PF=1.70 MCR=58.3% (5/7Y) Tr=1071 MinFM=$  9733 | OOS(25-26):$  +4833 PF=2.72 25= 8/12 26= 8/12
+  FUSED_1v1_VolSq    [TORTUR]  | 7Y:$    +4624 TickDD:44.1% RoM= 0.67 PF=1.23 MCR=54.8% (4/7Y) Tr=1080 MinFM=$  8172 | OOS(25-26):$  +4670 PF=2.44 25= 8/12 26= 8/12
+  FUSED_1v1_QUAD_A   [1xSwFr]  | 7Y:$   +14725 TickDD:16.5% RoM= 5.15 PF=2.05 MCR=58.3% (6/7Y) Tr=1013 MinFM=$  9765 | OOS(25-26):$  +5439 PF=2.43 25= 7/12 26= 7/12
+  FUSED_1v1_QUAD_A   [1xSwap]  | 7Y:$   +13481 TickDD:17.1% RoM= 4.63 PF=1.93 MCR=58.3% (6/7Y) Tr=1013 MinFM=$  9754 | OOS(25-26):$  +5152 PF=2.32 25= 7/12 26= 7/12
+
+  [7-YEAR EXACT REAL-TICK CALENDAR-YEAR BREAKDOWN (2020..2026) — 1xSwap & 1xSwFr Core Titans!]
+    OLD_4P_SMART_BE2   [1xSwFr]  | 2020: +3946 2021: +1794 2022:   -15 2023: +2535 2024: +2867 2025: +4489 2026: +2705 | Pos=6/7
+    TRIO_H1_D1         [1xSwap]  | 2020: +5497 2021:  +557 2022: +1004 2023: +1051 2024: +1614 2025: +5713 2026: +1991 | Pos=7/7
+    QUAD_A_RW          [1xSwap]  | 2020: +6530 2021:  -227 2022: +1257 2023: +1749 2024: +1635 2025: +6994 2026: +2488 | Pos=6/7
+    QUAD_B_RW          [1xSwap]  | 2020: +6832 2021:  +663 2022: +1242 2023: +2552 2024: +2187 2025: +6957 2026: +2513 | Pos=7/7
+    FUSED_1v1_VolSq    [1xSwFr]  | 2020: +4615 2021: +1872 2022: -1405 2023: +3508 2024:  +285 2025: +3525 2026: +1958 | Pos=6/7
+    FUSED_1v1_QUAD_A   [1xSwFr]  | 2020: +4107 2021: +1100 2022:  +880 2023: +3238 2024:   -39 2025: +3795 2026: +1644 | Pos=6/7
+    TRIO_H1_D1         [TORTUR]  | 2020: +3557 2021: -2638 2022: -1979 2023: -1675 2024: -1130 2025: +4485 2026: +1162 | Pos=3/7
+    QUAD_A_RW          [TORTUR]  | 2020: +3914 2021: -4333 2022: -2385 2023: -1763 2024: -1754 2025: +5439 2026: +1525 | Pos=3/7
+    QUAD_B_RW          [TORTUR]  | 2020: +4247 2021: -3444 2022: -2574 2023: -1004 2024: -1393 2025: +5335 2026: +1491 | Pos=3/7
+
+[3/4] [R30_B] ZERO-RETUNE CROSS-ASSET PROOF ON OFFICIAL EXNESS `XAGUSD` (SILVER) REAL TICKS (2025-2026, 53,501,180 Ticks!)
+  XAG_OLD_4P_SMART   [1xSwap]  | 2Y Silver:$   +4507 TickDD:20.4% RoM= 1.96 PF=1.87 MCR=62.5% Tr= 257 | 25= 8/12 26= 7/12
+  XAG_TRIO_H1_D1     [1xSwap]  | 2Y Silver:$   +5436 TickDD:27.2% RoM= 1.93 PF=1.77 MCR=62.5% Tr= 490 | 25= 7/12 26= 8/12
+  XAG_TRIO_H1_D1     [2x+300]  | 2Y Silver:$   +3800 TickDD:32.4% RoM= 1.16 PF=1.48 MCR=58.3% Tr= 491 | 25= 6/12 26= 8/12
+  XAG_QUAD_A_RW      [1xSwap]  | 2Y Silver:$   +5140 TickDD:32.5% RoM= 1.54 PF=1.62 MCR=62.5% Tr= 678 | 25= 7/12 26= 8/12
+  XAG_QUAD_A_RW      [2x+300]  | 2Y Silver:$   +3179 TickDD:39.7% RoM= 0.79 PF=1.34 MCR=58.3% Tr= 679 | 25= 6/12 26= 8/12
+  XAG_QUAD_B_RW      [1xSwap]  | 2Y Silver:$   +5762 TickDD:34.9% RoM= 1.58 PF=1.61 MCR=62.5% Tr= 799 | 25= 7/12 26= 8/12
+  XAG_QUAD_B_RW      [2x+300]  | 2Y Silver:$   +3481 TickDD:43.9% RoM= 0.78 PF=1.32 MCR=58.3% Tr= 800 | 25= 6/12 26= 8/12
+  XAG_FUSED_1v1_Vol  [1xSwFr]  | 2Y Silver:$   +3254 TickDD:18.5% RoM= 1.59 PF=1.56 MCR=62.5% Tr= 328 | 25= 7/12 26= 8/12
+  XAG_FUSED_1v1_4A   [1xSwFr]  | 2Y Silver:$   +4661 TickDD:20.1% RoM= 2.10 PF=1.99 MCR=62.5% Tr= 281 | 25= 7/12 26= 8/12
+
+ROUND 30 GRAND 312M-TICK + XAGUSD SILVER VERIFICATION COMPLETE in 925.0s!

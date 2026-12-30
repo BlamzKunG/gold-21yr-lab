@@ -1,0 +1,35 @@
+================================================================================================================================
+ROUND 14: 22.5-YEAR GRAND TOURNAMENT (REALISTIC NOTIONAL SWAP + DEAD-VOL REGIME GUARD + EXNESS REAL-TICK OOS)
+================================================================================================================================
+  Era 2004-09 H4_ATR/Price: p25=0.467% | med=0.607% | p75=0.815%
+  Era 2010-12 H4_ATR/Price: p25=0.422% | med=0.518% | p75=0.651%
+  Era 2013-15 H4_ATR/Price: p25=0.407% | med=0.497% | p75=0.619%
+  Era 2016-19 H4_ATR/Price: p25=0.319% | med=0.379% | p75=0.474%
+  Era 2020-24 H4_ATR/Price: p25=0.398% | med=0.472% | p75=0.573%
+  Era 2025 H4_ATR/Price: p25=0.458% | med=0.555% | p75=0.745%
+
+[R14_A/B] 21-YEAR MULTI-ERA TOURNAMENT (2004 -> 2024) WITH REALISTIC NOTIONAL SWAP & DEAD-VOL REGIME GUARD
+  A1_4P_CONV_NAT         [Swap]  | E1: +9655 | E2: +2065 | E3: +1557 | E4:  +320 | E5: +7904 | TOT: +21521 (RoM=5.06, PF=1.50, 5/5 Eras!)
+  A2_4P_CONV_ALW         [Swap]  | E1: +7002 | E2:  +607 | E3: +1104 | E4: -1521 | E5: +5211 | TOT: +12464 (RoM=2.47, PF=1.30, 4/5 Eras!)
+  A2_4P_CONV_ALW         [SwFr]  | E1: +7760 | E2: +1031 | E3: +1486 | E4:  -750 | E5: +5972 | TOT: +15558 (RoM=3.40, PF=1.39, 4/5 Eras!)
+  A3_4P_PLOCK_CLOSE_NAT  [Swap]  | E1:+10494 | E2: +1360 | E3:   +14 | E4:  -990 | E5: +9018 | TOT: +20263 (RoM=3.91, PF=1.42, 4/5 Eras!)
+  A4_4P_PLOCK_CLOSE_ALW  [Swap]  | E1: +8518 | E2:  -947 | E3:  -850 | E4: -3378 | E5: +8569 | TOT: +12318 (RoM=1.79, PF=1.24, 2/5 Eras!)
+  A4_4P_PLOCK_CLOSE_ALW  [SwFr]  | E1: +9386 | E2:  -434 | E3:  -420 | E4: -2531 | E5: +9453 | TOT: +15863 (RoM=2.62, PF=1.32, 2/5 Eras!)
+  B1_4P_CONV_NAT_VF030   [Swap]  | E1:+10054 | E2: +1429 | E3: +1130 | E4: -2913 | E5: +8224 | TOT: +18114 (RoM=2.16, PF=1.38, 4/5 Eras!)
+  B2_4P_CONV_NAT_VF035   [Swap]  | E1: +8962 | E2: +1486 | E3:  +104 | E4: +1028 | E5: +5656 | TOT: +17454 (RoM=4.46, PF=1.38, 5/5 Eras!)
+  B3_4P_PLOCK_ALW_VF030  [SwFr]  | E1: +8797 | E2:  -354 | E3: -1590 | E4: -3883 | E5: +4786 | TOT:  +7861 (RoM=0.99, PF=1.16, 2/5 Eras!)
+  A4_4P_PLOCK_CLOSE_ALW  [2x]    | E1: +3963 | E2: -3621 | E3: -3778 | E4: -7542 | E5: +3888 | TOT:  -6695 (RoM=-0.40, PF=0.89, 2/5 Eras!)
+
+================================================================================================================================
+[R14_C] EXACT MILLISECOND REAL-TICK OOS (2025-2026): BASELINE vs DEAD-VOL GUARD (VF=0.30% & 0.35%)
+================================================================================================================================
+Round 14 Real-Tick OOS Replay done in 127.6s!
+
+  CHAMP_NAT_VF030       [1xSwap,150ms]     | TrueEq=$  +5894 | TickDD=$ 2327 (16.6%) | RoMaD=2.53 | M_PF=3.52 | 25=8/12 26=7/12 | Cl=138 | Both= 0.0% | MC=97.9%
+  CHAMP_NAT_VF030       [2xHARSH,300ms]    | TrueEq=$  +5677 | TickDD=$ 2304 (16.6%) | RoMaD=2.46 | M_PF=3.36 | 25=8/12 26=7/12 | Cl=138 | Both= 0.0% | MC=97.8%
+  CHAMP_PLOCK_ALW_VF030 [1xSwap,150ms]     | TrueEq=$  +5189 | TickDD=$ 2045 (13.4%) | RoMaD=2.54 | M_PF=3.12 | 25=9/12 26=7/12 | Cl=318 | Both=13.5% | MC=96.0%
+  CHAMP_PLOCK_ALW_VF030 [1xSwFr,150ms]     | TrueEq=$  +5350 | TickDD=$ 2050 (13.3%) | RoMaD=2.61 | M_PF=3.21 | 25=9/12 26=7/12 | Cl=318 | Both=13.5% | MC=96.2%
+  CHAMP_PLOCK_ALW_VF030 [2xHARSH,300ms]    | TrueEq=$  +4909 | TickDD=$ 2040 (13.6%) | RoMaD=2.41 | M_PF=2.94 | 25=8/12 26=7/12 | Cl=318 | Both=13.5% | MC=95.3%
+  CHAMP_PLOCK_ALW_VF030 [1.5%Comp,SwFr]    | TrueEq=$  +8445 | TickDD=$ 2881 (17.2%) | RoMaD=2.93 | M_PF=3.56 | 25=9/12 26=7/12 | Cl=318 | Both=13.5% | MC=96.7%
+  CHAMP_PLOCK_NAT_VF030 [1xSwap,150ms]     | TrueEq=$  +5546 | TickDD=$ 2209 (14.2%) | RoMaD=2.51 | M_PF=3.32 | 25=8/12 26=7/12 | Cl=203 | Both= 0.0% | MC=97.6%
+  CHAMP_PLOCK_NAT_VF030 [1.5%Comp,SwFr]    | TrueEq=$  +9331 | TickDD=$ 3137 (17.9%) | RoMaD=2.97 | M_PF=3.66 | 25=9/12 26=7/12 | Cl=203 | Both= 0.0% | MC=98.3%

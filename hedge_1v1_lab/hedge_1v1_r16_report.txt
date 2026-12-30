@@ -1,0 +1,55 @@
+================================================================================================================================
+ROUND 16: CAUSAL ROLLING-WFO PLATEAU + 21-YR PURE-SI LightGBM META-LABELER + D1 PILLAR #5 HUNT (REAL-TICK OOS!)
+================================================================================================================================
+
+[R16_A] CAUSAL ROLLING-WFO PLATEAU CHECK (2010-2024 = 15 CONSECUTIVE OOS YEARS, ZERO LOOKAHEAD!)
+  WFO_STATIC _NAT           | Net=$ +11686 | DD=$ 4256 | RoMaD=2.75 | M_PF=1.34 | MCR=54.4% | PosYrs= 9/15
+  WFO_STATIC _SMART_LOCK    | Net=$  +7587 | DD=$ 4481 | RoMaD=1.69 | M_PF=1.24 | MCR=51.7% | PosYrs= 9/15
+  WFO_ROLL_1Y_NAT           | Net=$ +13226 | DD=$ 4552 | RoMaD=2.91 | M_PF=1.37 | MCR=51.7% | PosYrs= 8/15
+  WFO_ROLL_1Y_SMART_LOCK    | Net=$ +10021 | DD=$ 4671 | RoMaD=2.15 | M_PF=1.31 | MCR=52.2% | PosYrs= 8/15
+  WFO_ROLL_2Y_NAT           | Net=$ +12928 | DD=$ 4665 | RoMaD=2.77 | M_PF=1.36 | MCR=53.3% | PosYrs=10/15
+  WFO_ROLL_2Y_SMART_LOCK    | Net=$ +10236 | DD=$ 4505 | RoMaD=2.27 | M_PF=1.31 | MCR=55.0% | PosYrs=10/15
+  WFO_ROLL_3Y_NAT           | Net=$ +18909 | DD=$ 3592 | RoMaD=5.26 | M_PF=1.54 | MCR=56.7% | PosYrs=12/15
+  WFO_ROLL_3Y_SMART_LOCK    | Net=$ +13807 | DD=$ 4340 | RoMaD=3.18 | M_PF=1.42 | MCR=57.2% | PosYrs= 9/15
+  WFO_ROLL_4Y_NAT           | Net=$ +11965 | DD=$ 3482 | RoMaD=3.44 | M_PF=1.32 | MCR=52.8% | PosYrs= 7/15
+  WFO_ROLL_4Y_SMART_LOCK    | Net=$  +7635 | DD=$ 3905 | RoMaD=1.96 | M_PF=1.23 | MCR=53.3% | PosYrs= 8/15
+  WFO_ROLL_5Y_NAT           | Net=$ +14275 | DD=$ 3540 | RoMaD=4.03 | M_PF=1.39 | MCR=55.0% | PosYrs=10/15
+  WFO_ROLL_5Y_SMART_LOCK    | Net=$  +8223 | DD=$ 4602 | RoMaD=1.79 | M_PF=1.24 | MCR=53.9% | PosYrs= 9/15
+
+[R16_C] DAILY D1 PILLAR #5 DISCOVERY HUNT (2004-2024 = 21 FULL YEARS, STANDALONE + 5-PILLAR FUSION!)
+  STANDALONE D1_Donchian20_10   | 21yr Net=$  +6116 | DD=$ 3671 | RoM=1.67 | MPF=1.15
+  5-PILLAR + D1_Donchian20_10   | E1: +9761 E2: +1040 E3: +3092 E4:  +895 E5: +5026 | TOT:$ +19620 (RoM=4.46, PF=1.45, 5/5)
+  STANDALONE D1_ADX22_DMI       | 21yr Net=$  +1478 | DD=$ 3274 | RoM=0.45 | MPF=1.15
+  5-PILLAR + D1_ADX22_DMI       | E1:+10101 E2: +1888 E3: +1310 E4:  +346 E5: +7532 | TOT:$ +21377 (RoM=4.61, PF=1.49, 5/5)
+
+================================================================================================================================
+[R16_B] 21-YEAR PURE-SI LightGBM META-LABELING GATEKEEPER (2004-2024 CHRONO CV -> SEALED REAL-TICK OOS 2025-2026!)
+================================================================================================================================
+  Extracted 1584 4-Pillar Global Pos<=2 unhedging trades (2004-2024) | Base WinRate=32.6% | Mean R=+0.092R
+  15-Year Strictly Causal Expanding-CV OOF AUC (2010-2024, 1175 trades): 0.5067
+  2010-2024 OOF BASELINE_NoML  | Net=$ +11741 | DD=$ 4402 | RoMaD=2.67 | M_PF=1.33 | MCR=54.4%
+  2010-2024 OOF ML_Gate_p>=.35 | Net=$   +998 | DD=$ 3677 | RoMaD=0.27 | M_PF=1.05 | MCR=38.3%
+  2010-2024 OOF ML_Gate_p>=.40 | Net=$  +1739 | DD=$ 3169 | RoMaD=0.55 | M_PF=1.12 | MCR=27.8%
+  2010-2024 OOF ML_Gate_p>=.45 | Net=$  +2781 | DD=$ 2090 | RoMaD=1.33 | M_PF=1.44 | MCR=15.6%
+  2010-2024 OOF ML_ContScale   | Net=$  +5130 | DD=$ 2267 | RoMaD=2.26 | M_PF=1.30 | MCR=52.8%
+  Top LightGBM Meta-Labeler Features: ret24:98, d_em50:82, h4_vr:80, rng_pos:75, vol_pct:70, ret120:55
+
+================================================================================================================================
+[R16_OOS] SEALED EXACT MILLISECOND REAL-TICK OOS (2025-2026): CAUSAL WFO-3Y + FROZEN LightGBM META-LABELER + D1 PILLAR #5!
+================================================================================================================================
+  Causal Rolling-3Y Weights for OOS Year 2025 (from 2022-2024): E1=1.57, E2=1.41, E3=0.55, E4=0.48
+  Causal Rolling-3Y Weights for OOS Year 2026 (from 2023-2025): E1=1.28, E2=1.24, E3=0.57, E4=0.91
+  4P_STATIC_NAT        [1xSwap]    | Eq=$  +5824 | DD=$ 2332 (16.7%) | RoM=2.50 | MPF=3.50 | 25= 8/12 26= 7/12 | Cl=139 | Both= 0.0% | MC=97.6%
+  4P_ROLL3Y_NAT        [1xSwap]    | Eq=$  +4652 | DD=$ 2241 (15.5%) | RoM=2.08 | MPF=2.73 | 25= 9/12 26= 6/12 | Cl=125 | Both= 0.0% | MC=94.1%
+  4P_ROLL3Y_NAT        [2xHARSH]   | Eq=$  +4448 | DD=$ 2234 (15.6%) | RoM=1.99 | MPF=2.62 | 25= 9/12 26= 6/12 | Cl=125 | Both= 0.0% | MC=93.4%
+  4P_ROLL3Y_SMART_1v1  [1xSwap]    | Eq=$  +3204 | DD=$ 1681 (12.4%) | RoM=1.91 | MPF=2.30 | 25= 9/12 26= 6/12 | Cl=192 | Both=15.1% | MC=89.1%
+  4P_ROLL3Y_SMART_1v1  [1xSwFr]    | Eq=$  +3348 | DD=$ 1687 (12.4%) | RoM=1.99 | MPF=2.38 | 25= 9/12 26= 6/12 | Cl=192 | Both=15.1% | MC=89.7%
+  4P_ROLL3Y_SMART_1v1  [1.5%SwFr]  | Eq=$  +5042 | DD=$ 2230 (14.6%) | RoM=2.26 | MPF=2.69 | 25= 9/12 26= 7/12 | Cl=184 | Both=15.1% | MC=90.4%
+  4P_LGBM_Gate40_NAT   [1xSwap]    | Eq=$   +619 | DD=$  545 ( 5.0%) | RoM=1.14 | MPF=5.41 | 25= 1/12 26= 3/12 | Cl=  4 | Both= 0.0% | MC=100.0%
+  4P_LGBM_Gate40_SM1v1 [1xSwFr]    | Eq=$   +416 | DD=$  507 ( 4.8%) | RoM=0.82 | MPF=3.16 | 25= 1/12 26= 4/12 | Cl=288 | Both=97.1% | MC=57.3%
+  4P_LGBM_ContSc_NAT   [1xSwap]    | Eq=$  +2338 | DD=$ 1204 ( 9.3%) | RoM=1.94 | MPF=2.62 | 25= 9/12 26= 6/12 | Cl=139 | Both= 0.0% | MC=95.0%
+  4P_LGBM_ContSc_SM1v1 [1xSwFr]    | Eq=$  +3798 | DD=$ 1716 (13.6%) | RoM=2.21 | MPF=3.35 | 25= 9/12 26= 6/12 | Cl=214 | Both=13.5% | MC=95.0%
+  5P_Plus_D1_Don20_NAT [1xSwap]    | Eq=$  +7195 | DD=$ 4482 (24.7%) | RoM=1.61 | MPF=2.95 | 25= 8/12 26= 6/12 | Cl=126 | Both= 0.0% | MC=88.4%
+  5P_Plus_D1_ADX22_NAT [1xSwap]    | Eq=$  +5738 | DD=$ 2445 (16.7%) | RoM=2.35 | MPF=3.24 | 25= 9/12 26= 6/12 | Cl=132 | Both= 0.0% | MC=96.2%
+
+Round 16 Real-Tick OOS Replay done in 129.4s! Total script: 136.8s

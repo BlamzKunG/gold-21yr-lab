@@ -1,0 +1,42 @@
+==================================================================================================================================
+ROUND 28 (LOCAL ZERO-CU 21-YR PROOF 2004-2024): 6 ORTHOGONAL ENGINES + 27-NEIGHBOR PLATEAUS + MULTI-FACTOR & Pos<=2 UPGRADES!
+==================================================================================================================================
+
+[R28_A] FIRST-EVER 21-YEAR (2004-2024) AUDIT OF 6 GENUINELY ORTHOGONAL ENGINES ($100 Risk, Full Swap, 1x & 2x HARSH!)
+  O1_N2_AsianBox_ORB   | E1: +3843 E2: -7305 E3: +3861 E4: -5244 E5: -1560 | 21Y:$  -6557(2x:$ -45697) RoM=-0.40 PF=0.89 (2/5) Tr=7924 | rDuo=+0.31
+  O1_N2_AsianBox_BE20  | E1: +3298 E2: -7262 E3: +2289 E4: -7144 E5: -1921 | 21Y:$ -10891(2x:$ -50192) RoM=-0.54 PF=0.81 (2/5) Tr=8566 | rDuo=+0.31
+  O2_London_NY_Impulse | E1: -3759 E2: -2541 E3: +3792 E4: -4160 E5:  +958 | 21Y:$  -5766(2x:$ -22878) RoM=-0.76 PF=0.84 (2/5) Tr=3565 | rDuo=+0.26
+  O3_D1_Don20_10       | E1:  -571 E2:  +506 E3:  +276 E4:  +219 E5:  -670 | 21Y:$   -235(2x:$  -1093) RoM=-0.15 PF=0.98 (3/5) Tr= 180 | rDuo=+0.19
+  O4_D1_KeltSlope      | E1:   -55 E2:  +245 E3:  +139 E4:  +803 E5:  -496 | 21Y:$   +637(2x:$   -103) RoM= 0.57 PF=1.07 (3/5) Tr= 183 | rDuo=+0.23
+  O5_D1_SuperTrend3.0  | E1:  +933 E2:  +712 E3:  +767 E4:  +676 E5:  -291 | 21Y:$  +2858(2x:$  +2297) RoM= 2.43 PF=1.44 (4/5) Tr= 102 | rDuo=+0.25
+  O6_NY_CompBreak_ORB  | E1: -4379 E2: -1382 E3: -2947 E4: -3431 E5: -2945 | 21Y:$ -15034(2x:$ -30068) RoM=-0.97 PF=0.51 (0/5) Tr=3559 | rDuo=-0.02
+
+[R28_B] STRICT 21-YEAR (2004-2024) 27-NEIGHBOR PARAMETER PLATEAU AUDIT (ZERO OVERFIT CHECK!)
+  H1D_TSMOM_ROC24  27-Neighbor Plateau | 1xSwap: 27/27 (100.0%) Med=$ +17097 Min=$ +11392 MedRoM=6.54 | 2xHRSH: 21/27 ( 77.8%) Med=$  +4094
+  H1B_VolSqz_Don20 27-Neighbor Plateau | 1xSwap: 27/27 (100.0%) Med=$ +13145 Min=$  +9498 MedRoM=3.16 | 2xHRSH: 27/27 (100.0%) Med=$  +5377
+
+[R28_C] 21-YEAR MULTI-FACTOR SOVEREIGN PORTFOLIOS (Best D1=O5_D1_SuperTrend3.0, Best Session=O1_N2_AsianBox_ORB) & GLOBAL Pos<=2 1v1 UPGRADES!
+  MF_4F (E3+E4+D1+Sess $75x4)[1xSwap]  | E1: +15756 E2: -1963 E3: +7905 E4: -1092 E5:  +4304 | 21Y:$    +24779 DD:30.2% RoM= 3.88 PF=1.44 MCR=55.1% (3/5) Tr=11607
+  MF_4F (E3+E4+D1+Sess $75x4)[2xHRSH]  | E1:  +4834 E2: -7700 E3: +2331 E4: -9965 E5:  -5392 | 21Y:$    -16058 DD:146.6% RoM=-0.64 PF=0.80 MCR=45.3% (2/5) Tr=11662
+  MF_4F (E3+E4+D1+Sess $75x4)[3xEXTR]  | E1:  -5799 E2:-13757 E3: -3387 E4:-18814 E5: -15607 | 21Y:$    -57526 DD:577.3% RoM=-0.98 PF=0.46 MCR=36.4% (0/5) Tr=11716
+  MF_4F_COMP (0.7%x4)        [1xSwap]  | E1: +25845 E2: -2346 E3: +7968 E4: -1870 E5:  +2812 | 21Y:$    +40697 DD:46.5% RoM= 1.28 PF=1.19 MCR=53.8% (3/5) Tr=11607
+  TRIO_H1_D1 (E3+E4+D1 $100x3)[1xSwp]  | E1: +17838 E2: +4516 E3: +6526 E4: +4115 E5:  +7164 | 21Y:$    +40135 DD:17.7% RoM=11.69 PF=1.95 MCR=58.7% (5/5) Tr=4064
+  TRIO_H1_D1 (E3+E4+D1 $100x3)[2xHRS]  | E1: +13674 E2: +2277 E3: +4169 E4:  +350 E5:  +2862 | 21Y:$    +23322 DD:24.8% RoM= 4.23 PF=1.46 MCR=53.8% (5/5) Tr=4073
+  TRIO_H1_D1 (E3+E4+D1 $100x3)[3xEXT]  | E1:  +9603 E2:  +191 E3: +1956 E4: -3279 E5:  -1314 | 21Y:$     +7153 DD:36.6% RoM= 0.78 PF=1.12 MCR=49.0% (3/5) Tr=4080
+  TRIO_H1B (E3+E4+VolSqz $100)[1xSwp]  | E1: +25604 E2: +2171 E3:+10754 E4: +4121 E5:  +7891 | 21Y:$    +50422 DD:16.0% RoM=10.88 PF=1.86 MCR=54.7% (5/5) Tr=5708
+  TRIO_H1B (E3+E4+VolSqz $100)[2xHRS]  | E1: +19833 E2: -1092 E3: +7324 E4: -1359 E5:  +1805 | 21Y:$    +26403 DD:23.3% RoM= 3.54 PF=1.37 MCR=51.4% (3/5) Tr=5725
+  TRIO_H1D (E3+E4+TSMOM  $100)[1xSwp]  | E1: +28327 E2: +3509 E3: +7130 E4: +5525 E5: +11669 | 21Y:$    +56013 DD:24.7% RoM=12.13 PF=1.85 MCR=56.3% (5/5) Tr=7266
+  TRIO_H1D (E3+E4+TSMOM  $100)[2xHRS]  | E1: +20806 E2:  -460 E3: +2776 E4: -1274 E5:  +4112 | 21Y:$    +25817 DD:40.0% RoM= 3.14 PF=1.32 MCR=52.2% (3/5) Tr=7280
+
+[R28_D] STRICT GLOBAL Pos<=2 (MAX 1 BUY + 1 SELL) EQUAL-LOT 1v1 HEDGE UPGRADES (2004-2024, SwapFree & 1xSwap & 2xHARSH!)
+  FUSED_1v1_E3E4_D1    [1xSwFr]        | E1:  +9102 E2: +1105 E3: +3632 E4: +5425 E5:  +3113 | 21Y:$    +22487 DD:21.9% RoM= 5.29 PF=1.54 MCR=58.7% (5/5) Tr=2570
+  FUSED_1v1_E3E4_D1    [1xSwap]        | E1:  +8169 E2:  +594 E3: +3199 E4: +4441 E5:  +2152 | 21Y:$    +18663 DD:23.6% RoM= 4.12 PF=1.43 MCR=57.1% (5/5) Tr=2570
+  FUSED_1v1_E3E4_D1    [2xHRSH]        | E1:  +6225 E2:  -422 E3: +1909 E4: +2512 E5:   -114 | 21Y:$    +10263 DD:28.0% RoM= 1.84 PF=1.21 MCR=55.1% (3/5) Tr=2564
+  FUSED_1v1_E3E4_TSMOM [1xSwFr]        | E1: +11845 E2:  -443 E3: +2483 E4: +1508 E5:  +3471 | 21Y:$    +18810 DD:18.7% RoM= 4.95 PF=1.43 MCR=54.3% (4/5) Tr=3282
+  FUSED_1v1_E3E4_TSMOM [2xHRSH]        | E1:  +8326 E2: -2723 E3:   +68 E4: -1917 E5:   -612 | 21Y:$     +3092 DD:39.4% RoM= 0.40 PF=1.06 MCR=51.0% (2/5) Tr=3281
+  FUSED_1v1_E3E4_VolSq [1xSwFr]        | E1: +12829 E2: +2118 E3: +2577 E4:  +918 E5:  +2605 | 21Y:$    +20991 DD:16.2% RoM= 7.02 PF=1.51 MCR=58.3% (5/5) Tr=2831
+  FUSED_1v1_E3E4_VolSq [2xHRSH]        | E1:  +9631 E2:  +162 E3:  +500 E4: -2037 E5:   -934 | 21Y:$     +7291 DD:29.6% RoM= 1.08 PF=1.15 MCR=53.4% (3/5) Tr=2833
+  FUSED_1v1_4F_SUPER   [1xSwFr]        | E1: +11362 E2:  -663 E3: +3026 E4: +4449 E5:  +2351 | 21Y:$    +20182 DD:17.1% RoM= 3.98 PF=1.44 MCR=59.5% (4/5) Tr=3069
+  FUSED_1v1_4F_SUPER   [2xHRSH]        | E1:  +8129 E2: -2648 E3:  +969 E4: +1033 E5:  -1336 | 21Y:$     +5814 DD:32.5% RoM= 0.85 PF=1.11 MCR=53.8% (3/5) Tr=3076
+
+ROUND 28 LOCAL 21-YEAR MULTI-FACTOR & PLATEAU PROOF COMPLETE in 401.6s!

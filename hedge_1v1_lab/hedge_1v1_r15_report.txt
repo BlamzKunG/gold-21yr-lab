@@ -1,0 +1,44 @@
+================================================================================================================================
+ROUND 15: ZERO-CHURN SMART_LOCK_1v1 + 15-YEAR STRICT WALK-FORWARD (2010-2024) + REAL-TICK MICROSTRUCTURE & TORTURE AUDIT
+================================================================================================================================
+
+[R15_A] 21-YEAR ARCHITECTURE SHOOTOUT (2004-2024, REALISTIC NOTIONAL SWAP): NAT vs CHURN_ALW vs ZERO-CHURN SMART_LOCK_1v1
+  NAT_Baseline         [1xSwap]  | E1: +9655 | E2: +2065 | E3: +1557 | E4:  +320 | E5: +7904 | TOT: +21521 (RoM=5.06, PF=1.50, 5/5 Eras, Exec= 3183)
+  NAT_Baseline         [2xHarsh] | E1: +7323 | E2:  +749 | E3:  +153 | E4: -1967 | E5: +5470 | TOT: +11775 (RoM=1.87, PF=1.24, 4/5 Eras, Exec= 3193)
+  OLD_CHURN_ALW        [1xSwap]  | E1: +7002 | E2:  +607 | E3: +1104 | E4: -1521 | E5: +5211 | TOT: +12464 (RoM=2.47, PF=1.30, 4/5 Eras, Exec= 5399)
+  OLD_CHURN_ALW        [1xSwFr]  | E1: +7760 | E2: +1031 | E3: +1486 | E4:  -750 | E5: +5972 | TOT: +15558 (RoM=3.40, PF=1.39, 4/5 Eras, Exec= 5399)
+  OLD_CHURN_ALW        [2xSwFr]  | E1: +5121 | E2:  -408 | E3:  -146 | E4: -3169 | E5: +3423 | TOT:  +4908 (RoM=0.78, PF=1.11, 2/5 Eras, Exec= 5409)
+  SMART_LOCK_1v1_R35   [1xSwap]  | E1: +9078 | E2: +1484 | E3: +1091 | E4: -1233 | E5: +6314 | TOT: +16877 (RoM=3.77, PF=1.44, 4/5 Eras, Exec= 4321)
+  SMART_LOCK_1v1_R35   [1xSwFr]  | E1: +9830 | E2: +1922 | E3: +1471 | E4:  -479 | E5: +7092 | TOT: +19978 (RoM=4.97, PF=1.54, 4/5 Eras, Exec= 4321)
+  SMART_LOCK_1v1_R35   [2xSwFr]  | E1: +7704 | E2:  +740 | E3:  +175 | E4: -2484 | E5: +5063 | TOT: +11365 (RoM=2.12, PF=1.27, 4/5 Eras, Exec= 4335)
+  SMART_LOCK_1v1_R35   [2xSwap]  | E1: +6200 | E2:  -135 | E3:  -586 | E4: -3992 | E5: +3509 | TOT:  +5165 (RoM=0.66, PF=1.11, 2/5 Eras, Exec= 4335)
+  SMART_LOCK_1v1_R50   [1xSwap]  | E1: +8217 | E2: +1482 | E3:  +185 | E4: -1064 | E5: +6059 | TOT: +14932 (RoM=3.16, PF=1.39, 4/5 Eras, Exec= 3693)
+  SMART_LOCK_1v1_R50   [1xSwFr]  | E1: +8947 | E2: +1905 | E3:  +571 | E4:  -316 | E5: +6797 | TOT: +17954 (RoM=4.21, PF=1.48, 4/5 Eras, Exec= 3693)
+
+[R15_B] 15-YEAR STRICT CAUSAL WALK-FORWARD (2010-2024, ZERO LOOKAHEAD!) — STATIC vs EXPANDING vs ROLLING-3Y vs MUTE-WEAK
+  WFO_static    _NAT           (2010-2024 OOS 15yr) | Net=$ +11686 | DD=$  4256 | RoMaD=2.75 | M_PF=1.34 | MCR=54.4% | PosYrs= 9/15
+  WFO_static    _SMART_LOCK    (2010-2024 OOS 15yr) | Net=$  +7587 | DD=$  4481 | RoMaD=1.69 | M_PF=1.24 | MCR=51.7% | PosYrs= 9/15
+  WFO_expanding _NAT           (2010-2024 OOS 15yr) | Net=$ +12673 | DD=$  3548 | RoMaD=3.57 | M_PF=1.37 | MCR=52.2% | PosYrs= 9/15
+  WFO_expanding _SMART_LOCK    (2010-2024 OOS 15yr) | Net=$  +7476 | DD=$  3757 | RoMaD=1.99 | M_PF=1.24 | MCR=51.1% | PosYrs= 9/15
+  WFO_rolling3y _NAT           (2010-2024 OOS 15yr) | Net=$ +18909 | DD=$  3592 | RoMaD=5.26 | M_PF=1.54 | MCR=56.7% | PosYrs=12/15
+  WFO_rolling3y _SMART_LOCK    (2010-2024 OOS 15yr) | Net=$ +13807 | DD=$  4340 | RoMaD=3.18 | M_PF=1.42 | MCR=57.2% | PosYrs= 9/15
+  WFO_mute_weak _NAT           (2010-2024 OOS 15yr) | Net=$ +10888 | DD=$  3955 | RoMaD=2.75 | M_PF=1.36 | MCR=52.2% | PosYrs=11/15
+  WFO_mute_weak _SMART_LOCK    (2010-2024 OOS 15yr) | Net=$  +4685 | DD=$  4384 | RoMaD=1.07 | M_PF=1.17 | MCR=52.2% | PosYrs=11/15
+
+================================================================================================================================
+[R15_C] EXACT MILLISECOND REAL-TICK OOS (2025-2026): SMART_LOCK_1v1 + SPREAD-WAIT + EXTREME BROKER TORTURE!
+================================================================================================================================
+  NAT_Baseline         [1xSwap,150ms]      | Eq=$  +5824 | DD=$ 2332 (16.7%) | RoM=2.50 | MPF=3.50 | 25= 8/12 26= 7/12 | Cl=139 | Both= 0.0% | MinFM=$ 9778 | Reb= 0 | Wait=  0 | MC=97.6%
+  OLD_CHURN_ALW        [1xSwap,150ms]      | Eq=$  +4229 | DD=$ 1701 (13.4%) | RoM=2.49 | MPF=3.24 | 25= 8/12 26= 7/12 | Cl=239 | Both=13.5% | MinFM=$ 9747 | Reb= 0 | Wait=  0 | MC=94.8%
+  SMART_LOCK_1v1_R35   [1xSwap,150ms]      | Eq=$  +4028 | DD=$ 1700 (13.4%) | RoM=2.37 | MPF=3.21 | 25= 8/12 26= 7/12 | Cl=222 | Both=13.5% | MinFM=$ 9779 | Reb=40 | Wait=  0 | MC=95.5%
+  SMART_LOCK_1v1_R35   [1xSwFr,150ms]      | Eq=$  +4168 | DD=$ 1716 (13.4%) | RoM=2.43 | MPF=3.34 | 25= 8/12 26= 7/12 | Cl=222 | Both=13.5% | MinFM=$ 9784 | Reb=40 | Wait=  0 | MC=95.8%
+  SMART_LOCK_1v1_R35   [2xHARSH,300ms]     | Eq=$  +3800 | DD=$ 1682 (13.4%) | RoM=2.26 | MPF=3.00 | 25= 8/12 26= 7/12 | Cl=222 | Both=13.5% | MinFM=$ 9768 | Reb=40 | Wait=  0 | MC=94.7%
+  SMART_LOCK_1v1_R35   [1.5%Comp,SwFr]     | Eq=$  +6212 | DD=$ 2212 (14.7%) | RoM=2.81 | MPF=3.64 | 25= 8/12 26= 7/12 | Cl=208 | Both=13.5% | MinFM=$ 9784 | Reb=33 | Wait=  0 | MC=96.2%
+  NAT_SpreadWait10m    [1xSwap,150ms]      | Eq=$  +5833 | DD=$ 2332 (16.7%) | RoM=2.50 | MPF=3.51 | 25= 8/12 26= 7/12 | Cl=139 | Both= 0.0% | MinFM=$ 9778 | Reb= 0 | Wait=10930 | MC=97.9%
+  SMART_SpreadWait10m  [1xSwap,150ms]      | Eq=$  +4031 | DD=$ 1700 (13.4%) | RoM=2.37 | MPF=3.22 | 25= 8/12 26= 7/12 | Cl=222 | Both=13.5% | MinFM=$ 9779 | Reb=40 | Wait=10930 | MC=95.6%
+  TORTURE_NAT_News$5   [15%Stops+$5Slp]    | Eq=$  +5814 | DD=$ 2332 (16.7%) | RoM=2.49 | MPF=3.48 | 25= 8/12 26= 7/12 | Cl=139 | Both= 0.0% | MinFM=$ 9488 | Reb= 0 | Wait=  0 | MC=97.4%
+  TORTURE_SMART_News$5 [15%Stops+$5Slp]    | Eq=$  +4018 | DD=$ 1700 (13.4%) | RoM=2.36 | MPF=3.20 | 25= 8/12 26= 7/12 | Cl=222 | Both=13.5% | MinFM=$ 9555 | Reb=40 | Wait=  0 | MC=95.8%
+  TORTURE_SMART_2000ms [2x+2sLag+News$5]   | Eq=$  +3763 | DD=$ 1680 (13.4%) | RoM=2.24 | MPF=2.98 | 25= 8/12 26= 7/12 | Cl=222 | Both=13.5% | MinFM=$ 9551 | Reb=40 | Wait=  0 | MC=94.5%
+  TORTURE_NAT_2000ms   [2x+2sLag+News$5]   | Eq=$  +5569 | DD=$ 2306 (16.7%) | RoM=2.41 | MPF=3.32 | 25= 8/12 26= 7/12 | Cl=139 | Both= 0.0% | MinFM=$ 9473 | Reb= 0 | Wait=  0 | MC=97.2%
+
+Round 15 Real-Tick OOS Replay done in 133.6s! Total script: 138.5s

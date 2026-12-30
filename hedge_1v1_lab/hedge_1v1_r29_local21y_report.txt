@@ -1,0 +1,69 @@
+====================================================================================================================================
+ROUND 29 (LOCAL ZERO-CU 21-YR PROOF 2004-2024): D1 PLATEAU + ULTIMATE 4-PILLAR QUADS + 21-YEAR FORENSICS + 10K MONTE CARLO!
+====================================================================================================================================
+
+[R29_A] STRICT 21-YEAR (2004-2024) 27-NEIGHBOR PARAMETER PLATEAU AUDIT: O5_D1_SuperTrend (mult x ema x sl)
+  O5_D1_SuperTrend 27-Neighbor Plateau | 1xSwap: 27/27 (100.0%) Med=$ +2572 Min=$ +1600 MedRoM=2.74 | 2xHRSH: 27/27 (100.0%) Med=$ +2027 Min=$ +1021
+
+[R29_B] ULTIMATE 21-YEAR SOVEREIGN FINALISTS (ALL 5 ERAS: 1xSwap, 2xHARSH, 3xEXTREME & 21-Yr Compounding!)
+  TRIO_H1_D1  (100/100/100) [1xSwap]     | E1: +17838 E2: +4516 E3: +6526 E4: +4115 E5:  +7164 | 21Y:$    +40135 DD:17.7% RoM=11.69 PF=1.95 MCR=58.7% (5/5) Tr=4064
+  TRIO_H1_D1  (100/100/100) [2xHRSH]     | E1: +13674 E2: +2277 E3: +4169 E4:  +350 E5:  +2862 | 21Y:$    +23322 DD:24.8% RoM= 4.23 PF=1.46 MCR=53.8% (5/5) Tr=4073
+  TRIO_H1_D1  COMP 0.7%x3   [1xSwap]     | E1: +22130 E2: +3256 E3: +4635 E4: +2693 E5:  +5407 | 21Y:$   +111572 DD:22.2% RoM= 3.87 PF=1.56 MCR=58.3% (5/5) Tr=4064
+  TRIO_H1_D1  COMP 1.0%x3   [1xSwap]     | E1: +40512 E2: +4658 E3: +6522 E4: +3655 E5:  +7807 | 21Y:$   +286152 DD:30.7% RoM= 2.81 PF=1.47 MCR=57.9% (5/5) Tr=4064
+  QUAD_A_EQ   (75/75/75/75) [1xSwap]     | E1: +19903 E2: +2162 E3: +8641 E4: +3598 E5:  +5699 | 21Y:$    +39960 DD:14.2% RoM= 9.86 PF=1.89 MCR=55.1% (5/5) Tr=5810
+  QUAD_A_EQ   (75/75/75/75) [2xHRSH]     | E1: +15461 E2:  -337 E3: +6040 E4:  -629 E5:  +1017 | 21Y:$    +21525 DD:19.0% RoM= 3.45 PF=1.40 MCR=52.2% (3/5) Tr=5827
+  QUAD_A_EQ   (75/75/75/75) [3xEXTR]     | E1: +10984 E2: -2700 E3: +3554 E4: -5060 E5:  -3542 | 21Y:$     +3221 DD:50.4% RoM= 0.26 PF=1.05 MCR=47.4% (2/5) Tr=5846
+  QUAD_A_RW  (100/100/50/80)[1xSwap]     | E1: +22001 E2: +3557 E3: +8870 E4: +4321 E5:  +7440 | 21Y:$    +46136 DD:16.0% RoM=10.88 PF=1.93 MCR=58.7% (5/5) Tr=5810
+  QUAD_A_RW  (100/100/50/80)[2xHRSH]     | E1: +16988 E2:  +785 E3: +5965 E4:  -348 E5:  +2199 | 21Y:$    +25552 DD:24.6% RoM= 3.80 PF=1.42 MCR=52.2% (4/5) Tr=5827
+  QUAD_A_RW  COMP 0.6/0.6/.3/.5[Swp]     | E1: +24438 E2: +1975 E3: +5721 E4: +2328 E5:  +4530 | 21Y:$   +105729 DD:23.4% RoM= 3.66 PF=1.52 MCR=57.1% (5/5) Tr=5810
+  QUAD_B_EQ   (75/75/75/75) [1xSwap]     | E1: +21945 E2: +3166 E3: +5923 E4: +4651 E5:  +8533 | 21Y:$    +44154 DD:18.7% RoM=12.70 PF=1.88 MCR=57.5% (5/5) Tr=7368
+  QUAD_B_EQ   (75/75/75/75) [2xHRSH]     | E1: +16191 E2:  +136 E3: +2629 E4:  -566 E5:  +2747 | 21Y:$    +21085 DD:31.7% RoM= 3.58 PF=1.34 MCR=50.6% (4/5) Tr=7382
+  QUAD_B_RW  (100/100/60/80)[1xSwap]     | E1: +24505 E2: +4197 E3: +7195 E4: +5232 E5:  +9750 | 21Y:$    +50805 DD:20.2% RoM=12.79 PF=1.91 MCR=57.9% (5/5) Tr=7368
+  QUAD_B_RW  (100/100/60/80)[2xHRSH]     | E1: +18266 E2:  +891 E3: +3625 E4:  -416 E5:  +3433 | 21Y:$    +25738 DD:34.7% RoM= 3.82 PF=1.37 MCR=52.2% (4/5) Tr=7382
+  QUAD_B_RW  (100/100/60/80)[3xEXTR]     | E1: +12163 E2: -2255 E3:  +123 E4: -6002 E5:  -2782 | 21Y:$     +1194 DD:62.5% RoM= 0.07 PF=1.01 MCR=47.4% (2/5) Tr=7395
+  QUAD_B_RW  COMP 0.6/0.6/.4/.5[Swp]     | E1: +30747 E2: +2293 E3: +4071 E4: +2914 E5:  +6573 | 21Y:$   +140137 DD:22.2% RoM= 4.32 PF=1.50 MCR=57.1% (5/5) Tr=7368
+  FUSED_1v1_E3E4_VolSq     [1xSwFr]      | E1: +12829 E2: +2118 E3: +2577 E4:  +918 E5:  +2605 | 21Y:$    +20991 DD:16.2% RoM= 7.02 PF=1.51 MCR=58.3% (5/5) Tr=2831
+  FUSED_1v1_QUAD_A (4P)    [1xSwFr]      | E1: +11893 E2: +1074 E3: +3102 E4: +3859 E5:  +1647 | 21Y:$    +21614 DD:15.7% RoM= 4.56 PF=1.52 MCR=56.7% (5/5) Tr=2701
+  FUSED_1v1_QUAD_A (4P)    [1xSwap]      | E1: +10943 E2:  +559 E3: +2660 E4: +2906 E5:   +676 | 21Y:$    +17780 DD:16.4% RoM= 3.55 PF=1.41 MCR=56.3% (5/5) Tr=2701
+  FUSED_1v1_QUAD_A (4P)    [2xHRSH]      | E1:  +8944 E2:  -636 E3: +1282 E4:  +957 E5:  -2045 | 21Y:$     +8602 DD:27.5% RoM= 1.33 PF=1.17 MCR=53.4% (3/5) Tr=2704
+
+[R29_C] DEEP 21-CALENDAR-YEAR FORENSICS (2004..2024) + CRISIS STRESS + 10,000-PATH 3-MONTH BLOCK BOOTSTRAP MONTE CARLO!
+  TRIO_H1_D1         | PosYrs:17/21 (81.0%) | Best:2006($ +6100) Worst:2018($  -842) | MaxUW:460d | Crisis[08:+4253 13:+6011 20:+4422 22: -138] | MC24m: P(>0)= 90.5% Med=$ +3796 P05=$  -823 P95DD=$ 3247
+  QUAD_A_EQ          | PosYrs:17/21 (81.0%) | Best:2006($ +7095) Worst:2018($ -1339) | MaxUW:636d | Crisis[08:+4039 13:+6431 20:+3292 22:  +98] | MC24m: P(>0)= 89.6% Med=$ +3793 P05=$ -1151 P95DD=$ 3603
+  QUAD_A_RW          | PosYrs:19/21 (90.5%) | Best:2006($ +7719) Worst:2018($ -1341) | MaxUW:567d | Crisis[08:+4855 13:+7131 20:+4385 22:  +51] | MC24m: P(>0)= 90.0% Med=$ +4335 P05=$ -1141 P95DD=$ 3870
+  QUAD_B_EQ          | PosYrs:17/21 (81.0%) | Best:2006($ +7239) Worst:2004($ -1195) | MaxUW:386d | Crisis[08:+6172 13:+6020 20:+4656 22: +173] | MC24m: P(>0)= 89.8% Med=$ +4263 P05=$ -1079 P95DD=$ 3865
+  QUAD_B_RW          | PosYrs:17/21 (81.0%) | Best:2006($ +8170) Worst:2004($ -1160) | MaxUW:458d | Crisis[08:+6675 13:+7058 20:+5473 22: +139] | MC24m: P(>0)= 90.9% Med=$ +4980 P05=$ -1062 P95DD=$ 4306
+  FUSED_1v1_VolSq    | PosYrs:13/21 (61.9%) | Best:2006($ +4050) Worst:2022($ -1368) | MaxUW:1190d | Crisis[08:+3456 13:+2388 20:+1770 22:-1368] | MC24m: P(>0)= 80.5% Med=$ +2013 P05=$ -1656 P95DD=$ 3287
+  FUSED_1v1_QUAD_A   | PosYrs:14/21 (66.7%) | Best:2006($ +4446) Worst:2022($ -2222) | MaxUW:986d | Crisis[08:+2632 13:+1446 20:+2151 22:-2222] | MC24m: P(>0)= 81.6% Med=$ +2134 P05=$ -1676 P95DD=$ 3280
+
+  [21-YEAR CALENDAR TABLE: TRIO_H1_D1 | QUAD_A_RW | QUAD_B_RW | FUSED_1v1_VolSq | FUSED_1v1_QUAD_A]
+    2004 | TRIO_H1_D:$   -510  QUAD_A_RW:$   -396  QUAD_B_RW:$  -1160  FUSED_1v1:$   -788  FUSED_1v1:$   -788  
+    2005 | TRIO_H1_D:$  +3547  QUAD_A_RW:$  +4483  QUAD_B_RW:$  +5489  FUSED_1v1:$  +3252  FUSED_1v1:$  +2367  
+    2006 | TRIO_H1_D:$  +6100  QUAD_A_RW:$  +7719  QUAD_B_RW:$  +8170  FUSED_1v1:$  +4050  FUSED_1v1:$  +4446  
+    2007 | TRIO_H1_D:$  +2134  QUAD_A_RW:$  +3285  QUAD_B_RW:$  +2427  FUSED_1v1:$  +1352  FUSED_1v1:$  +1804  
+    2008 | TRIO_H1_D:$  +4253  QUAD_A_RW:$  +4855  QUAD_B_RW:$  +6675  FUSED_1v1:$  +3456  FUSED_1v1:$  +2632  
+    2009 | TRIO_H1_D:$  +2314  QUAD_A_RW:$  +2054  QUAD_B_RW:$  +2904  FUSED_1v1:$  +1507  FUSED_1v1:$  +1431  
+    2010 | TRIO_H1_D:$  +1196  QUAD_A_RW:$   +381  QUAD_B_RW:$  +1206  FUSED_1v1:$  -1268  FUSED_1v1:$    -18  
+    2011 | TRIO_H1_D:$  +2366  QUAD_A_RW:$  +2375  QUAD_B_RW:$  +3032  FUSED_1v1:$  +2681  FUSED_1v1:$  +1129  
+    2012 | TRIO_H1_D:$   +897  QUAD_A_RW:$   +746  QUAD_B_RW:$    -98  FUSED_1v1:$   +677  FUSED_1v1:$    -66  
+    2013 | TRIO_H1_D:$  +6011  QUAD_A_RW:$  +7131  QUAD_B_RW:$  +7058  FUSED_1v1:$  +2388  FUSED_1v1:$  +1446  
+    2014 | TRIO_H1_D:$   -184  QUAD_A_RW:$   +895  QUAD_B_RW:$   -203  FUSED_1v1:$   +215  FUSED_1v1:$    +34  
+    2015 | TRIO_H1_D:$   +758  QUAD_A_RW:$   +892  QUAD_B_RW:$   +376  FUSED_1v1:$    -55  FUSED_1v1:$  +1686  
+    2016 | TRIO_H1_D:$  +3042  QUAD_A_RW:$  +3036  QUAD_B_RW:$  +3809  FUSED_1v1:$  +1267  FUSED_1v1:$  +1815  
+    2017 | TRIO_H1_D:$   +186  QUAD_A_RW:$   +883  QUAD_B_RW:$   +873  FUSED_1v1:$   -799  FUSED_1v1:$   -694  
+    2018 | TRIO_H1_D:$   -842  QUAD_A_RW:$  -1341  QUAD_B_RW:$   -756  FUSED_1v1:$   -698  FUSED_1v1:$   +349  
+    2019 | TRIO_H1_D:$  +1713  QUAD_A_RW:$  +1706  QUAD_B_RW:$  +1268  FUSED_1v1:$  +1188  FUSED_1v1:$  +2462  
+    2020 | TRIO_H1_D:$  +4422  QUAD_A_RW:$  +4385  QUAD_B_RW:$  +5473  FUSED_1v1:$  +1770  FUSED_1v1:$  +2151  
+    2021 | TRIO_H1_D:$   +746  QUAD_A_RW:$   +265  QUAD_B_RW:$   +463  FUSED_1v1:$     -7  FUSED_1v1:$   -756  
+    2022 | TRIO_H1_D:$   -138  QUAD_A_RW:$    +51  QUAD_B_RW:$   +139  FUSED_1v1:$  -1368  FUSED_1v1:$  -2222  
+    2023 | TRIO_H1_D:$  +1645  QUAD_A_RW:$  +2310  QUAD_B_RW:$  +2851  FUSED_1v1:$  +2664  FUSED_1v1:$  +2816  
+    2024 | TRIO_H1_D:$   +480  QUAD_A_RW:$   +421  QUAD_B_RW:$   +809  FUSED_1v1:$   -493  FUSED_1v1:$   -411  
+
+[R29_D] CRISIS-ALPHA VOL-GATE TEST ON O1_N2_AsianBox_ORB OVER ALL 21 YEARS (2004-2024, RelVol = ATR14 / 1Yr_Median_ATR14)
+  N2_ORB RelVol>=0.00x | E1: +3843 E2: -7305 E3: +3861 E4: -5244 E5: -1560 | 21Y:$  -6557(2x:$ -45697) RoM=-0.40 PF=0.89 (2/5) Tr=7924
+  N2_ORB RelVol>=1.00x | E1: -1473 E2: -2457 E3: +1372 E4: -3496 E5:  +796 | 21Y:$  -5257(2x:$ -25374) RoM=-0.69 PF=0.81 (2/5) Tr=5202
+  N2_ORB RelVol>=1.15x | E1: -1159 E2: -1619 E3: +1294 E4: -3053 E5:  +189 | 21Y:$  -4349(2x:$ -18166) RoM=-0.69 PF=0.79 (2/5) Tr=3881
+  N2_ORB RelVol>=1.30x | E1:  +311 E2:  -197 E3: +1960 E4: -1327 E5:  +439 | 21Y:$  +1186(2x:$  -8141) RoM= 0.47 PF=1.09 (3/5) Tr=2786
+  N2_ORB RelVol>=1.50x | E1:  +102 E2:  +341 E3: +1180 E4:  -341 E5:  +398 | 21Y:$  +1680(2x:$  -3775) RoM= 0.95 PF=1.18 (4/5) Tr=1759
+
+ROUND 29 LOCAL 21-YEAR FINALIST & FORENSIC PROOF COMPLETE in 380.8s!

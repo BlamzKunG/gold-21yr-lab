@@ -15,6 +15,7 @@
 | **5. 21.6-Yr Mega-Discovery (`H4` Plateau)** | รัน Numba **26,598 กลยุทธ์** บน IS `2004–2019` คัด Plateau Champion `6/6` ตัวรอด Sealed OOS `2020–2026` | [`quant_mega_lab/run_mega_discovery_colab.py`](quant_mega_lab/run_mega_discovery_colab.py), [`quant_mega_lab/mega_discovery_report.txt`](quant_mega_lab/mega_discovery_report.txt) |
 | **6A. H4 All-Weather Two-Way EA (Trading EA #1)** | พอร์ตเทรด 3 Engine (`ZigZag 2Way + Turtle 2Way + Squeeze 2Way`) 100% Rule-Based ปลอด Latency คัดผ่านทั้งยุค Bear/Chop (`2021–22`) และ Bull (`2023–24`) | [`exness_straddle_lab/Gold_H4_AllWeather_TwoWay_EA.mq5`](exness_straddle_lab/Gold_H4_AllWeather_TwoWay_EA.mq5), [`exness_straddle_lab/run_twoway_dualregime_colab.py`](exness_straddle_lab/run_twoway_dualregime_colab.py) |
 | **6B. Exness Real-Tick ML Straddle v1 EA (Trading EA #2)** | ฝัง ONNX 6-Arm (`PureSI-49`) จาก Real Tick Exness 84 เดือน (`2020–2026`, `200M+` ticks) วาง OCO Buy/Sell Stop + Ultra-Fast Tick Trailing Stop | [`exness_straddle_lab/Gold_Exness_ML_Straddle_v1_EA.mq5`](exness_straddle_lab/Gold_Exness_ML_Straddle_v1_EA.mq5), [`exness_straddle_lab/exness_latency_report.txt`](exness_straddle_lab/exness_latency_report.txt) |
+| **7. Equal-Lot 1v1 Dynamic Hedge & 21-Yr Sovereign Lab (Trading EA #3 — 30 Rounds!)** | วิจัยต่อเนื่อง 30 รอบ บนข้อมูล **21 ปี (`2004–2024`) + `312,019,963` XAUUSD Real Ticks (`2020–2026`) + `53.5M` XAGUSD Silver (Zero-Retune)** รองรับทั้ง **Strict Global `Pos<=2` Equal-Lot `1v1` Hedge** และ **Multi-Pillar `H1+D1` Sovereign Quads** | [`hedge_1v1_lab/Gold_Sovereign_EqualLot_1v1_Hedge_EA.mq5`](hedge_1v1_lab/Gold_Sovereign_EqualLot_1v1_Hedge_EA.mq5), [`hedge_1v1_lab/RESEARCH_LOG.md`](hedge_1v1_lab/RESEARCH_LOG.md), [`hedge_1v1_lab/README.md`](hedge_1v1_lab/README.md) |
 
 ---
 
@@ -114,3 +115,18 @@
   - *หมายเหตุด้าน Latency:* หากใช้งานบน VPS ที่ ping `<50ms` สามารถปรับ Input ลดลงเป็น `SL=150 / BE=60 / Trail=60` ได้ แต่หากปิง `~150ms` แนะนำใช้ค่าเริ่มต้น `200/100/100`
 
 ![Exness Real-Tick ML Straddle v1 OOS 2025-2026](exness_straddle_lab/exness_straddle_oos_2025_2026.png)
+
+---
+
+## 7. Equal-Lot 1v1 Dynamic Hedge & 21-Yr Sovereign Lab — 30 Rounds (`hedge_1v1_lab/`)
+งานวิจัย 30 รอบต่อเนื่องที่พิสูจน์ตั้งแต่ **Balance Illusion** ของระบบ Hedge 1v1 ทั่วไป ไปจนถึงสถาปัตยกรรม **Zero-Churn Equal-Lot `1v1` Hedge (`Global Pos<=2`)** และ **Multi-Pillar `H1+D1` Sovereign Quads** ที่ผ่านการทดสอบทั้ง **21 ปีเต็ม (`2004–2024`, 5 ยุคมหภาค)**, **`312,019,963` Official Exness XAUUSD Real Ticks (`2020–2026`, 84 เดือน)** และ **Zero-Retune Cross-Asset `XAGUSD` Silver (`53,501,180` Real Ticks — ผ่าน `9/9 = 100%` ทั้ง `1x` และ `2x HARSH`)**:
+
+- **`QUAD_B_RW` (`E3_H1_Kelt + E4_H1_SupT + H1D_TSMOM + O5_D1_SupT3.0`):**
+  - 21 ปี (`2004–2024`): **`+$50,805 | RoMaD = 12.79 (สถิติสูงสุด) | 5/5 ยุค`** (`Comp: $10k -> $150k, DD 22.2%`)
+  - 7 ปี `312M` Real Ticks (`2020–2026`, `1xSwap`): **`+$22,945 | 7/7 ปีกำไร (100%!) | TickDD 21.4% | M_PF 2.06 | OOS +$9,470`** (`2x+300ms: +$18,686`, Silver: `+$5,762`)
+- **`QUAD_A_RW` (`E3 + E4 + H1B_VolSqz + O5_D1_SupT3.0`):** **`19/21 (90.5%)` ปีปฏิทินกำไร** (DD 21 ปีแค่ `16.0%`), `312M` Real Ticks `+$20,426` (`OOS +$9,482, 2025=9/12, 2026=8/12`), Silver `+$5,140`
+- **`TRIO_H1_D1` (`E3 + E4 + O5_D1_SupT3.0`):** **`5/5` ยุคแม้ที่ `2x HARSH` (`+$23,322`) + รอด `3x EXTREME` (`+$7,153`)** และทำ **`7/7` ปีกำไรบน `312M` Real Ticks แม้ที่ `2x HARSH+300ms` (`+$14,156`)**, Silver `+$5,436`
+- **Strict Global `Pos<=2` (`MAX 1 BUY + 1 SELL`) Equal-Lot `1v1` Hedge (`FUSED_1v1_VolSq` / `FUSED_1v1_QUAD_A`):** `21Y RoMaD = 7.02 (DD 16.2%)`, `312M` TickDD เพียง `16.5%–16.6%`, **รอด Apocalyptic Torture (`2x+2000ms+$5 SL Slip+1:50 Lev+Swap`) ที่ `+$4,624` (`MinFM $8,172`)**, และแชมป์ Silver Risk-Adjusted (`+$4,661 | RoM 2.10 | PF 1.99`)
+- **MT5 EA ตัวจบ:** [`hedge_1v1_lab/Gold_Sovereign_EqualLot_1v1_Hedge_EA.mq5`](hedge_1v1_lab/Gold_Sovereign_EqualLot_1v1_Hedge_EA.mq5) (รายละเอียดครบ 30 รอบใน [`hedge_1v1_lab/README.md`](hedge_1v1_lab/README.md) และ [`hedge_1v1_lab/RESEARCH_LOG.md`](hedge_1v1_lab/RESEARCH_LOG.md))
+
+![Round 30 Grand 312M Real-Tick & XAGUSD Silver Verification](hedge_1v1_lab/hedge_1v1_r30_312m_sovereign.png)

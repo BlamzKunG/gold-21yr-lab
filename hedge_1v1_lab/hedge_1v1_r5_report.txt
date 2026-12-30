@@ -1,0 +1,26 @@
+================================================================================================================================
+ROUND 5: ANTI-CORRELATED CHOP MEAN-REVERSION + LIQUIDITY SWEEP + ASIAN SWEEP + CLEAN ALWAYS-1v1 AUDIT
+================================================================================================================================
+
+[R5_D] CLEAN LOT-REFRESH ALWAYS-1v1 AUDIT (Fixes Round 4 Frozen-Lot Artifact — True Apples-to-Apples!)
+  R5D_R3C_Natural          | Swap OOS: Eq=$ +1750 DD=$ 982 RoMaD=1.78 M_PF=2.68 Swap=$-62 | SwFree Eq=$ +1813 M_PF=2.78
+  R5D_R3C_Always1v1_Clean  | Swap OOS: Eq=$ +1640 DD=$1001 RoMaD=1.64 M_PF=2.63 Swap=$-90 | SwFree Eq=$ +1730 M_PF=2.78
+
+[R5_A] EFFICIENCY-GATED CHOP MEAN-REVERSION 1v1 (H1 & H4 — Active ONLY when H4 Efficiency(20) <= cap!)
+  NO Dual-Regime IS Survivor for R5_A Chop Mean-Reversion 1v1!
+
+[R5_B] LIQUIDITY-SWEEP / FAILED-BREAKOUT REVERSAL 1v1 (H1 & H4 — Harvests Fake Breakouts!)
+  NO Dual-Regime IS Survivor for R5_B Liquidity-Sweep Reversal 1v1!
+
+[R5_C] INTRADAY ASIAN-SESSION BOX SWEEP FADE 1v1 (H1 & M15 — Zero Overnight Swap!)
+  NO Dual-Regime IS Survivor for R5_C Asian-Box Sweep Fade 1v1!
+
+================================================================================================================================
+SINGLE-PASS EXACT MILLISECOND EXNESS REAL-TICK VERIFICATION ON ALL 24 OOS MONTHS (2025-2026, 150ms)
+================================================================================================================================
+Single-pass exact real-tick replay of 4 configs across 24 OOS months done in 166.1s!
+
+  R5D_R3C_Natural [Swap,150ms]           | TrueEq=$  +1871 | EqDD=$ 1083 | RoMaD= 1.73 | M_PF= 2.92 | 25=8/12 26=8/12 | Cl=  78 (WR=48.7%) | MinFM=$  9802
+  R5D_R3C_Natural [SwFree,150ms]         | TrueEq=$  +1925 | EqDD=$ 1078 | RoMaD= 1.79 | M_PF= 3.00 | 25=8/12 26=8/12 | Cl=  78 (WR=50.0%) | MinFM=$  9824
+  R5D_R3C_Always1v1_Clean [Swap,150ms]   | TrueEq=$  +1775 | EqDD=$ 1090 | RoMaD= 1.63 | M_PF= 2.85 | 25=8/12 26=8/12 | Cl= 126 (WR=40.5%) | MinFM=$  9726
+  R5D_R3C_Always1v1_Clean [SwFree,150ms] | TrueEq=$  +1853 | EqDD=$ 1080 | RoMaD= 1.72 | M_PF= 2.98 | 25=8/12 26=8/12 | Cl= 126 (WR=40.5%) | MinFM=$  9757

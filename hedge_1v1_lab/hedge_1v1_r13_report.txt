@@ -1,0 +1,57 @@
+================================================================================================================================
+ROUND 13: TRUE TICK-LEVEL PROFIT-LOCK RE-HEDGE (PLOCK+CONV) + 22-YEAR UNSEEN BACK-OOS PROOF (2004-2019 -> 2026!)
+================================================================================================================================
+
+[R13_B] ULTIMATE 22-YEAR BACK-OOS PROOF ON UNSEEN 2004-2019 (GFC 2008, 2011 Peak, 2013-15 -45% Crash, 2016-19 Chop!)
+
+  --- 4P_PLOCK_REHEDGE_ALW (1x) ---
+    E1: 2004-2009 (Early Bull+GFC) | TrueEq=$   -2798 | DD=$ 3898 | RoMaD=-0.72 | M_PF=0.73 | MCR=47.8%
+    E2: 2010-2012 (QE+2011 Peak)   | TrueEq=$   -1898 | DD=$ 3901 | RoMaD=-0.49 | M_PF=0.66 | MCR=47.2%
+    E3: 2013-2015 (-45% Crash!)    | TrueEq=$    -298 | DD=$ 2693 | RoMaD=-0.11 | M_PF=0.95 | MCR=50.0%
+    E4: 2016-2019 (Sideways Chop)  | TrueEq=$   -3598 | DD=$ 4758 | RoMaD=-0.76 | M_PF=0.60 | MCR=39.6%
+    UNSEEN 16-YR TOTAL (2004-2019) | TrueEq=$   -8499 | DD=$ 8702 | RoMaD=-0.98 | M_PF=0.72 | MCR=46.5%
+
+  --- 4P_CONV_PLOCK_ALW    (1x) ---
+    E1: 2004-2009 (Early Bull+GFC) | TrueEq=$   -2860 | DD=$ 4065 | RoMaD=-0.70 | M_PF=0.73 | MCR=47.8%
+    E2: 2010-2012 (QE+2011 Peak)   | TrueEq=$   -1964 | DD=$ 3929 | RoMaD=-0.50 | M_PF=0.65 | MCR=44.4%
+    E3: 2013-2015 (-45% Crash!)    | TrueEq=$    -455 | DD=$ 2651 | RoMaD=-0.17 | M_PF=0.92 | MCR=50.0%
+    E4: 2016-2019 (Sideways Chop)  | TrueEq=$   -3938 | DD=$ 5192 | RoMaD=-0.76 | M_PF=0.58 | MCR=37.5%
+    UNSEEN 16-YR TOTAL (2004-2019) | TrueEq=$   -8936 | DD=$ 9139 | RoMaD=-0.98 | M_PF=0.72 | MCR=46.0%
+
+  --- 4P_CONV_NAT          (1x) ---
+    E1: 2004-2009 (Early Bull+GFC) | TrueEq=$   +6861 | DD=$ 2953 | RoMaD= 2.32 | M_PF=1.70 | MCR=56.7%
+    E2: 2010-2012 (QE+2011 Peak)   | TrueEq=$   +1633 | DD=$ 2630 | RoMaD= 0.62 | M_PF=1.23 | MCR=58.3%
+    E3: 2013-2015 (-45% Crash!)    | TrueEq=$   +1071 | DD=$ 3661 | RoMaD= 0.29 | M_PF=1.12 | MCR=50.0%
+    E4: 2016-2019 (Sideways Chop)  | TrueEq=$    -632 | DD=$ 4819 | RoMaD=-0.13 | M_PF=0.94 | MCR=47.9%
+    UNSEEN 16-YR TOTAL (2004-2019) | TrueEq=$   +9159 | DD=$ 4819 | RoMaD= 1.90 | M_PF=1.26 | MCR=53.5%
+
+  --- 4P_CONV_PLOCK_ALW    (2x) ---
+    E1: 2004-2009 (Early Bull+GFC) | TrueEq=$  -11082 | DD=$11403 | RoMaD=-0.97 | M_PF=0.29 | MCR=41.8%
+    E2: 2010-2012 (QE+2011 Peak)   | TrueEq=$   -4986 | DD=$ 6362 | RoMaD=-0.78 | M_PF=0.33 | MCR=38.9%
+    E3: 2013-2015 (-45% Crash!)    | TrueEq=$   -3811 | DD=$ 4682 | RoMaD=-0.81 | M_PF=0.51 | MCR=47.2%
+    E4: 2016-2019 (Sideways Chop)  | TrueEq=$   -9132 | DD=$ 9665 | RoMaD=-0.94 | M_PF=0.30 | MCR=31.2%
+    UNSEEN 16-YR TOTAL (2004-2019) | TrueEq=$  -28707 | DD=$28857 | RoMaD=-0.99 | M_PF=0.34 | MCR=39.6%
+
+================================================================================================================================
+[R13_A] EXACT MILLISECOND EXNESS REAL-TICK OOS (2025-2026): TRUE TICK PROFIT-LOCK RE-HEDGE + CONVICTION SYNERGY
+================================================================================================================================
+Round 13 Exact Millisecond Real-Tick Replay (10 jobs x 24 OOS mos) done in 134.1s!
+
+  R13_PLOCK_REHEDGE_ALW  [1xSwap,150ms]    | TrueEq=$  +2047 | TickDD=$ 1404 (10.9%) | RoMaD=1.46 | M_PF=2.46 | 25=10/12 26=6/12 | Cl=283 | Both=48.4% One=51.5% | MC=73.0%
+  R13_PLOCK_REHEDGE_ALW  [1xSwFr,150ms]    | TrueEq=$  +2206 | TickDD=$ 1386 (10.6%) | RoMaD=1.59 | M_PF=2.61 | 25=10/12 26=6/12 | Cl=283 | Both=48.4% One=51.5% | MC=74.9%
+  R13_PLOCK_REHEDGE_ALW  [2xHARSH,300ms]   | TrueEq=$  +1791 | TickDD=$ 1446 (11.4%) | RoMaD=1.24 | M_PF=2.21 | 25=9/12 26=5/12 | Cl=283 | Both=48.4% One=51.5% | MC=70.3%
+  R13_PLOCK_REHEDGE_ALW  [1.5%Comp,SwFr]   | TrueEq=$  +2801 | TickDD=$ 1562 (11.4%) | RoMaD=1.79 | M_PF=2.97 | 25=12/12 26=6/12 | Cl=283 | Both=48.4% One=51.5% | MC=76.3%
+  R13_CONV_PLOCK_REHEDGE [1xSwap,150ms]    | TrueEq=$  +2001 | TickDD=$ 1641 (12.7%) | RoMaD=1.22 | M_PF=2.19 | 25=9/12 26=6/12 | Cl=283 | Both=48.4% One=51.5% | MC=73.1%
+  R13_CONV_PLOCK_REHEDGE [1xSwFr,150ms]    | TrueEq=$  +2165 | TickDD=$ 1622 (12.4%) | RoMaD=1.33 | M_PF=2.31 | 25=10/12 26=6/12 | Cl=283 | Both=48.4% One=51.5% | MC=74.5%
+  R13_CONV_PLOCK_REHEDGE [2xHARSH,300ms]   | TrueEq=$  +1739 | TickDD=$ 1685 (13.2%) | RoMaD=1.03 | M_PF=1.98 | 25=9/12 26=5/12 | Cl=283 | Both=48.4% One=51.5% | MC=70.0%
+  R13_CONV_PLOCK_REHEDGE [1.5%Comp,SwFr]   | TrueEq=$  +2890 | TickDD=$ 1703 (12.4%) | RoMaD=1.70 | M_PF=2.90 | 25=12/12 26=6/12 | Cl=283 | Both=48.4% One=51.5% | MC=76.6%
+  R13_CONV_PLOCK_CLOSE   [1xSwap,150ms]    | TrueEq=$  +5033 | TickDD=$ 2045 (13.6%) | RoMaD=2.46 | M_PF=3.06 | 25=9/12 26=7/12 | Cl=320 | Both=13.5% One=85.4% | MC=95.6%
+  R13_CONV_PLOCK_CLOSE   [1.5%Comp,SwFr]   | TrueEq=$  +8227 | TickDD=$ 2881 (17.4%) | RoMaD=2.86 | M_PF=3.37 | 25=9/12 26=7/12 | Cl=320 | Both=13.5% One=85.4% | MC=96.7%
+
+  Monthly True Equity (R13_CONV_PLOCK_REHEDGE [1xSwap,150ms]):
+    2025 ($): 01: +108 | 02:  +85 | 03: +362 | 04: +473 | 05:  -94 | 06: +105 | 07:  -38 | 08: +341 | 09: +313 | 10:  +77 | 11: +205 | 12:   -5
+    2026 ($): 01: +545 | 02: -477 | 03: +242 | 04: -239 | 05: -291 | 06: -141 | 07: -199 | 08: +251 | 09: +165 | 10: +415 | 11:   +2 | 12: -204
+
+  Monthly True Equity (R13_CONV_PLOCK_CLOSE   [1xSwap,150ms]):
+    2025 ($): 01: +574 | 02: +224 | 03:  +81 | 04: +109 | 05: -305 | 06:  +11 | 07: -139 | 08: +131 | 09:+1504 | 10: +617 | 11: +282 | 12:  -32
+    2026 ($): 01:+1830 | 02: -369 | 03: +170 | 04: -334 | 05: -350 | 06: +305 | 07: -454 | 08: +607 | 09: +171 | 10: +158 | 11: +708 | 12: -466

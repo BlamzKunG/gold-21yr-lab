@@ -1,0 +1,49 @@
+================================================================================================================================
+ROUND 18: BREAKEVEN PLATEAU (21-YR + REAL-TICK WICK AUDIT) + N2_ORB 27-NEIGHBOR PLATEAU + MULTI-HORIZON SUPER-PORTFOLIOS!
+================================================================================================================================
+
+[R18_A] 21-YEAR BREAKEVEN PLATEAU AUDIT (2004-2024, NAT [1xSwap] & SMART_LOCK_BASE135 [1xSwFr & 2xHarsh])
+  NAT [1xSwap] BE=OFF          | E1: +9655 E2: +2065 E3: +1557 E4:  +320 E5: +7904 | TOT:$ +21521 DD:$ 4256 RoM=5.06 PF=1.50 (5/5)
+  NAT [1xSwap] BE=1.5A         | E1: +9428 E2:  -114 E3: +2054 E4: +1519 E5: +5799 | TOT:$ +18854 DD:$ 5734 RoM=3.29 PF=1.40 (4/5)
+  NAT [1xSwap] BE=2.0A         | E1:+10139 E2:  +225 E3: +2232 E4: +3253 E5: +6526 | TOT:$ +22542 DD:$ 3841 RoM=5.87 PF=1.51 (5/5)
+  NAT [1xSwap] BE=2.5A         | E1:+10161 E2:  +312 E3: +2244 E4:  +904 E5: +6244 | TOT:$ +20033 DD:$ 4384 RoM=4.57 PF=1.45 (5/5)
+  NAT [1xSwap] BE=3.0A         | E1: +9944 E2:  +618 E3: +1437 E4:  +110 E5: +7241 | TOT:$ +19367 DD:$ 4583 RoM=4.23 PF=1.44 (5/5)
+  SMART135 [1xSwFr] BE=OFF     | E1:+12741 E2: +3154 E3: +1573 E4: -1053 E5: +9504 | TOT:$ +26026 DD:$ 5555 RoM=4.69 PF=1.51 (4/5)
+  SMART135 [1xSwFr] BE=1.5A    | E1:+11849 E2: +1676 E3:  +932 E4:  -790 E5: +9518 | TOT:$ +23550 DD:$ 7317 RoM=3.22 PF=1.42 (4/5)
+  SMART135 [1xSwFr] BE=2.0A    | E1:+12227 E2: +2303 E3: +1642 E4: +1821 E5:+11088 | TOT:$ +29445 DD:$ 4891 RoM=6.02 PF=1.56 (5/5)
+  SMART135 [1xSwFr] BE=2.5A    | E1:+12313 E2: +2243 E3: +1763 E4:  +743 E5: +9063 | TOT:$ +26489 DD:$ 5637 RoM=4.70 PF=1.50 (5/5)
+  SMART135 [1xSwFr] BE=3.0A    | E1:+12052 E2: +2641 E3: +1510 E4: -1190 E5: +9665 | TOT:$ +24932 DD:$ 5951 RoM=4.19 PF=1.48 (4/5)
+  SMART135 [2xHarsh] BE=OFF    | E1: +9962 E2: +1637 E3:  -190 E4: -3690 E5: +6749 | TOT:$ +14610 DD:$ 7591 RoM=1.92 PF=1.25 (3/5)
+  SMART135 [2xHarsh] BE=1.5A   | E1: +8292 E2:  -762 E3: -2028 E4: -2768 E5: +5930 | TOT:$  +9057 DD:$ 9575 RoM=0.95 PF=1.14 (2/5)
+  SMART135 [2xHarsh] BE=2.0A   | E1: +8801 E2:   -28 E3:  -921 E4: -2309 E5: +6307 | TOT:$ +12245 DD:$ 7526 RoM=1.63 PF=1.20 (2/5)
+  SMART135 [2xHarsh] BE=2.5A   | E1: +8659 E2:  +387 E3:   +23 E4: -2477 E5: +5547 | TOT:$ +12533 DD:$ 7347 RoM=1.71 PF=1.21 (4/5)
+  SMART135 [2xHarsh] BE=3.0A   | E1: +8603 E2:  +900 E3:  -644 E4: -3932 E5: +6495 | TOT:$ +11700 DD:$ 7935 RoM=1.47 PF=1.20 (3/5)
+
+[R18_B] N2_SessionORB FORENSIC 27-NEIGHBOR PLATEAU ON EXNESS REAL-SPREAD BARS (2020-2024 IS & 2025-2026 OOS!)
+  N2_SessionORB 27-Neighbor Plateau:
+    Exness IS (2020-2024, 1x): 18/27 (66.7%) profitable | min=$ -2192 | med=$  +784 | max=$ +1725
+    Exness OOS(2025-2026, 1x): 27/27 (100.0%) profitable | min=$  +533 | med=$ +1962 | max=$ +3108
+    Exness OOS(2025-2026, 2x): 25/27 (92.6%) profitable | min=$   -95 | med=$ +1118 | max=$ +2385
+
+================================================================================================================================
+[R18_C] EXACT MILLISECOND REAL-TICK OOS (2025-2026): TICK-LEVEL BREAKEVEN AUDIT + ULTIMATE MULTI-HORIZON SUPER-PORTFOLIOS!
+================================================================================================================================
+  NAT_BE_OFF            [1xSwap]   | Eq=$  +5824 | DD=$ 2332 (16.7%) | RoM=2.50 | MPF=3.50 | 25= 8/12 26= 7/12 | Cl=139 | WR=38.1% | BE= 0 | MC= 97.6%
+  NAT_BE_2.0A           [1xSwap]   | Eq=$  +5642 | DD=$ 2332 (16.6%) | RoM=2.42 | MPF=3.24 | 25= 8/12 26= 7/12 | Cl=161 | WR=47.2% | BE=73 | MC= 97.5%
+  NAT_BE_2.5A           [1xSwap]   | Eq=$  +5590 | DD=$ 2332 (16.7%) | RoM=2.40 | MPF=3.12 | 25= 8/12 26= 7/12 | Cl=153 | WR=45.1% | BE=64 | MC= 97.3%
+  SMART135_BE_OFF       [1xSwFr]   | Eq=$  +7419 | DD=$ 2353 (16.4%) | RoM=3.15 | MPF=4.75 | 25= 8/12 26= 7/12 | Cl=224 | WR=42.4% | BE= 0 | MC= 97.7%
+  SMART135_BE_1.5A      [1xSwFr]   | Eq=$  +8569 | DD=$ 3071 (16.2%) | RoM=2.79 | MPF=4.61 | 25= 9/12 26= 7/12 | Cl=273 | WR=52.0% | BE=117 | MC= 98.1%
+  SMART135_BE_2.0A      [1xSwFr]   | Eq=$  +7680 | DD=$ 2353 (16.4%) | RoM=3.26 | MPF=5.02 | 25= 8/12 26= 7/12 | Cl=247 | WR=49.0% | BE=92 | MC= 97.8%
+  SMART135_BE_2.0A      [1xSwap]   | Eq=$  +7462 | DD=$ 2330 (16.4%) | RoM=3.20 | MPF=4.79 | 25= 8/12 26= 7/12 | Cl=247 | WR=49.0% | BE=92 | MC= 97.8%
+  SMART135_BE_2.0A      [2xHRSH]   | Eq=$  +7408 | DD=$ 2351 (16.6%) | RoM=3.15 | MPF=4.84 | 25= 8/12 26= 7/12 | Cl=244 | WR=48.4% | BE=90 | MC= 97.3%
+  SMART135_BE_2.5A      [1xSwFr]   | Eq=$  +7395 | DD=$ 2353 (16.6%) | RoM=3.14 | MPF=4.42 | 25= 8/12 26= 7/12 | Cl=234 | WR=45.7% | BE=78 | MC= 97.7%
+  SMART135_BE_2.0A      [2%Comp]   | Eq=$ +10237 | DD=$ 3714 (19.8%) | RoM=2.76 | MPF=3.55 | 25= 7/12 26= 8/12 | Cl=245 | WR=46.5% | BE=89 | MC= 96.0%
+  N2_ORB_Standalone     [2xHRSH]   | Eq=$  +3175 | DD=$  918 ( 7.7%) | RoM=3.46 | MPF=2.98 | 25= 7/12 26= 9/12 | Cl=400 | WR=54.0% | BE= 0 | MC= 98.3%
+  PORT_SMART_BE2 + N2   [1xSwFr]   | Eq=$ +11243 | DD=$ 2811 (15.7%) | RoM=4.00 | MPF=5.03 | 25= 9/12 26= 8/12 | Cl=648 | WR=52.8% | BE=92 | MC= 99.9%
+  PORT_SMART_BE2 + N2   [2xHRSH]   | Eq=$ +10816 | DD=$ 2813 (15.6%) | RoM=3.84 | MPF=4.83 | 25= 9/12 26= 8/12 | Cl=644 | WR=52.2% | BE=90 | MC= 99.7%
+  PORT_SMART_BE2 + D1   [1xSwFr]   | Eq=$  +8692 | DD=$ 3155 (19.1%) | RoM=2.75 | MPF=4.19 | 25= 9/12 26= 7/12 | Cl=273 | WR=48.0% | BE=92 | MC= 98.3%
+  PORT_TRIPLE_CROWN     [1xSwFr]   | Eq=$ +12256 | DD=$ 3748 (18.2%) | RoM=3.27 | MPF=4.52 | 25= 9/12 26= 8/12 | Cl=674 | WR=52.2% | BE=92 | MC= 99.8%
+  PORT_TRIPLE_CROWN     [2xHRSH]   | Eq=$ +11823 | DD=$ 3751 (18.5%) | RoM=3.15 | MPF=4.36 | 25= 9/12 26= 8/12 | Cl=670 | WR=51.6% | BE=90 | MC= 99.8%
+  PORT_TRIPLE_CROWN     [Comp! ]   | Eq=$ +12245 | DD=$ 3985 (20.2%) | RoM=3.07 | MPF=3.26 | 25= 9/12 26= 8/12 | Cl=649 | WR=51.9% | BE=92 | MC= 99.4%
+
+Round 18 Real-Tick OOS Replay done in 155.8s! Total script: 162.5s

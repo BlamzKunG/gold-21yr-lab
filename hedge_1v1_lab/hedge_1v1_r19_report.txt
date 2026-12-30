@@ -1,0 +1,39 @@
+================================================================================================================================
+ROUND 19: 7-YEAR (2020-2026) EXNESS AUDIT + COMPLEMENTARY INTRADAY ALPHA HUNT (C1/C2/C3) + N2_BE & 24-MO AUTOPSY!
+================================================================================================================================
+
+[R19_A] FULL 7-YEAR (2020-2026 = 84 MONTHS) EXNESS REAL-SPREAD YEAR-BY-YEAR AUDIT: SMART_BE2 + N2_ORB!
+  Year 2020 | SMART_BE2: $ +3577 | N2_ORB: $  +746 | COMBINED: $ +4323 | PosMonths:  7/11 (63.6%)
+  Year 2021 | SMART_BE2: $ +1523 | N2_ORB: $ -1592 | COMBINED: $   -70 | PosMonths:  6/12 (50.0%)
+  Year 2022 | SMART_BE2: $  -281 | N2_ORB: $ +1024 | COMBINED: $  +743 | PosMonths:  8/12 (66.7%)
+  Year 2023 | SMART_BE2: $ +2965 | N2_ORB: $  -553 | COMBINED: $ +2412 | PosMonths:  7/12 (58.3%)
+  Year 2024 | SMART_BE2: $ +3267 | N2_ORB: $   +74 | COMBINED: $ +3340 | PosMonths:  8/12 (66.7%)
+  Year 2025 | SMART_BE2: $ +4813 | N2_ORB: $ +1030 | COMBINED: $ +5842 | PosMonths:  9/12 (75.0%)
+  Year 2026 | SMART_BE2: $ +2238 | N2_ORB: $ +1331 | COMBINED: $ +3569 | PosMonths:  8/12 (66.7%)
+  >>> 7-YEAR TOTAL (2020-2026): Net=$ +20488 | MaxDD=$ 5145 | RoMaD=3.98 | M_PF=1.99 | MCR=53/83 (63.9%) | PosYrs=6/7!
+
+[R19_B] COMPLEMENTARY NON-OVERLAPPING INTRADAY ALPHA HUNT (STRICT IS GATE 2020-2024 BEFORE OOS!)
+  C1_AsianRange_MR (00-06)   | IS 1x=$ -1094 (21-22:$ -732, 23-24:$ +466) | IS 2x=$ -2167 | Tr= 229 WR=48.9% | FAIL
+  C2_NYExhaust_Fade(14-19)   | IS 1x=$ -5173 (21-22:$-1435, 23-24:$-1824) | IS 2x=$ -8876 | Tr= 893 WR=47.7% | FAIL
+  C3_M15_SqzScalp  (07-19)   | IS 1x=$ -2297 (21-22:$ +276, 23-24:$-2321) | IS 2x=$ -6793 | Tr=1012 WR=46.8% | FAIL
+  N2B_NY_OpenORB   (12-20)   | IS 1x=$  -436 (21-22:$-1251, 23-24:$ +750) | IS 2x=$ -2766 | Tr= 827 WR=47.0% | FAIL
+
+================================================================================================================================
+[R19_C] EXACT MILLISECOND REAL-TICK OOS (2025-2026): N2_BE UPGRADES + N2_NY + CHAMPION 24-MONTH AUTOPSY!
+================================================================================================================================
+  CHAMP_SMART_BE2 + N2_OFF  [1xSwFr] | Eq=$ +11243 | DD=$ 2811 (15.7%) | RoM=4.00 | MPF=5.03 | 25= 9/12 26= 8/12 | Cl=648 | WR=52.8% | MC= 99.8%
+  CHAMP_SMART_BE2 + N2_BE10 [1xSwFr] | Eq=$ +11055 | DD=$ 2787 (15.8%) | RoM=3.97 | MPF=5.70 | 25= 9/12 26= 8/12 | Cl=795 | WR=61.9% | MC= 99.8%
+  CHAMP_SMART_BE2 + N2_BE15 [1xSwFr] | Eq=$ +10656 | DD=$ 2773 (15.8%) | RoM=3.84 | MPF=5.46 | 25= 9/12 26= 8/12 | Cl=718 | WR=57.2% | MC= 99.7%
+  CHAMP_SMART_BE2 + N2_BE20 [1xSwFr] | Eq=$ +11219 | DD=$ 2777 (15.6%) | RoM=4.04 | MPF=5.46 | 25= 9/12 26= 8/12 | Cl=672 | WR=54.6% | MC= 99.9%
+  CHAMP_SMART_BE2 + N2_BE15 [2xHRSH] | Eq=$ +10162 | DD=$ 2773 (15.3%) | RoM=3.66 | MPF=5.00 | 25= 9/12 26= 8/12 | Cl=713 | WR=56.9% | MC= 99.4%
+  CHAMP_SMART_BE2 + N2_OFF  [1xSwap] | Eq=$ +10908 | DD=$ 2802 (15.5%) | RoM=3.89 | MPF=4.83 | 25= 9/12 26= 8/12 | Cl=648 | WR=52.5% | MC= 99.8%
+  CHAMP_SMART_BE2 + N2_OFF  [Comp! ] | Eq=$ +15426 | DD=$ 4420 (20.7%) | RoM=3.49 | MPF=3.47 | 25= 9/12 26= 8/12 | Cl=637 | WR=51.8% | MC= 99.2%
+  PORT_SMART + N2 + N2_NY   [1xSwFr] | Eq=$ +11412 | DD=$ 2870 (17.1%) | RoM=3.98 | MPF=4.03 | 25= 9/12 26= 8/12 | Cl=905 | WR=52.3% | MC= 99.8%
+  PORT_SMART + N2 + N2_NY   [2xHRSH] | Eq=$ +10921 | DD=$ 2874 (16.5%) | RoM=3.80 | MPF=3.87 | 25= 9/12 26= 8/12 | Cl=901 | WR=51.7% | MC= 99.8%
+  PORT_SMART + N2 + C1_Asia [1xSwFr] | Eq=$ +10401 | DD=$ 2655 (16.3%) | RoM=3.92 | MPF=4.63 | 25= 9/12 26= 7/12 | Cl=848 | WR=51.3% | MC= 99.5%
+
+[24-MONTH FORENSIC PnL TABLE — CHAMP_SMART_BE2 + N2_OFF (1xSwFr, Exact Millisecond Ticks)]
+  2025: M01:+1193 M02: +511 M03: +908 M04: +658 M05: -221 M06: -176 M07: +503 M08: +354 M09:+2355 M10: +757 M11: +339 M12: -467
+  2026: M01:+2007 M02: +115 M03: +733 M04: -201 M05: -636 M06:+1119 M07: -475 M08:+1428 M09: +200 M10: +562 M11: +290 M12: -612
+
+Round 19 Real-Tick OOS Replay done in 212.4s! Total script: 217.8s

@@ -1,0 +1,46 @@
+================================================================================================================================
+ROUND 4: ALWAYS-1v1 WRAPPER + HIGH-FREQ H1 DUAL-SLOT 1v1 + ORTHOGONAL H4 DUAL-SLOT + MULTI-TF PORTFOLIO
+================================================================================================================================
+
+[R4_A] ALWAYS-1v1 VISIBLE HEDGE WRAPPER ON R3C (`B:ZZ25_E50_X12 + S:Sqz85_D8_E50`, SL=3.5A)
+  R4A_R3C_Natural        | IS Eq=$ +3056 | OOS Swap: Eq=$ +1750 DD=$ 982 RoMaD=1.78 M_PF=2.68 (25=6/12 26=7/12) Both= 4.2% Swap=$-62 | SwFree Eq=$ +1813 M_PF=2.78
+  R4A_R3C_Always1v1      | IS Eq=$ +2742 | OOS Swap: Eq=$ +1960 DD=$1038 RoMaD=1.89 M_PF=2.61 (25=7/12 26=7/12) Both=31.5% Swap=$-107 | SwFree Eq=$ +2067 M_PF=2.75
+  R4A_R3C_Alw1v1_NoWed   | IS Eq=$ +2672 | OOS Swap: Eq=$ +1679 DD=$1003 RoMaD=1.67 M_PF=2.48 (25=7/12 26=7/12) Both=30.6% Swap=$-95 | SwFree Eq=$ +1773 M_PF=2.61
+
+[R4_C] ORTHOGONAL H4 DUAL-SLOT DISCOVERY (Excludes ZZ25 Buy-Slot; rewards LOW IS correlation to R3C!)
+  R4C CHAMP (B_Don55_E200_X12 + S_Don20_E100_X12, sl=3.5A, IS_Corr_to_R3C=+0.81):
+    IS 20-24 : Eq=$  +1557 (21-22:$+312, 23-24:$+333) RoMaD=1.43 M_PF=1.51
+    OOS 25-26: 1x Eq=$   +626 DD=$ 1206 RoMaD= 0.52 M_PF=1.40 | 2x Eq=$   +495 | 25=7/12 26=7/12 | Cl=67
+
+[R4_B] HIGH-FREQUENCY H1 ASYMMETRIC DUAL-SLOT 1v1 (Target 150-500+ trades / 2yr, H4-Trend Guided!)
+  R4B H1 CHAMP (H1B_ZZ35_E200_X16 + H1S_ZZ35_E200_X16, sl=4.0A):
+    IS 20-24 : Eq=$  +4730 (21-22:$+679, 23-24:$+3144) RoMaD=2.51 M_PF=1.83 IS_Cl=568
+    OOS 25-26: 1x Eq=$  +1388 DD=$ 1290 RoMaD= 1.08 M_PF=1.67 | 2x Eq=$  +1064 | 25=7/12 26=5/12 | OOS_Cl=201
+
+================================================================================================================================
+SINGLE-PASS EXACT MILLISECOND EXNESS REAL-TICK VERIFICATION ON ALL 24 OOS MONTHS (2025-2026)
+================================================================================================================================
+Single-pass exact real-tick replay of 10 configs across 24 OOS months done in 178.5s!
+
+  R4A_R3C_Natural [Swap,150ms]         | TrueEq=$  +1871 | EqDD=$ 1083 | RoMaD= 1.73 | M_PF= 2.92 | 25=8/12 26=8/12 | Cl=  78 (WR=48.7%) | Both= 3.0% One=69.1%
+  R4A_R3C_Natural [SwFree,150ms]       | TrueEq=$  +1925 | EqDD=$ 1078 | RoMaD= 1.79 | M_PF= 3.00 | 25=8/12 26=8/12 | Cl=  78 (WR=50.0%) | Both= 3.0% One=69.1%
+  R4A_R3C_Always1v1 [Swap,150ms]       | TrueEq=$  +2058 | EqDD=$ 1117 | RoMaD= 1.84 | M_PF= 2.74 | 25=8/12 26=8/12 | Cl=  79 (WR=27.8%) | Both=30.7% One=69.1%
+  R4A_R3C_Always1v1 [SwFree,150ms]     | TrueEq=$  +2151 | EqDD=$ 1121 | RoMaD= 1.92 | M_PF= 2.86 | 25=8/12 26=8/12 | Cl=  79 (WR=29.1%) | Both=30.7% One=69.1%
+  R4A_R3C_Alw1v1_NoWed [Swap,150ms]    | TrueEq=$  +1777 | EqDD=$ 1091 | RoMaD= 1.63 | M_PF= 2.65 | 25=8/12 26=8/12 | Cl= 129 (WR=32.6%) | Both=29.8% One=69.1%
+  R4A_R3C_Alw1v1_NoWed [SwFree,150ms]  | TrueEq=$  +1859 | EqDD=$ 1080 | RoMaD= 1.72 | M_PF= 2.76 | 25=8/12 26=8/12 | Cl= 129 (WR=33.3%) | Both=29.8% One=69.1%
+  R4C_H4Ortho_1v1 [Swap,150ms]         | TrueEq=$   +408 | EqDD=$ 1311 | RoMaD= 0.31 | M_PF= 1.25 | 25=6/12 26=7/12 | Cl=  68 (WR=39.7%) | Both= 0.0% One=66.0%
+  R4C_H4Ortho_1v1 [SwFree,150ms]       | TrueEq=$   +445 | EqDD=$ 1309 | RoMaD= 0.34 | M_PF= 1.27 | 25=6/12 26=7/12 | Cl=  68 (WR=39.7%) | Both= 0.0% One=66.0%
+  R4B_H1HiFreq_1v1 [Swap,150ms]        | TrueEq=$  +1181 | EqDD=$ 1450 | RoMaD= 0.81 | M_PF= 1.55 | 25=7/12 26=5/12 | Cl= 203 (WR=37.9%) | Both= 0.7% One=60.4%
+  R4B_H1HiFreq_1v1 [SwFree,150ms]      | TrueEq=$  +1239 | EqDD=$ 1439 | RoMaD= 0.86 | M_PF= 1.58 | 25=7/12 26=5/12 | Cl= 203 (WR=37.9%) | Both= 0.7% One=60.4%
+
+=== [R4_D] MULTI-TF ORTHOGONAL DUAL-SLOT 1v1 PORTFOLIO ([Swap,150ms]) ===
+  OOS Monthly Return Correlation Matrix:
+    R4A_R3C_Natural     : +1.00  +0.63  +0.61
+    R4C_H4Ortho_1v1     : +0.63  +1.00  +0.48
+    R4B_H1HiFreq_1v1    : +0.61  +0.48  +1.00
+  Combined (3 Engines, Cl=349): TrueEq=$+3460 | MoDD=$2311 | RoMaD=1.50 | M_PF=1.81 | 25=7/12 | 26=6/12
+  2025 Monthly ($): 01: +678 | 02: +452 | 03: +844 | 04: -449 | 05: -732 | 06: -617 | 07: -323 | 08: -190 | 09:+1470 | 10: +937 | 11: +241 | 12: +165
+  2026 Monthly ($): 01: +709 | 02: -355 | 03: +378 | 04: -371 | 05: -160 | 06: +544 | 07: -629 | 08: +554 | 09: +221 | 10: -274 | 11: +558 | 12: -192
+
+=== [R4_D] MULTI-TF ORTHOGONAL DUAL-SLOT 1v1 PORTFOLIO ([SwFree,150ms]) ===
+  Combined (3 Engines, Cl=349): TrueEq=$+3609 | MoDD=$2278 | RoMaD=1.58 | M_PF=1.85 | 25=7/12 | 26=6/12

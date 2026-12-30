@@ -1,0 +1,43 @@
+================================================================================================================================
+ROUND 6: PROVEN NON-FADE ORTHOGONAL GOLD EDGES (PULLBACK-WITH-TREND + ASIAN DRIFT + H1 IMPULSE + FIXED-TP/TRAIL DUAL-SLOT)
+================================================================================================================================
+
+[R6_A] PULLBACK-WITH-TREND RSI2 CONTINUATION 1v1 (Buys dips in bull / Sells rallies in bear!)
+  R6A CHAMP (h4 EMA100 RSI2<=20.0 ex=0.0 sl=2.5 tp=4.0 IS_Corr=+0.31):
+    IS 20-24 : Eq=$ +1997 (21-22:$+447, 23-24:$+1296) RoMaD=1.10 M_PF=1.44 IS_Cl=424
+    OOS 25-26: 1x Eq=$  -361 DD=$2043 RoMaD=-0.18 M_PF=0.86 | 2x Eq=$  -664 | 25=6/12 26=4/12 | Cl=177
+
+[R6_B] POST-ROLLOVER ASIAN DRIFT & SESSION-FLOW 1v1 (H1 — 23:00 -> 06:00 UTC, ZERO OVERNIGHT SWAP!)
+  NO Dual-Regime IS Survivor for R6_B Asian Drift!
+
+[R6_C] H1 IMPULSE-BAR CONTINUATION 1v1 (Fast 4-12h Momentum Burst Harvest!)
+  NO Dual-Regime IS Survivor for R6_C H1 Impulse Continuation!
+
+[R6_D] FIXED-TP / CHANDELIER-TRAIL ASYMMETRIC DUAL-SLOT 1v1 (H4 — Harvests Gains Inside Chop Boxes!)
+  R6D CHAMP (B:Sqz85 + S:Sqz85 EMA100 sl=2.5 trl=0.0 tp=3.5 IS_Corr=+0.51):
+    IS 20-24 : Eq=$ +2494 (21-22:$+1018, 23-24:$+976) RoMaD=2.88 M_PF=1.75 IS_Cl=325
+    OOS 25-26: 1x Eq=$ +1568 DD=$ 793 RoMaD=1.98 M_PF=2.33 | 2x Eq=$ +1328 | 25=8/12 26=7/12 | Cl=124
+
+================================================================================================================================
+SINGLE-PASS EXACT MILLISECOND EXNESS REAL-TICK VERIFICATION ON ALL 24 OOS MONTHS (2025-2026, 150ms)
+================================================================================================================================
+Single-pass exact real-tick replay of 6 configs across 24 OOS months done in 169.9s!
+
+  R3C_Trend_1v1 [Swap,150ms]           | TrueEq=$  +1871 | EqDD=$ 1083 | RoMaD= 1.73 | M_PF= 2.92 | 25=8/12 26=8/12 | Cl=  78 (WR=48.7%) | MinFM=$  9802
+  R3C_Trend_1v1 [SwFree,150ms]         | TrueEq=$  +1925 | EqDD=$ 1078 | RoMaD= 1.79 | M_PF= 3.00 | 25=8/12 26=8/12 | Cl=  78 (WR=50.0%) | MinFM=$  9824
+  R6A_Pullback_1v1 [Swap,150ms]        | TrueEq=$   -231 | EqDD=$ 2080 | RoMaD=-0.11 | M_PF= 0.91 | 25=5/12 26=4/12 | Cl= 179 (WR=48.6%) | MinFM=$  9163
+  R6A_Pullback_1v1 [SwFree,150ms]      | TrueEq=$   -158 | EqDD=$ 2066 | RoMaD=-0.08 | M_PF= 0.93 | 25=5/12 26=4/12 | Cl= 179 (WR=48.6%) | MinFM=$  9231
+  R6D_TpTrail_1v1 [Swap,150ms]         | TrueEq=$  +1825 | EqDD=$ 1071 | RoMaD= 1.71 | M_PF= 2.42 | 25=7/12 26=6/12 | Cl= 131 (WR=58.0%) | MinFM=$  9863
+  R6D_TpTrail_1v1 [SwFree,150ms]       | TrueEq=$  +1911 | EqDD=$ 1074 | RoMaD= 1.78 | M_PF= 2.53 | 25=7/12 26=7/12 | Cl= 131 (WR=58.0%) | MinFM=$  9871
+
+=== [R6_E] ORTHOGONAL MULTI-EDGE 1v1 PORTFOLIO ([Swap,150ms]) ===
+  OOS Monthly Return Correlation Matrix:
+    R3C_Trend_1v1       : +1.00  +0.50  +0.34
+    R6A_Pullback_1v1    : +0.50  +1.00  -0.09
+    R6D_TpTrail_1v1     : +0.34  -0.09  +1.00
+  ALL (3 Engines, Cl=388): TrueEq=$+3466 | MoDD=$1474 | RoMaD=2.35 | M_PF=2.10 | 25=7/12 | 26=6/12
+  2025 Monthly ($): 01: +717 | 02: +374 | 03: +453 | 04: -547 | 05: -425 | 06: -147 | 07: -354 | 08: +181 | 09:+1356 | 10: +490 | 11:  -75 | 12:  +84
+  2026 Monthly ($): 01:+1368 | 02: -449 | 03: -384 | 04: -226 | 05:  -91 | 06: +150 | 07: -396 | 08: +721 | 09: +237 | 10: +334 | 11: +153 | 12:  -57
+
+=== [R6_E] ORTHOGONAL MULTI-EDGE 1v1 PORTFOLIO ([SwFree,150ms]) ===
+  ALL (3 Engines, Cl=388): TrueEq=$+3678 | MoDD=$1438 | RoMaD=2.56 | M_PF=2.20 | 25=7/12 | 26=6/12

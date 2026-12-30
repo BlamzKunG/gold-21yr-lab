@@ -1,0 +1,28 @@
+================================================================================================================================
+ROUND 26A (LOCAL ZERO-CU 21-YEAR PROOF: 2004-2024): 4-INDEP SMART_1v1 vs FUSED GLOBAL Pos<=2 + 4x4 CORR MATRIX!
+================================================================================================================================
+  STANDALONE E1_H4_R3C      (21yr, $100) | Net=$  +5149 | DD=$ 2607 | RoM=1.97 | MPF=1.26 | Tr= 943 | WR=37.3%
+  STANDALONE E2_H4_SqzTP    (21yr, $100) | Net=$  -2998 | DD=$ 6766 | RoM=-0.44 | MPF=0.88 | Tr=1448 | WR=46.6%
+  STANDALONE E3_H1_Kelt     (21yr, $100) | Net=$ +17129 | DD=$ 2306 | RoM=7.43 | MPF=1.80 | Tr=2182 | WR=36.9%
+  STANDALONE E4_H1_SupT     (21yr, $100) | Net=$ +20147 | DD=$ 2922 | RoM=6.89 | MPF=1.74 | Tr=1780 | WR=35.1%
+
+  21-Year (252-Month) Pairwise Monthly Correlation Matrix:
+    E1_H4_R3C     : E1_H4_=+1.00  E2_H4_=+0.54  E3_H1_=+0.41  E4_H1_=+0.46
+    E2_H4_SqzTP   : E1_H4_=+0.54  E2_H4_=+1.00  E3_H1_=+0.18  E4_H1_=+0.25
+    E3_H1_Kelt    : E1_H4_=+0.41  E2_H4_=+0.18  E3_H1_=+1.00  E4_H1_=+0.57
+    E4_H1_SupT    : E1_H4_=+0.46  E2_H4_=+0.25  E3_H1_=+0.57  E4_H1_=+1.00
+
+[21-YEAR ARCHITECTURAL SHOOTOUT (2004-2024, ALL 5 ERAS, REALISTIC NOTIONAL SWAP!)]
+  4P_FUSED_SMART_BE2    [1xSwFr]   | E1: +12476 E2: +2176 E3: +2307 E4: +1101 E5: +11595 | 21Y:$   +30047 DD:16.8% RoM= 5.43 PF=1.55 MCR=53.0% (5/5) Tr=2395
+  4P_FUSED_SMART_BE2    [2xHRSH]   | E1:  +9389 E2:  -134 E3:  -828 E4: -3061 E5:  +6782 | 21Y:$   +12572 DD:35.4% RoM= 1.57 PF=1.19 MCR=50.2% (2/5) Tr=2421
+  4P_INDEP_SMART1v1_BE2 [1xSwFr]   | E1:  +4423 E2: -3980 E3: -3789 E4: -4046 E5:  +2880 | 21Y:$    -4543 DD:90.9% RoM=-0.32 PF=0.93 MCR=45.7% (2/5) Tr=21881
+  4P_INDEP_SMART1v1_BE2 [1xSwap]   | E1:  +2390 E2: -5192 E3: -4969 E4: -6187 E5:   +685 | 21Y:$   -13309 DD:139.6% RoM=-0.65 PF=0.82 MCR=42.1% (2/5) Tr=21881
+  4P_INDEP_SMART1v1_BE2 [2xHRSH]   | E1: -10835 E2:-11710 E3:-12155 E4:-14251 E5: -10166 | 21Y:$   -59125 DD:591.7% RoM=-0.98 PF=0.43 MCR=32.4% (0/5) Tr=21869
+  4P_INDEP_NAT_NO_BE    [1xSwap]   | E1: +13812 E2: +1574 E3: +1871 E4: +2132 E5: +10212 | 21Y:$   +29570 DD:18.2% RoM= 7.36 PF=1.61 MCR=55.1% (5/5) Tr=6353
+  4P_INDEP_NAT_NO_BE    [2xHRSH]   | E1:  +9311 E2:  -996 E3:  -909 E4: -2052 E5:  +5475 | 21Y:$   +10783 DD:33.2% RoM= 1.52 PF=1.18 MCR=49.4% (2/5) Tr=6363
+  4P_INDEP_NAT_BE2      [1xSwap]   | E1: +14264 E2:  +972 E3: +1560 E4: +2077 E5:  +9243 | 21Y:$   +28125 DD:15.3% RoM= 6.96 PF=1.57 MCR=55.9% (5/5) Tr=7858
+  21YR_COMP_FUSED_1.0%  [SwFr  ]   | E1:  +7868 E2:  +988 E3:  +867 E4:  +230 E5:  +6454 | 21Y:$   +26579 DD:25.1% RoM= 3.73 PF=1.45 MCR=51.8% (5/5) Tr=2397
+  21YR_COMP_INDEP_0.5%  [SwFr  ]   | E1:  +2158 E2: -2459 E3: -2648 E4: -2653 E5:  +1438 | 21Y:$    -4357 DD:67.0% RoM=-0.47 PF=0.88 MCR=44.5% (2/5) Tr=21866
+  21YR_COMP_INDEP_NAT.5%[Swap  ]   | E1: +13402 E2:  +783 E3:  +666 E4: +1007 E5:  +8380 | 21Y:$   +44311 DD:24.8% RoM= 4.84 PF=1.46 MCR=54.3% (5/5) Tr=6353
+
+ROUND 26A LOCAL 21-YEAR PROOF COMPLETE in 219.1s!

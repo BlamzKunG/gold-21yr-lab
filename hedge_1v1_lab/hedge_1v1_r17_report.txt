@@ -1,0 +1,39 @@
+================================================================================================================================
+ROUND 17: INSTITUTIONAL RISK THROTTLE (CPPI) + SMART_LOCK PARITY/BE + 3 ORTHOGONAL NON-BREAKOUT GOLD ALPHAS (22.5-YR!)
+================================================================================================================================
+
+[R17_A/B] 21-YEAR AUDIT (2004-2024): CPPI DD THROTTLE + VOL-SPIKE THROTTLE + SMART_LOCK BASE135 & BREAKEVEN
+  NAT_Baseline         [1xSwap]  | E1: +9655 E2: +2065 E3: +1557 E4:  +320 E5: +7904 | TOT:$ +21521 DD:$ 4256 RoM=5.06 PF=1.50 (5/5) WR=32.4%
+  NAT_CPPI_DD8%        [1xSwap]  | E1: +7384 E2:  +898 E3:  +884 E4:  -786 E5: +5100 | TOT:$ +11634 DD:$ 3073 RoM=3.79 PF=1.37 (4/5) WR=32.4%
+  NAT_VolSpike1.6x     [1xSwap]  | E1: +9655 E2: +2065 E3: +1557 E4:  +156 E5: +7963 | TOT:$ +21417 DD:$ 4256 RoM=5.03 PF=1.49 (5/5) WR=32.4%
+  NAT_CPPI8%+Vol1.6x   [1xSwap]  | E1: +7384 E2:  +898 E3:  +884 E4:  -786 E5: +5079 | TOT:$ +11698 DD:$ 3073 RoM=3.81 PF=1.37 (4/5) WR=32.4%
+  NAT_Breakeven_2.0A   [1xSwap]  | E1:+10139 E2:  +225 E3: +2232 E4: +3253 E5: +6526 | TOT:$ +22542 DD:$ 3841 RoM=5.87 PF=1.51 (5/5) WR=43.2%
+  SMART_LOCK_BASE135   [1xSwFr]  | E1:+12741 E2: +3154 E3: +1573 E4: -1053 E5: +9504 | TOT:$ +26026 DD:$ 5555 RoM=4.69 PF=1.51 (4/5) WR=34.2%
+  SMART_LOCK_CPPI8%    [1xSwFr]  | E1: +7559 E2: +1658 E3:  -686 E4:  -377 E5: +4026 | TOT:$ +14252 DD:$ 3830 RoM=3.72 PF=1.38 (3/5) WR=34.0%
+  SMART_LOCK_BE2.0A    [1xSwFr]  | E1:+12227 E2: +2303 E3: +1642 E4: +1821 E5:+11088 | TOT:$ +29445 DD:$ 4891 RoM=6.02 PF=1.56 (5/5) WR=42.2%
+
+[R17_C] 21-YEAR AUDIT OF 3 ORTHOGONAL NON-BREAKOUT GOLD ALPHAS (2004-2024) + MONTHLY CORRELATION TO 4P!
+  N1_TrendPullback_RSI2   | E1: -3924 E2:  +605 E3: -3030 E4: -2740 E5: -3970 | TOT:$ -12996 RoM=-1.00 PF=0.57 (1/5) Tr=2948 WR=60.9% | Corr4P=+0.15
+  N2_SessionORB_ZeroSwp   | E1:+10329 E2: -6193 E3: +5516 E4: -1705 E5: -1980 | TOT:$  +5823 RoM=0.66 PF=1.14 (2/5) Tr=5520 WR=44.9% | Corr4P=+0.48
+  N3_WeeklyIB_NoWknd      | E1: +2928 E2: -1501 E3:   +20 E4:  +748 E5: -1163 | TOT:$  +1030 RoM=0.27 PF=1.04 (3/5) Tr=1456 WR=45.1% | Corr4P=+0.39
+  D1_Donchian20_10_Slv    | E1:  +211 E2:  +172 E3:  +310 E4:  +620 E5:  +437 | TOT:$  +1772 RoM=1.66 PF=1.14 (5/5) Tr= 292 WR=32.2% | Corr4P=+0.45
+
+================================================================================================================================
+[R17_OOS] SEALED EXACT MILLISECOND REAL-TICK OOS (2025-2026): CPPI + SMART_LOCK_BASE135 + SEPARATE ORTHOGONAL SLEEVES!
+================================================================================================================================
+  4P_NAT_Baseline        [1xSwap]   | Eq=$  +5824 | DD=$ 2332 (16.7%) | RoM=2.50 | MPF=3.50 | 25= 8/12 26= 7/12 | Cl=139 | WR=38.1% | MC=97.6%
+  4P_NAT_CPPI_DD8%       [1xSwap]   | Eq=$  +4613 | DD=$ 2155 (13.9%) | RoM=2.14 | MPF=3.18 | 25= 8/12 26= 7/12 | Cl=139 | WR=38.1% | MC=96.7%
+  4P_SMART_BASE135       [1xSwFr]   | Eq=$  +7419 | DD=$ 2353 (16.4%) | RoM=3.15 | MPF=4.75 | 25= 8/12 26= 7/12 | Cl=224 | WR=42.4% | MC=97.8%
+  4P_SMART_BASE135       [2xHRSH]   | Eq=$  +7304 | DD=$ 2351 (16.5%) | RoM=3.11 | MPF=4.61 | 25= 8/12 26= 7/12 | Cl=224 | WR=42.4% | MC=97.4%
+  4P_SMART_BASE135_CPPI  [1xSwFr]   | Eq=$  +6467 | DD=$ 2353 (16.4%) | RoM=2.75 | MPF=4.06 | 25= 8/12 26= 6/12 | Cl=222 | WR=40.1% | MC=96.2%
+  PORT_4P_NAT + D1_Don   [1xSwap]   | Eq=$  +6798 | DD=$ 3089 (19.5%) | RoM=2.20 | MPF=3.29 | 25= 7/12 26= 6/12 | Cl=165 | WR=38.2% | MC=98.0%
+  PORT_4P_NAT + D1_CPPI  [1xSwap]   | Eq=$  +6082 | DD=$ 3089 (18.3%) | RoM=1.97 | MPF=3.43 | 25= 7/12 26= 6/12 | Cl=165 | WR=38.2% | MC=98.6%
+  PORT_4P_NAT + N1_MR    [1xSwap]   | Eq=$  +6278 | DD=$ 2565 (18.7%) | RoM=2.45 | MPF=3.21 | 25= 8/12 26= 7/12 | Cl=386 | WR=56.5% | MC=98.1%
+  PORT_4P_NAT + N2_ORB   [1xSwap]   | Eq=$  +9270 | DD=$ 2745 (15.6%) | RoM=3.38 | MPF=4.08 | 25= 9/12 26= 7/12 | Cl=540 | WR=50.4% | MC=99.9%
+  PORT_4P_NAT + N3_WkIB  [1xSwap]   | Eq=$  +6059 | DD=$ 2753 (16.8%) | RoM=2.20 | MPF=2.86 | 25= 9/12 26= 7/12 | Cl=275 | WR=41.8% | MC=97.5%
+  STANDALONE_N1_PullMR   [1xSwap]   | Eq=$   +454 | DD=$  822 ( 8.1%) | RoM=0.55 | MPF=1.36 | 25= 6/12 26= 7/12 | Cl=247 | WR=66.8% | MC=67.8%
+  STANDALONE_N2_SessORB  [1xSwap]   | Eq=$  +3446 | DD=$  919 ( 7.6%) | RoM=3.75 | MPF=3.25 | 25= 7/12 26= 9/12 | Cl=401 | WR=54.6% | MC=98.9%
+  STANDALONE_N3_WklyIB   [1xSwap]   | Eq=$   +235 | DD=$ 1330 (11.7%) | RoM=0.18 | MPF=1.12 | 25= 9/12 26= 5/12 | Cl=136 | WR=45.6% | MC=58.1%
+  STANDALONE_D1_Don20    [1xSwap]   | Eq=$   +974 | DD=$ 1296 (11.5%) | RoM=0.75 | MPF=1.70 | 25= 7/12 26= 6/12 | Cl= 26 | WR=38.5% | MC=72.3%
+
+Round 17 Real-Tick OOS Replay done in 137.9s! Total script: 146.8s

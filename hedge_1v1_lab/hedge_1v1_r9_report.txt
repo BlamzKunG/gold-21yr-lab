@@ -1,0 +1,46 @@
+================================================================================================================================
+ROUND 9: CLEAN 3-PILLAR MULTI-TF SHARED-ACCOUNT PORTFOLIO (E1+E2+E3) + E3 PLATEAU + RISK BUDGET + 7-YEAR AUDIT
+================================================================================================================================
+
+[R9_A] 27-NEIGHBOR PARAMETER PLATEAU AUDIT ON PILLAR-3 `E3_KeltSlope` (H1 slope x band x SL)
+  E3_KeltSlope (H1) 27-Neighbor Plateau: IS Dual-Regime Pass=21/27 (78%) | OOS Profitable=27/27 (100%) | OOS Eq: min=$+868 med=$+1800 max=$+3388
+
+[R9_D] PILLAR-4 CANDIDATE: SUPERTREND-FLIP 1v1 (H4 & H1)
+  SuperTrend CHAMP (h1 mult=4.5 EMA100 SL=3.5A): IS Eq=$+4115 (21-22:$+402, 23-24:$+1026) RoMaD=1.86 | OOS 1x Eq=$+1565 DD=$1615 RoMaD=0.97 M_PF=1.61 2x=$+1232 (25=11/12 26=6/12)
+
+[R9_B] FULL 7-YEAR YEAR-BY-YEAR REAL-SPREAD AUDIT (2020 -> 2026, ALL 84 MONTHS, $100 Risk/Engine)
+  Full 7-Yr Monthly Correlation Matrix (N=82 months): E1↔E2=+0.46 | E1↔E3=+0.56 | E2↔E3=+0.38
+    Year |  E1_R3C($) |  E2_R7A($) | E3_Kelt($) |   PORT3($) |     MCR | Regime          
+  --------------------------------------------------------------------------------------
+    2020 |       +521 |       +578 |      +1453 |      +2552 |  6/10m | IS COVID Rally
+    2021 |       +421 |       +757 |       +603 |      +1781 |  7/12m | IS Bear/Chop
+    2022 |       +378 |       +658 |       +325 |      +1361 |  6/12m | IS Bear/Chop
+    2023 |       +903 |       +330 |      +1035 |      +2268 |  7/12m | IS Bull
+    2024 |       +833 |      +1022 |       -233 |      +1622 |  7/12m | IS Bull
+    2025 |       +810 |       +840 |      +1139 |      +2790 |  8/12m | OOS +64.6% Bull
+    2026 |       +932 |       +907 |       +617 |      +2456 |  7/12m | OOS -16.7% Crash
+   TOTAL |      +4798 |      +5093 |      +4939 |     +14831 | 48/82m (58.5%)
+
+================================================================================================================================
+R9_C: CLEAN 3-PILLAR MULTI-TF SHARED-ACCOUNT REAL-TICK SIMULATOR (E1:H4-R3C + E2:H4-R7A + E3:H1-KeltSlope)
+================================================================================================================================
+3-Pillar Shared-Account Exact Millisecond Tick Simulation done in 142.7s!
+
+  3PILLAR_NAT  [Fixed$100,1xSwap,150ms]      | TrueEq=$  +5753 | TickDD=$ 2903 (18.5%) | RoMaD=1.98 | M_PF=3.58 | 25=7/12 26=7/12 | Cl=443 (48.1%) | MinFM=$ 9601 Pos<=5
+  3PILLAR_NAT  [Fixed$100,1xSwFr,150ms]      | TrueEq=$  +5949 | TickDD=$ 2910 (18.4%) | RoMaD=2.04 | M_PF=3.77 | 25=7/12 26=7/12 | Cl=443 (48.5%) | MinFM=$ 9608 Pos<=5
+  3PILLAR_NAT  [Fixed$100,2xHARSH,300ms]     | TrueEq=$  +5501 | TickDD=$ 2892 (18.7%) | RoMaD=1.90 | M_PF=3.35 | 25=7/12 26=7/12 | Cl=443 (47.6%) | MinFM=$ 9587 Pos<=5
+  3PILLAR_ALW  [Fixed$100,1xSwap,150ms]      | TrueEq=$  +6194 | TickDD=$ 3010 (18.8%) | RoMaD=2.06 | M_PF=3.95 | 25=7/12 26=6/12 | Cl=732 (47.5%) | MinFM=$ 9718 Pos<=6
+  3PILLAR_ALW  [Fixed$100,1xSwFr,150ms]      | TrueEq=$  +6566 | TickDD=$ 3020 (18.5%) | RoMaD=2.17 | M_PF=4.34 | 25=8/12 26=6/12 | Cl=732 (47.5%) | MinFM=$ 9727 Pos<=6
+  3PILLAR_CAP2 [Max2SameDir,1xSwap,150ms]    | TrueEq=$  +4081 | TickDD=$ 2551 (17.4%) | RoMaD=1.60 | M_PF=3.10 | 25=8/12 26=7/12 | Cl=386 (47.9%) | MinFM=$ 9601 Pos<=5
+  3PILLAR_THR6 [DD6%Throttle,1xSwap,150ms]   | TrueEq=$  +5334 | TickDD=$ 2903 (18.9%) | RoMaD=1.84 | M_PF=3.78 | 25=7/12 26=7/12 | Cl=443 (48.1%) | MinFM=$ 9601 Pos<=5
+  3PILLAR_C075 [0.75%Comp,1xSwap,150ms]      | TrueEq=$  +5052 | TickDD=$ 2903 (19.4%) | RoMaD=1.74 | M_PF=3.24 | 25=7/12 26=6/12 | Cl=443 (48.1%) | MinFM=$ 9712 Pos<=5
+  3PILLAR_C100 [1.00%Comp,1xSwFr,150ms]      | TrueEq=$  +8660 | TickDD=$ 3375 (19.5%) | RoMaD=2.57 | M_PF=4.21 | 25=9/12 26=8/12 | Cl=443 (48.5%) | MinFM=$ 9632 Pos<=5
+  3PILLAR_C150 [1.50%Comp+Cap2,SwFr,150ms]   | TrueEq=$  +9399 | TickDD=$ 4909 (24.6%) | RoMaD=1.91 | M_PF=3.13 | 25=7/12 26=8/12 | Cl=386 (48.2%) | MinFM=$ 9413 Pos<=5
+
+  Monthly True Equity (3PILLAR_NAT  [Fixed$100,1xSwap,150ms]):
+    2025 ($): 01: +613 | 02: +391 | 03: +935 | 04: +194 | 05:  -72 | 06:  +13 | 07: -278 | 08:  -72 | 09:+1254 | 10: +247 | 11: -350 | 12:  -15
+    2026 ($): 01:+1757 | 02:  -44 | 03: +406 | 04: -425 | 05: +122 | 06: -245 | 07: -285 | 08:+1189 | 09:  +89 | 10: +549 | 11: +222 | 12: -443
+
+  Monthly True Equity (3PILLAR_CAP2 [Max2SameDir,1xSwap,150ms]):
+    2025 ($): 01: +392 | 02: +413 | 03: +520 | 04: +129 | 05:  -72 | 06:   +8 | 07: -278 | 08:  -72 | 09:+1027 | 10: +285 | 11: -165 | 12:  +31
+    2026 ($): 01:+1421 | 02:  -93 | 03: +121 | 04: -297 | 05: +166 | 06: -245 | 07: -278 | 08: +752 | 09:  +51 | 10: +485 | 11: +222 | 12: -443

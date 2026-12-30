@@ -1,0 +1,31 @@
+================================================================================================================================
+ROUND 20: 21-YR HOLIDAY LIQUIDITY AUDIT + 3 NEW STATISTICAL/FUTURES ENGINES (E6A/B/C) + CHAMPION EXTREME TORTURE!
+================================================================================================================================
+
+[R20_A] 21-YEAR HOLIDAY THIN-LIQUIDITY AUDIT (2004-2024: Dec 20 - Jan 2 Blackout vs OFF)
+  SMART_BE2 [21-Yr] HolidayBlk OFF: Net=$ +29445 | DD=$ 4891 | RoM=6.02 | MPF=1.56
+  SMART_BE2 [21-Yr] HolidayBlk ON : Net=$ +23278 | DD=$ 7529 | RoM=3.09 | MPF=1.42 (Delta=$-6167)
+
+[R20_B] 3 BRAND-NEW STATISTICAL / FUTURES QUANT ENGINES (2004-2024 = 21 FULL YEARS + CORRELATION TO 4P!)
+  E6A_DualThrust_H4   | E1: +1864 E2:  +128 E3: +3333 E4: +1381 E5: -1608 | 21y:$ +5178 (2x:$ +1946) RoM=1.41 PF=1.23 (4/5) Tr= 836 WR=34.1% | r4P=+0.60
+  E6B_OLS_R2_65_H4    | E1:  -287 E2: -2101 E3: -1085 E4: +1088 E5: +1264 | 21y:$ -1000 (2x:$ -4466) RoM=-0.21 PF=0.95 (2/5) Tr=1086 WR=38.5% | r4P=+0.55
+  E6C_Kaufman_ER45_H4 | E1:  +707 E2:  -953 E3:  +223 E4:  +192 E5: +1682 | 21y:$ +1994 (2x:$  -505) RoM=0.70 PF=1.14 (4/5) Tr= 779 WR=40.7% | r4P=+0.48
+
+================================================================================================================================
+[R20_C] EXACT MILLISECOND REAL-TICK OOS (2025-2026): RISK-PARITY + E6 ENGINES + EXTREME BROKER TORTURE!
+================================================================================================================================
+  CHAMP_200_100_BE20    [1xSwFr]     | Eq=$ +11219 | DD=$ 2777 (15.6%) | RoM=4.04 | MPF=5.46 | 25= 9/12 26= 8/12 | Cl=672 | MinFM=$ 9267 | MC= 99.9%
+  CHAMP_200_100_HolBlk  [1xSwFr]     | Eq=$ +11048 | DD=$ 2699 (16.2%) | RoM=4.09 | MPF=5.63 | 25= 9/12 26= 8/12 | Cl=673 | MinFM=$ 8842 | MC= 99.6%
+  CHAMP_200_150_RP      [1xSwFr]     | Eq=$ +13033 | DD=$ 3047 (18.4%) | RoM=4.28 | MPF=5.12 | 25= 9/12 26= 9/12 | Cl=672 | MinFM=$ 9171 | MC= 99.9%
+  CHAMP_150_150_EqRisk  [1xSwFr]     | Eq=$  +9529 | DD=$ 2311 (13.7%) | RoM=4.12 | MPF=4.19 | 25= 9/12 26= 8/12 | Cl=664 | MinFM=$ 9507 | MC= 99.8%
+  CHAMP_150_150_EqRisk  [2xHRSH]     | Eq=$  +8590 | DD=$ 2310 (13.7%) | RoM=3.72 | MPF=3.77 | 25= 9/12 26= 7/12 | Cl=667 | MinFM=$ 9402 | MC= 99.6%
+  TORTURE_CHAMP_200_100 [2x+2s+$5]   | Eq=$  +9763 | DD=$ 2746 (15.6%) | RoM=3.55 | MPF=4.47 | 25= 9/12 26= 8/12 | Cl=668 | MinFM=$ 8767 | MC= 99.4%
+  TORTURE_CHAMP_150_150 [2x+2s+$5]   | Eq=$  +7801 | DD=$ 2270 (13.7%) | RoM=3.44 | MPF=3.34 | 25= 9/12 26= 7/12 | Cl=664 | MinFM=$ 8694 | MC= 99.0%
+  STANDALONE_E6A_DualTh [1xSwap]     | Eq=$   +526 | DD=$ 1430 (14.0%) | RoM=0.37 | MPF=1.26 | 25= 5/12 26= 8/12 | Cl= 86 | MinFM=$ 8703 | MC= 61.7%
+  STANDALONE_E6B_OLS_R2 [1xSwap]     | Eq=$  +1446 | DD=$ 1130 ( 9.6%) | RoM=1.28 | MPF=2.05 | 25= 8/12 26= 7/12 | Cl= 91 | MinFM=$ 9653 | MC= 88.5%
+  STANDALONE_E6C_KaufER [1xSwap]     | Eq=$  +1098 | DD=$  936 ( 8.0%) | RoM=1.17 | MPF=2.10 | 25= 7/12 26= 6/12 | Cl= 75 | MinFM=$ 9846 | MC= 84.6%
+  PORT_CHAMP + E6A      [1xSwFr]     | Eq=$ +11717 | DD=$ 3229 (18.8%) | RoM=3.63 | MPF=4.92 | 25= 9/12 26= 7/12 | Cl=758 | MinFM=$ 9183 | MC= 99.8%
+  PORT_CHAMP + E6B      [1xSwFr]     | Eq=$ +12549 | DD=$ 3625 (17.5%) | RoM=3.46 | MPF=4.83 | 25= 9/12 26= 7/12 | Cl=763 | MinFM=$ 9200 | MC= 99.8%
+  PORT_CHAMP + E6C      [1xSwFr]     | Eq=$ +12173 | DD=$ 3521 (17.2%) | RoM=3.46 | MPF=4.96 | 25= 9/12 26= 8/12 | Cl=747 | MinFM=$ 9239 | MC= 99.9%
+
+Round 20 Real-Tick OOS Replay done in 225.6s! Total script: 233.4s

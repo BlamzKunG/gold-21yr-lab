@@ -1,0 +1,31 @@
+============================================================================================================================
+EXNESS 7-YEAR REAL-TICK EQUAL-LOT 1-BUY + 1-SELL DYNAMIC HEDGE LAB (2020-2026)
+Constant Equal Lot = 0.10 lot (10 oz) BOTH sides | Strict IS: 2020-2024 | Sealed OOS: 2025-2026 (24 full months)
+All metrics computed on TRUE MARK-TO-MARKET EQUITY (Balance + Floating PnL - Real Spread - $7/lot Comm - Swap)
+============================================================================================================================
+
+[H1] CONTROL: Zero-Gap Always 1-Buy + 1-Sell TP-Cycle (Close Winner -> Immediate Reopen, 0s Gap)
+  OOS 2025-2026 (H1 Bars, 1x Real): Realized BALANCE = $   +28364 (Leg WR= 99.3%, N= 149) vs TRUE EQUITY = $   -1688 | EqDD=$  1688 | BothOpen=100.0% | Comm=$+105 Swap=$-1007
+
+[H2] MEAN-REVERSION UNHEDGE-REHEDGE CYCLING (1v1 Default -> Close Winner at Extreme -> Harvest Pullback -> Re-Hedge)
+  NO Dual-Regime IS Survivor for H2 Mean-Reversion 1v1 (cost of holding locked 1v1 swap/spread + counter-trend drag killed IS)!
+
+[H3] BREAKOUT CUT-LOSER / PROFIT-LOCK CYCLING (1v1 Locked -> Cut Loser on Breakout -> Re-Hedge on Exit)
+  H3_ZigZag  (zk=2.0 en=0 ex=16 ema=0 ct=0.0 sl=2.5):
+    IS 20-24: TrueEq=$   +9007 (21-22:$+4132, 23-24:$+3066) RoMaD=3.06 M_PF=1.77
+    OOS 1v1 : 1x TrueEq=$   +5717 DD=$14614 RoMaD= 0.39 M_PF=1.32 | 2x Eq=$   +3758 | 25=6/12 26=6/12 | Both=17.8% One=81.5% Swap=$-757
+    OOS Flat: 1x TrueEq=$   +6074 DD=$14534 RoMaD= 0.42 M_PF=1.35 | Delta(1v1-Flat)=$-357 (Swap/Spread cost of staying locked 1v1!)
+  H3_Squeeze (zk=0.0 en=10 ex=10 ema=0 ct=0.8 sl=2.5):
+    IS 20-24: TrueEq=$   +4732 (21-22:$+1298, 23-24:$+1824) RoMaD=1.62 M_PF=1.42
+    OOS 1v1 : 1x TrueEq=$  -10302 DD=$18049 RoMaD=-0.57 M_PF=0.54 | 2x Eq=$  -12158 | 25=4/12 26=4/12 | Both=59.3% One=40.0% Swap=$-930
+    OOS Flat: 1x TrueEq=$   -9463 DD=$17739 RoMaD=-0.53 M_PF=0.56 | Delta(1v1-Flat)=$-839 (Swap/Spread cost of staying locked 1v1!)
+
+[H5] MULTI-TF H4 TREND ANCHOR + H1 OVEREXTENDED COUNTER-HEDGE SHIELD (Equal Lot 1v1)
+  NO Dual-Regime IS Survivor for H5!
+
+============================================================================================================================
+EXACT MILLISECOND EXNESS REAL-TICK VERIFICATION ON SEALED OOS (2025-2026, 150ms Live Latency, 1x Real Friction)
+============================================================================================================================
+  H1_ZeroGap_Control   | TrueEq=$    -1181 (Bal=$   +28389) | MaxEqDD=$ 29572 | RoMaD=-0.04 | M_PF= 0.00 | 25=0/12 26=0/12 | LegCl= 159 (WR=99.4%)
+  H3_ZigZag_1v1        | TrueEq=$    +5981 (Bal=$    +9957) | MaxEqDD=$ 15075 | RoMaD= 0.40 | M_PF= 1.34 | 25=6/12 26=6/12 | LegCl= 109 (WR=39.4%)
+  H3_Squeeze_1v1       | TrueEq=$    -9344 (Bal=$    -9711) | MaxEqDD=$ 18707 | RoMaD=-0.50 | M_PF= 0.57 | 25=4/12 26=4/12 | LegCl=  81 (WR=33.3%)

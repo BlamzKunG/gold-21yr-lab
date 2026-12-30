@@ -1,0 +1,43 @@
+================================================================================================================================
+ROUND 22: N2_TP PLATEAU + LONG/SHORT FORENSIC ATTRIBUTION + ZERO-RETUNE CROSS-ASSET PROOF (XAGUSD SILVER & EURUSD!)
+================================================================================================================================
+
+[R22_A] N2_SessionORB TP PLATEAU AUDIT ON EXNESS REAL-SPREAD BARS (2020-2024 IS vs 2025-2026 OOS, BE=2.0A)
+  N2_TP=OFF    | IS(20-24): Net=$  +482 RoM=0.09 PF=1.03 (L:$-1324, S:$+2341) | OOS(25-26): Net=$ +3713 RoM=2.52 PF=2.21 (L:$+1432, S:$+2386)
+  N2_TP=3.0A   | IS(20-24): Net=$ -5100 RoM=-0.60 PF=0.71 (L:$-4578, S:$  +96) | OOS(25-26): Net=$ +4271 RoM=2.94 PF=2.71 (L:$+1482, S:$+2908)
+  N2_TP=3.5A   | IS(20-24): Net=$ -4154 RoM=-0.53 PF=0.77 (L:$-3665, S:$ +109) | OOS(25-26): Net=$ +3892 RoM=2.76 PF=2.33 (L:$+1502, S:$+2504)
+  N2_TP=4.0A   | IS(20-24): Net=$ -3562 RoM=-0.48 PF=0.80 (L:$-3309, S:$ +329) | OOS(25-26): Net=$ +4204 RoM=3.12 PF=2.48 (L:$+1703, S:$+2612)
+  N2_TP=4.5A   | IS(20-24): Net=$ -1725 RoM=-0.27 PF=0.90 (L:$-2123, S:$ +973) | OOS(25-26): Net=$ +4201 RoM=3.09 PF=2.48 (L:$+1506, S:$+2804)
+  N2_TP=5.0A   | IS(20-24): Net=$ -1711 RoM=-0.27 PF=0.90 (L:$-2026, S:$ +880) | OOS(25-26): Net=$ +4347 RoM=3.27 PF=2.57 (L:$+1597, S:$+2858)
+
+[R22_B] 21-YEAR LONG vs SHORT FORENSIC ATTRIBUTION & ASYMMETRIC SHORT-CAPTURE AUDIT (2004-2024)
+  SYM_Baseline  (S_TP=OFF, S_BE=2.0A)    | 21y:$ +30047 DD:$ 5538 RoM=5.43 PF=1.55 | Long:$ +33994 (n=1167, WR=45.8%) | Short:$ -3342 (n=1228, WR=39.1%)
+  ASYM_ShortBE  (S_TP=OFF, S_BE=1.5A)    | 21y:$ +25408 DD:$ 7196 RoM=3.53 PF=1.44 | Long:$ +33934 (n=1177, WR=46.0%) | Short:$ -7882 (n=1327, WR=42.2%)
+  ASYM_ShortTP5 (S_TP=5.0A, S_BE=1.5A)   | 21y:$ +17040 DD:$ 8511 RoM=2.00 PF=1.28 | Long:$ +30865 (n=1185, WR=45.9%) | Short:$-13060 (n=1682, WR=44.8%)
+  ASYM_ShortTP4 (S_TP=4.0A, S_BE=1.5A)   | 21y:$ +14546 DD:$ 8616 RoM=1.69 PF=1.23 | Long:$ +30840 (n=1181, WR=45.7%) | Short:$-15491 (n=1797, WR=45.6%)
+
+[R22_C] ZERO-RE-TUNING CROSS-ASSET GENERALIZATION PROOF (EXNESS OFFICIAL TICKS 2025-2026: XAGUSD SILVER & EURUSD!)
+  XAGUSD (2025-2026 ZERO-RETUNE, fetched in 56s):
+    4P_SMART_BE2   [1xSwFr]: Net=$  +3910 | DD=$ 2215 | RoM=1.77 | MPF=1.54 | MCR=58.3% | (L:$ +2997, S:$  +943)
+    N2_ORB_TP4_BE2 [1xSwap]: Net=$  -1718 | DD=$ 3551 | RoM=-0.48 | MPF=0.66 | MCR=54.2% | (L:$  -155, S:$ -1487)
+    COMBINED CHAMP [1x    ]: Net=$  +2192 | DD=$ 4206 | RoM=0.52 | MPF=1.21 | MCR=58.3% | [2x HARSH: $  -2939, RoM=-0.40]!
+  EURUSD (2025-2026 ZERO-RETUNE, fetched in 41s):
+    4P_SMART_BE2   [1xSwFr]: Net=$  -2797 | DD=$ 6263 | RoM=-0.45 | MPF=0.57 | MCR=45.8% | (L:$ -2019, S:$ -2585)
+    N2_ORB_TP4_BE2 [1xSwap]: Net=$  -3485 | DD=$ 5070 | RoM=-0.69 | MPF=0.54 | MCR=33.3% | (L:$ -2331, S:$  -636)
+    COMBINED CHAMP [1x    ]: Net=$  -6282 | DD=$11241 | RoM=-0.56 | MPF=0.54 | MCR=33.3% | [2x HARSH: $ -10986, RoM=-0.72]!
+
+================================================================================================================================
+[R22_OOS] EXACT MILLISECOND REAL-TICK OOS ON XAUUSD (2025-2026): CHAMP_200_150_TP4 (1x / 2x / Comp / Asym)!
+================================================================================================================================
+  CHAMP_200_150_TP_OFF  [1xSwFr]   | Eq=$ +13033 | DD=$ 3047 (18.4%) | RoM=4.28 | MPF=5.12 | 25= 9/12 26= 9/12 | L:$+10821 S:$ +2246 | MC= 99.9%
+  CHAMP_200_150_TP4.0A  [1xSwFr]   | Eq=$ +13307 | DD=$ 2965 (18.4%) | RoM=4.49 | MPF=5.87 | 25= 9/12 26= 9/12 | L:$+10733 S:$ +2614 | MC=100.0%
+  CHAMP_200_150_TP4.0A  [1xSwap]   | Eq=$ +12921 | DD=$ 2955 (18.2%) | RoM=4.37 | MPF=5.61 | 25= 9/12 26= 9/12 | L:$+10378 S:$ +2584 | MC= 99.9%
+  CHAMP_200_150_TP4.0A  [2xHRSH]   | Eq=$ +12255 | DD=$ 2968 (17.4%) | RoM=4.13 | MPF=5.24 | 25= 9/12 26= 8/12 | L:$ +9877 S:$ +2519 | MC= 99.8%
+  CHAMP_200_150_TP3.5A  [1xSwFr]   | Eq=$ +13287 | DD=$ 2936 (18.8%) | RoM=4.53 | MPF=6.02 | 25= 9/12 26= 9/12 | L:$+10677 S:$ +2653 | MC= 99.9%
+  CHAMP_200_150_TP4.5A  [1xSwFr]   | Eq=$ +13027 | DD=$ 3047 (17.6%) | RoM=4.28 | MPF=5.49 | 25= 9/12 26= 9/12 | L:$+10702 S:$ +2363 | MC= 99.9%
+  CHAMP_ASYM_SBE1.5_TP4 [1xSwFr]   | Eq=$ +14462 | DD=$ 3870 (18.3%) | RoM=3.74 | MPF=5.85 | 25= 9/12 26= 9/12 | L:$+10694 S:$ +3813 | MC=100.0%
+  CHAMP_TP4_COMP1.2_0.9 [SwFr  ]   | Eq=$ +11401 | DD=$ 3040 (16.3%) | RoM=3.75 | MPF=4.32 | 25= 9/12 26= 9/12 | L:$ +6699 S:$ +4664 | MC= 99.8%
+  CHAMP_TP4_COMP1.6_1.2 [SwFr  ]   | Eq=$ +17566 | DD=$ 5617 (24.6%) | RoM=3.13 | MPF=3.88 | 25= 9/12 26= 9/12 | L:$ +9101 S:$ +8442 | MC= 99.7%
+  CHAMP_TP4_COMP2.0_1.5 [SwFr  ]   | Eq=$ +23664 | DD=$ 6930 (24.8%) | RoM=3.41 | MPF=3.42 | 25= 9/12 26= 9/12 | L:$+11272 S:$+12308 | MC= 99.4%
+
+Round 22 Real-Tick OOS Replay done in 207.6s! Total script: 313.6s

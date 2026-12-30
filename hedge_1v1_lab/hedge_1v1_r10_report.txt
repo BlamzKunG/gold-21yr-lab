@@ -1,0 +1,36 @@
+================================================================================================================================
+ROUND 10: STRICT GLOBAL POS<=2 (MAX 1 BUY + 1 SELL ACCOUNT-WIDE!) FUSION + E4 PLATEAU + VOL-EXPANSION + LATENCY/MC
+================================================================================================================================
+
+[R10_A1] 27-NEIGHBOR PARAMETER PLATEAU AUDIT ON `E4_SuperTrend` (H1 mult x EMA x SL)
+  E4_SuperTrend (H1) 27-Neighbor Plateau: IS Dual-Regime Pass=21/27 (78%) | OOS Profitable=27/27 (100%) | OOS Eq: min=$+55 med=$+903 max=$+1663
+
+[R10_A2] MUTUALLY-EXCLUSIVE VOL-EXPANSION MOMENTUM (H4 & H1) + M15 HIGH-FREQ KELTNER-SLOPE / SUPERTREND
+  NO Dual-Regime IS Survivor for Vol-Expansion Momentum.
+  NO Dual-Regime IS Survivor for M15 Keltner-Slope (H1/H4 remains optimal SNR sweet spot!).
+
+================================================================================================================================
+R10_B: STRICT GLOBAL POS <= 2 (MAX 1 BUY + MAX 1 SELL ON THE ENTIRE ACCOUNT!) — EXACT MILLISECOND REAL-TICK OOS (2025-2026)
+================================================================================================================================
+Strict Global Pos<=2 Exact Millisecond Real-Tick Replay (12 jobs x 24 OOS mos) done in 144.1s!
+
+  GLOBAL_CONS_NAT  [1xSwap,150ms]    | TrueEq=$  +4221 | TickDD=$ 1676 (12.2%) | RoMaD=2.52 | M_PF=3.63 | 25=8/12 26=6/12 | Cl=140 | Both= 0.0% One=85.0% | MC P(>0)=94.0% p95DD=$2085
+  GLOBAL_CONS_ALW  [1xSwap,150ms]    | TrueEq=$  +3554 | TickDD=$ 1676 (12.7%) | RoMaD=2.12 | M_PF=3.60 | 25=8/12 26=6/12 | Cl=253 | Both=14.8% One=85.1% | MC P(>0)=89.1% p95DD=$2900
+  GLOBAL_CONS_ALW  [1xSwFr,150ms]    | TrueEq=$  +3688 | TickDD=$ 1682 (12.6%) | RoMaD=2.19 | M_PF=3.80 | 25=8/12 26=6/12 | Cl=253 | Both=14.8% One=85.1% | MC P(>0)=89.5% p95DD=$2900
+  GLOBAL_UNION_NAT [1xSwap,150ms]    | TrueEq=$  +1679 | TickDD=$ 1223 (10.2%) | RoMaD=1.37 | M_PF=1.84 | 25=5/12 26=7/12 | Cl= 74 | Both=37.8% One=59.2% | MC P(>0)=70.9% p95DD=$4545
+  GLOBAL_UNION_ALW [1xSwap,150ms]    | TrueEq=$  +2305 | TickDD=$ 1223 ( 9.9%) | RoMaD=1.88 | M_PF=2.76 | 25=6/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=79.7% p95DD=$3696
+  GLOBAL_UNION_ALW [1xSwFr,150ms]    | TrueEq=$  +2448 | TickDD=$ 1227 ( 9.8%) | RoMaD=2.00 | M_PF=2.96 | 25=6/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=81.2% p95DD=$3682
+  GLOBAL_UNION_ALW [1xSwap,  0ms]    | TrueEq=$  +2300 | TickDD=$ 1223 ( 9.9%) | RoMaD=1.88 | M_PF=2.75 | 25=6/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=80.1% p95DD=$3735
+  GLOBAL_UNION_ALW [1xSwap, 50ms]    | TrueEq=$  +2298 | TickDD=$ 1223 ( 9.9%) | RoMaD=1.88 | M_PF=2.75 | 25=6/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=79.8% p95DD=$3704
+  GLOBAL_UNION_ALW [1xSwap,300ms]    | TrueEq=$  +2304 | TickDD=$ 1224 ( 9.9%) | RoMaD=1.88 | M_PF=2.75 | 25=6/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=80.4% p95DD=$3673
+  GLOBAL_UNION_ALW [1xSwap,500ms]    | TrueEq=$  +2301 | TickDD=$ 1224 ( 9.9%) | RoMaD=1.88 | M_PF=2.74 | 25=6/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=80.0% p95DD=$3703
+  GLOBAL_UNION_ALW [2xHARSH,300ms]   | TrueEq=$  +2139 | TickDD=$ 1220 ( 9.9%) | RoMaD=1.75 | M_PF=2.53 | 25=5/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=78.0% p95DD=$3790
+  GLOBAL_UNION_ALW [2%Comp,SwFree]   | TrueEq=$  +3239 | TickDD=$ 1682 (12.9%) | RoMaD=1.93 | M_PF=2.30 | 25=6/12 26=7/12 | Cl= 90 | Both=40.8% One=59.2% | MC P(>0)=76.4% p95DD=$6687
+
+  Monthly True Equity (GLOBAL_UNION_ALW [1xSwap,150ms], STRICT MAX 1 BUY + 1 SELL ACCOUNT-WIDE!):
+    2025 ($): 01: +482 | 02: +453 | 03:   +3 | 04:  -21 | 05:  -76 | 06: -157 | 07:  -74 | 08:  -81 | 09: +466 | 10: +283 | 11: -160 | 12:  +55
+    2026 ($): 01: +591 | 02:  -61 | 03:  +61 | 04: +148 | 05:  +85 | 06: -109 | 07: -184 | 08: +509 | 09:  +91 | 10: +389 | 11: -231 | 12: -156
+
+  Monthly True Equity (GLOBAL_CONS_ALW  [1xSwap,150ms], STRICT MAX 1 BUY + 1 SELL ACCOUNT-WIDE!):
+    2025 ($): 01: +355 | 02: +395 | 03: +239 | 04:  +12 | 05: -212 | 06:  -89 | 07: -100 | 08: -140 | 09:+1234 | 10: +635 | 11:  +79 | 12: +167
+    2026 ($): 01: +591 | 02: -214 | 03:   -6 | 04:  +11 | 05:  +13 | 06: -226 | 07: -186 | 08: +517 | 09:  -27 | 10: +387 | 11: +284 | 12: -164

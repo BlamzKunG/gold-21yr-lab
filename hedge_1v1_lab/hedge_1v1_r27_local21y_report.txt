@@ -1,0 +1,20 @@
+================================================================================================================================
+ROUND 27 (LOCAL ZERO-CU 21-YEAR `H1` SOVEREIGN DISCOVERY: 2004-2024): 5 NEW H1 ENGINE FAMILIES + TITAN SUPER-PORTFOLIO!
+================================================================================================================================
+
+[R27_A] 21-YEAR STANDALONE AUDIT OF 5 NEW `H1` ENGINE FAMILIES (2004-2024, $100 Risk, Full Swap, 1x & 2x HARSH!)
+  H1A_Turtle48_24   | E1: +5274 E2: +1402 E3: +3564 E4:  +334 E5: +1008 | 21Y:$ +11509(2x:$  +4908) RoM=2.31 PF=1.39 (5/5) Tr=1691 | rDuo=+0.76
+  H1B_VolSqz_Don20  | E1: +8699 E2: -1633 E3: +4995 E4:  +682 E5:  +436 | 21Y:$ +13145(2x:$  +5377) RoM=4.07 PF=1.47 (4/5) Tr=1746 | rDuo=+0.62
+  H1C_Chandelier3.5 | E1: +7302 E2:   -54 E3: +2983 E4: -1401 E5: +4343 | 21Y:$ +13039(2x:$   +433) RoM=2.81 PF=1.43 (3/5) Tr=3290 | rDuo=+0.50
+  H1D_TSMOM_ROC24   | E1:+11422 E2:  -294 E3: +1371 E4: +2087 E5: +4214 | 21Y:$ +18737(2x:$  +4791) RoM=7.42 PF=1.61 (4/5) Tr=3304 | rDuo=+0.75
+  H1E_Bollinger2.2s | E1: +8445 E2:  +573 E3: +2363 E4:  +685 E5: +1354 | 21Y:$ +13402(2x:$  +1637) RoM=4.29 PF=1.46 (5/5) Tr=2903 | rDuo=+0.71
+
+  >>> H1 Sovereign Survivors (21-Yr RoM >= 3.0 & 2x > 0 & >=4/5 Eras): ['H1D_TSMOM_ROC24', 'H1E_Bollinger2.2s', 'H1B_VolSqz_Don20']
+
+[R27_B] 21-YEAR H1 SOVEREIGN QUAD: E3_Kelt + E4_SupT + H1D_TSMOM_ROC24 + H1E_Bollinger2.2s (ALL 5 ERAS, 1x & 2x HARSH & COMP!)
+  H1_QUAD_INDEP ($75x4) [1xSwap]   | E1: +27579 E2: +3062 E3: +7119 E4: +4658 E5:  +9767 | 21Y:$    +52061 DD:27.3% RoM=10.58 PF=1.79 MCR=55.5% (5/5) Tr=10169
+  H1_QUAD_INDEP ($75x4) [2xHRSH]   | E1: +19665 E2: -1021 E3: +2530 E4: -2425 E5:  +1963 | 21Y:$    +20591 DD:46.4% RoM= 2.38 PF=1.25 MCR=50.2% (3/5) Tr=10188
+  H1_QUAD_COMP  (0.5%x4)[1xSwap]   | E1: +43310 E2: +1513 E3: +3915 E4: +2302 E5:  +6754 | 21Y:$   +164544 DD:30.7% RoM= 3.16 PF=1.38 MCR=53.8% (5/5) Tr=10169
+  H1_QUAD_COMP  (0.8%x4)[1xSwap]   | E1:+115244 E2: +1818 E3: +5027 E4: +2689 E5: +10212 | 21Y:$   +552831 DD:46.3% RoM= 2.04 PF=1.27 MCR=53.0% (5/5) Tr=10169
+
+ROUND 27 LOCAL 21-YEAR H1 SOVEREIGN DISCOVERY COMPLETE in 153.8s!

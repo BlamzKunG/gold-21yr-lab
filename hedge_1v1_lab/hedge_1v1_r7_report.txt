@@ -1,0 +1,52 @@
+================================================================================================================================
+ROUND 7: CROSS-TF (M15/H1/H4) FIXED-TP COMPRESSION MATRIX + PLATEAU AUDIT + EXTREME REAL-TICK STRESS & BOOTSTRAP
+================================================================================================================================
+
+[R7_B] NEIGHBOR PARAMETER PLATEAU AUDIT (27 Neighbors Around Each Champion — Proving Broad Plateau, NOT Spike!)
+  R3C_Trend_1v1  27-Neighbor Plateau: IS Dual-Regime Pass=26/27 (96%) | OOS Profitable=27/27 (100%) | OOS Eq: min=$+650 med=$+1472 max=$+2485
+  R6D_SqueezeTP  27-Neighbor Plateau: IS Dual-Regime Pass=23/27 (85%) | OOS Profitable=27/27 (100%) | OOS Eq: min=$+357 med=$+1241 max=$+2237
+
+[R7_A] CROSS-TF (M15 / H1 / H4) FIXED-TP COMPRESSION MATRIX (ATR-Squeeze & BB-Squeeze + Real-Spread Gate!)
+  R7A_M15: NO Dual-Regime IS Survivor.
+  R7A_H1 : NO Dual-Regime IS Survivor.
+  R7A_H4  CHAMP (ATR_Sqz<0.95 Don8 EMA100 spCap=0.15 SL2.5/TP3.5 IS_Corr=+0.55):
+    IS 20-24 : Eq=$ +3346 (21-22:$+1415, 23-24:$+1353) RoMaD=3.93 M_PF=2.05 IS_Cl=314
+    OOS 25-26: 1x Eq=$ +1744 DD=$ 729 RoMaD=2.39 M_PF=2.24 | 2x Eq=$ +1490 | 25=7/12 26=7/12 | Cl=130
+
+================================================================================================================================
+EXTREME REAL-TICK STRESS MATRIX ON ALL 24 OOS MONTHS (1x 150ms Swap | 1x 150ms SwFree | 1x 300ms | 2x HARSH + 300ms!)
+================================================================================================================================
+Single-pass exact real-tick replay of 13 stress jobs across 24 OOS months done in 187.5s!
+
+  R3C_Trend_1v1 [1xSwap,150ms]           | TrueEq=$  +1871 | EqDD=$ 1083 | RoMaD= 1.73 | M_PF= 2.92 | 25=8/12 26=8/12 | Cl=  78 (WR=48.7%)
+  R3C_Trend_1v1 [1xSwFr,150ms]           | TrueEq=$  +1925 | EqDD=$ 1078 | RoMaD= 1.79 | M_PF= 3.00 | 25=8/12 26=8/12 | Cl=  78 (WR=50.0%)
+  R3C_Trend_1v1 [2xHARSH,300ms]          | TrueEq=$  +1800 | EqDD=$ 1092 | RoMaD= 1.65 | M_PF= 2.80 | 25=7/12 26=7/12 | Cl=  78 (WR=47.4%)
+  R6D_SqueezeTP_1v1 [1xSwap,150ms]       | TrueEq=$  +1825 | EqDD=$ 1071 | RoMaD= 1.71 | M_PF= 2.42 | 25=7/12 26=6/12 | Cl= 131 (WR=58.0%)
+  R6D_SqueezeTP_1v1 [1xSwFr,150ms]       | TrueEq=$  +1911 | EqDD=$ 1074 | RoMaD= 1.78 | M_PF= 2.53 | 25=7/12 26=7/12 | Cl= 131 (WR=58.0%)
+  R6D_SqueezeTP_1v1 [2xHARSH,300ms]      | TrueEq=$  +1756 | EqDD=$ 1067 | RoMaD= 1.65 | M_PF= 2.36 | 25=7/12 26=6/12 | Cl= 130 (WR=57.7%)
+  R3C_Always1v1_Clean [1xSwap,150ms]     | TrueEq=$  +1775 | EqDD=$ 1090 | RoMaD= 1.63 | M_PF= 2.85 | 25=8/12 26=8/12 | Cl= 126 (WR=40.5%)
+  R3C_Always1v1_Clean [1xSwFr,150ms]     | TrueEq=$  +1853 | EqDD=$ 1080 | RoMaD= 1.72 | M_PF= 2.98 | 25=8/12 26=8/12 | Cl= 126 (WR=40.5%)
+  R6D_Always1v1_Clean [1xSwap,150ms]     | TrueEq=$  +1884 | EqDD=$ 1071 | RoMaD= 1.76 | M_PF= 2.44 | 25=6/12 26=6/12 | Cl= 153 (WR=52.3%)
+  R6D_Always1v1_Clean [1xSwFr,150ms]     | TrueEq=$  +1990 | EqDD=$ 1074 | RoMaD= 1.85 | M_PF= 2.58 | 25=6/12 26=7/12 | Cl= 153 (WR=52.3%)
+  R7A_H4_BBCompTP [1xSwap,150ms]         | TrueEq=$  +1966 | EqDD=$ 1084 | RoMaD= 1.81 | M_PF= 2.34 | 25=9/12 26=6/12 | Cl= 138 (WR=58.7%)
+  R7A_H4_BBCompTP [1xSwFr,150ms]         | TrueEq=$  +2059 | EqDD=$ 1085 | RoMaD= 1.90 | M_PF= 2.43 | 25=9/12 26=7/12 | Cl= 138 (WR=58.7%)
+  R7A_H4_BBCompTP [2xHARSH,300ms]        | TrueEq=$  +1922 | EqDD=$ 1082 | RoMaD= 1.78 | M_PF= 2.33 | 25=8/12 26=6/12 | Cl= 138 (WR=58.7%)
+
+=== PORTFOLIO SYNERGY & 5,000-RUN BOOTSTRAP ROBUSTNESS (EXACT MILLISECOND REAL-TICK OOS 2025-2026) ===
+  CORE_2ENG_NATURAL (R3C + R6D)            [1xSwap,150ms]   | Cl=209 | TrueEq=$ +3697 | MoDD=$  854 | RoMaD=4.33 | M_PF=3.31 | 25=6/12 26=7/12 | Boot P(>0)=98.1%
+    Corr Matrix: R3C_Trend_1v1↔R6D_SqueezeTP_1v1=+0.34
+    2025 ($): 01: +476 | 02: +394 | 03: +292 | 04: -253 | 05: -225 | 06:  -86 | 07: -288 | 08:   -3 | 09: +611 | 10: +518 | 11:  +99 | 12:  -11
+    2026 ($): 01:+1415 | 02: -301 | 03: +186 | 04:   -1 | 05: +174 | 06: -254 | 07: -122 | 08: +805 | 09:   +9 | 10: +160 | 11: +160 | 12:  -58
+  CORE_2ENG_NATURAL (R3C + R6D)            [1xSwFr,150ms]   | Cl=209 | TrueEq=$ +3835 | MoDD=$  830 | RoMaD=4.62 | M_PF=3.47 | 25=7/12 26=8/12 | Boot P(>0)=98.4%
+  CORE_2ENG_NATURAL (R3C + R6D)            [2xHARSH,300ms]  | Cl=208 | TrueEq=$ +3557 | MoDD=$  893 | RoMaD=3.98 | M_PF=3.12 | 25=6/12 26=7/12 | Boot P(>0)=98.0%
+  CORE_2ENG_ALWAYS1v1 (R3C_Alw + R6D_Alw)  [1xSwap,150ms]   | Cl=279 | TrueEq=$ +3659 | MoDD=$  801 | RoMaD=4.57 | M_PF=3.31 | 25=7/12 26=7/12 | Boot P(>0)=98.2%
+    Corr Matrix: R3C_Always1v1_Clean↔R6D_Always1v1_Clean=+0.38
+    2025 ($): 01: +512 | 02: +391 | 03: +151 | 04: -232 | 05: -229 | 06:  -90 | 07: -250 | 08:  +41 | 09: +681 | 10: +516 | 11:  +60 | 12:  -41
+    2026 ($): 01:+1413 | 02: -302 | 03: +183 | 04:   -2 | 05: +170 | 06: -255 | 07: -124 | 08: +803 | 09:   +7 | 10: +158 | 11: +157 | 12:  -61
+  CORE_2ENG_ALWAYS1v1 (R3C_Alw + R6D_Alw)  [1xSwFr,150ms]   | Cl=279 | TrueEq=$ +3843 | MoDD=$  765 | RoMaD=5.02 | M_PF=3.53 | 25=7/12 26=8/12 | Boot P(>0)=98.6%
+  FULL_3ENG_MTF                            [1xSwap,150ms]   | Cl=347 | TrueEq=$ +5663 | MoDD=$  680 | RoMaD=8.33 | M_PF=3.35 | 25=9/12 26=5/12 | Boot P(>0)=97.6%
+    Corr Matrix: R3C_Trend_1v1↔R6D_SqueezeTP_1v1=+0.34 | R3C_Trend_1v1↔R7A_H4_BBCompTP=+0.26 | R6D_SqueezeTP_1v1↔R7A_H4_BBCompTP=+0.93
+    2025 ($): 01: +728 | 02: +656 | 03: +303 | 04:  +34 | 05: -252 | 06:  +23 | 07: -452 | 08:  +18 | 09: +853 | 10: +521 | 11: -114 | 12:  +29
+    2026 ($): 01:+2477 | 02: -576 | 03: +245 | 04:   -3 | 05: +462 | 06: -458 | 07:  -83 | 08:+1343 | 09:  -33 | 10: +385 | 11: -161 | 12: -281
+  FULL_3ENG_MTF                            [1xSwFr,150ms]   | Cl=347 | TrueEq=$ +5894 | MoDD=$  649 | RoMaD=9.09 | M_PF=3.52 | 25=9/12 26=6/12 | Boot P(>0)=98.1%
+  FULL_3ENG_MTF                            [2xHARSH,300ms]  | Cl=346 | TrueEq=$ +5479 | MoDD=$  719 | RoMaD=7.62 | M_PF=3.28 | 25=8/12 26=5/12 | Boot P(>0)=97.3%

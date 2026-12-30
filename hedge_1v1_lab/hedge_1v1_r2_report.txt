@@ -1,0 +1,55 @@
+================================================================================================================================
+ROUND 2: ULTRA-REALISTIC VOL-SIZED EQUAL-LOT 1-BUY + 1-SELL DYNAMIC HEDGE LAB (2020-2026)
+Strictly Equal Lot (lot_buy == lot_sell) | Constant 1% ($100) Vol-Normalized Risk | Dual-Regime IS (21-22 & 23-24) -> Sealed OOS (25-26)
+================================================================================================================================
+
+[R2_A] INTRADAY ZERO-SWAP MARKET-STRADDLE 1v1 HEDGE (Open 1+1 -> Cut Loser at breakout -> Trail Winner -> Flat 20:00 UTC)
+  NO Dual-Regime IS Survivor for R2_A Intraday Market-Straddle 1v1!
+
+[R2_B] VOL-SIZED H4 EQUAL-LOT 1v1 PROFIT-LOCK CYCLING (Standard Swap vs Exness Swap-Free vs Flat-Equiv)
+  R2B_ZigZag  (zk=2.0 en=0 ex=16 ema=0 ct=0.0 sl=2.5):
+    IS 20-24      : Eq=$  +4525 (21-22:$+1352, 23-24:$+2196) RoMaD=3.89 M_PF=2.04
+    OOS 1v1 Swap  : 1x Eq=$  +1109 DD=$ 1461 RoMaD= 0.76 M_PF=1.57 | 2x Eq=$   +860 | 25=7/12 26=6/12 | Swap=$-100 MinFM=$9586
+    OOS 1v1 SwFree: 1x Eq=$  +1209 DD=$ 1446 RoMaD= 0.84 M_PF=1.64 | 25=7/12 26=6/12
+    OOS Flat Swap : 1x Eq=$  +1407 DD=$ 1453 RoMaD= 0.97 | Delta(1v1-Flat)=$-299
+  R2B_Squeeze (zk=0.0 en=10 ex=10 ema=0 ct=0.8 sl=2.5):
+    IS 20-24      : Eq=$  +3063 (21-22:$+644, 23-24:$+1605) RoMaD=2.71 M_PF=1.73
+    OOS 1v1 Swap  : 1x Eq=$  -1427 DD=$ 2065 RoMaD=-0.69 M_PF=0.49 | 2x Eq=$  -1687 | 25=4/12 26=4/12 | Swap=$-135 MinFM=$8289
+    OOS 1v1 SwFree: 1x Eq=$  -1291 DD=$ 1978 RoMaD=-0.65 M_PF=0.52 | 25=4/12 26=5/12
+    OOS Flat Swap : 1x Eq=$  -1278 DD=$ 1774 RoMaD=-0.72 | Delta(1v1-Flat)=$-148
+
+[R2_C] PROTECTED H4 ZIGZAG ANCHOR + H1 FLOATING-PROFIT PULLBACK SHIELD (Equal-Lot 1v1 vs Anchor-Only!)
+  R2C CHAMP (BB20>=2.6->0.4, minProf=1.5A, maxSh=6h):
+    IS 20-24      : Eq=$  +3781 (21-22:$+1449, 23-24:$+1190) RoMaD=3.71 M_PF=2.30
+    OOS 1v1 Swap  : 1x Eq=$   +725 DD=$ 1092 RoMaD= 0.66 M_PF=1.37 | 2x Eq=$   +340 | 25=8/12 26=5/12 | Shield=7.1% Anc=57.8% Cl=262
+    OOS 1v1 SwFree: 1x Eq=$   +780 DD=$ 1088 RoMaD= 0.72 M_PF=1.40 | 25=8/12 26=5/12
+    OOS AncOnly   : 1x Eq=$  +1499 DD=$ 1179 RoMaD= 1.27 M_PF=1.75 | Shield Impact: Eq=-774$ DD=-87$ RoMaD=-0.61!
+    OOS FlatEquiv : 1x Eq=$   +441 DD=$ 1138 RoMaD= 0.39 | Delta(1v1-Flat)=$+284$
+
+[R2_D] INTRADAY M15 ZERO-SWAP EQUAL-LOT 1v1 BREAKOUT/LOCK CYCLING (Flat by 20:00 UTC)
+  NO Dual-Regime IS Survivor for R2_D Intraday M15 1v1!
+
+[R2_E] 21-YEAR GOLD EDGE ATLAS SESSION-CLOCK 1v1 UNHEDGING (H1 Zero-Overnight-Swap)
+  NO Dual-Regime IS Survivor for R2_E Session-Clock 1v1!
+
+================================================================================================================================
+SINGLE-PASS EXACT MILLISECOND EXNESS REAL-TICK VERIFICATION ON ALL 24 OOS MONTHS (2025-2026)
+================================================================================================================================
+Single-pass exact real-tick replay of 10 configs across all 24 OOS months completed in 179.8s!
+
+  R2B_ZigZag_1v1 [Swap,150ms]        | TrueEq=$   +297 | EqDD=$ 1507 | RoMaD= 0.20 | M_PF= 1.14 | 25=6/12 26=6/12 | Cl= 109 (WR=39.4%) | MinFM=$  9494
+  R2B_ZigZag_1v1 [SwFree,150ms]      | TrueEq=$   +379 | EqDD=$ 1493 | RoMaD= 0.25 | M_PF= 1.19 | 25=6/12 26=6/12 | Cl= 109 (WR=39.4%) | MinFM=$  9501
+  R2B_ZigZag_1v1 [Swap,300ms]        | TrueEq=$   +301 | EqDD=$ 1507 | RoMaD= 0.20 | M_PF= 1.15 | 25=6/12 26=6/12 | Cl= 109 (WR=39.4%) | MinFM=$  9495
+  R2B_Squeeze_1v1 [Swap,150ms]       | TrueEq=$  -1385 | EqDD=$ 2013 | RoMaD=-0.69 | M_PF= 0.50 | 25=4/12 26=4/12 | Cl=  81 (WR=33.3%) | MinFM=$  8305
+  R2B_Squeeze_1v1 [SwFree,150ms]     | TrueEq=$  -1262 | EqDD=$ 1937 | RoMaD=-0.65 | M_PF= 0.53 | 25=4/12 26=5/12 | Cl=  81 (WR=33.3%) | MinFM=$  8419
+  R2B_Squeeze_1v1 [Swap,300ms]       | TrueEq=$  -1403 | EqDD=$ 2030 | RoMaD=-0.69 | M_PF= 0.50 | 25=4/12 26=4/12 | Cl=  82 (WR=34.1%) | MinFM=$  8288
+  R2C_Shield_1v1 [Swap,150ms]        | TrueEq=$  +1061 | EqDD=$ 1032 | RoMaD= 1.03 | M_PF= 1.60 | 25=8/12 26=5/12 | Cl= 262 (WR=46.6%) | MinFM=$  9924
+  R2C_Shield_1v1 [SwFree,150ms]      | TrueEq=$  +1115 | EqDD=$ 1028 | RoMaD= 1.08 | M_PF= 1.64 | 25=8/12 26=5/12 | Cl= 262 (WR=46.6%) | MinFM=$  9924
+  R2C_Shield_1v1 [Swap,300ms]        | TrueEq=$  +1071 | EqDD=$ 1032 | RoMaD= 1.04 | M_PF= 1.61 | 25=8/12 26=5/12 | Cl= 262 (WR=48.1%) | MinFM=$  9925
+  R2C_AncOnly [Swap,150ms]           | TrueEq=$  +1487 | EqDD=$ 1203 | RoMaD= 1.24 | M_PF= 1.78 | 25=8/12 26=8/12 | Cl=  83 (WR=43.4%) | MinFM=$  9907
+
+=== COMBINED MULTI-ENGINE EQUAL-LOT 1v1 PORTFOLIO (REAL-TICK OOS 2025-2026, Full Swap, 150ms) ===
+  Members (2): ['R2B_ZigZag_1v1 [Swap,150ms]', 'R2C_Shield_1v1 [Swap,150ms]']
+  Combined Real-Tick OOS: Net=$+1358 | MonthlyDD=$1212 | RoMaD=1.12 | M_PF=1.47 | 25=7/12 | 26=6/12
+  2025 Monthly ($): 01:  +21 | 02: +628 | 03: +231 | 04: -230 | 05: -367 | 06: +146 | 07: -220 | 08: -185 | 09: +688 | 10: +713 | 11:  -41 | 12:  +15
+  2026 Monthly ($): 01: +123 | 02: +148 | 03: -248 | 04: -414 | 05: -549 | 06: +909 | 07: -273 | 08: +135 | 09: +403 | 10: +114 | 11:  -72 | 12: -317
